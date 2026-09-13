@@ -12,14 +12,20 @@ from datetime import date, datetime
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from typing import Optional
 
+import base64
+
 from . import __version__
+from . import checkpoint as mod_checkpoint
 from . import cva as mod_cva
+from . import planilha as mod_planilha
+from . import portfolio as mod_portfolio
+from . import portfolio_export as mod_portfolio_export
 from .anbima import ClienteANBIMA
 from .enriquecimento import TabelaEnriquecimento
 from .cvm import (DIR_CACHE, ErroFonteDados, RepositorioCVM, competencia_de_data,
                   competencias_recentes)
 from .demo import COMPETENCIA_DEMO, semear
-from .engine import ACP_CONSERVACAO
+from .engine import ACP_CONSERVACAO, CENARIO_BANCARIA, CENARIO_NEGOCIACAO
 from .lookthrough import PROFUNDIDADE_PADRAO, MotorLookthrough
 from .report import exportar_csv, exportar_xml, montar_relatorio
 from .taxonomy import so_digitos
@@ -84,6 +90,8 @@ class Aplicacao:
         self.trabalhos = Trabalhos()
         self.relatorios = {}
         self.trava_relatorios = threading.Lock()
+        self.portfolios = {}
+        self.trava_portfolios = threading.Lock()
         self.modo_demo = modo_demo
         if modo_demo:
             semear(self.repo)
@@ -174,6 +182,7 @@ class Aplicacao:
             raise ValueError(
                 f"CNPJ {cnpj} não encontrado na base cadastral da CVM. "
                 f"Carregue os dados da CVM antes de consultar.")
+        self._exigir_competencia(competencia)
 
         resultado = self.motor.resolver(
             cnpj, competencia, valor_posicao=valor_posicao,
@@ -200,6 +209,111 @@ class Aplicacao:
                     del self.relatorios[chave]
         return relatorio
 
+    def _exigir_competencia(self, competencia: str):
+        """Falha cedo quando a competência não tem carteira carregada.
+
+        Sem essa checagem, todo fundo cairia em 'carteira não identificada' e o
+        relatório sairia inteiro a 1.250% (art. 59, II), um número tecnicamente
+        correto para a ausência de dados mas enganoso como resultado.
+        """
+        if self.repo.competencia_disponivel(competencia):
+            return
+        carregadas = self.repo.competencias_carregadas()
+        disponiveis = (", ".join(carregadas) if carregadas
+                       else "nenhuma competência carregada")
+        raise ValueError(
+            f"Não há composição de carteira (CDA) carregada para a competência "
+            f"{competencia[:4]}/{competencia[4:]}. Carregue os dados da CVM para "
+            f"essa competência ou escolha outra data. Competências disponíveis: "
+            f"{disponiveis}.")
+
+    # -- portfólio de cotas -------------------------------------------------
+
+    def importar_portfolio(self, nome_arquivo: str, dados: bytes) -> dict:
+        """Lê a planilha enviada e devolve as posições reconhecidas."""
+        linhas = mod_planilha.ler_tabela(nome_arquivo, dados)
+        posicoes, diagnostico = mod_portfolio.interpretar(linhas)
+        return {
+            "arquivo": nome_arquivo,
+            "diagnostico": diagnostico,
+            "posicoes": [p.to_dict() for p in posicoes],
+        }
+
+    def calcular_portfolio(self, parametros: dict) -> dict:
+        brutas = parametros.get("posicoes") or []
+        if not brutas:
+            raise ValueError("Nenhuma posição foi enviada para cálculo.")
+
+        posicoes = []
+        for bruta in brutas:
+            posicoes.append(mod_portfolio.PosicaoCota(
+                nome=(bruta.get("nome") or "").strip(),
+                cnpj=so_digitos(bruta.get("cnpj") or ""),
+                valor=float(bruta["valor"]) if bruta.get("valor") else None,
+                quantidade=float(bruta["quantidade"]) if bruta.get("quantidade") else None,
+                carteira=(bruta.get("carteira") or "").strip(),
+                linha_origem=int(bruta.get("linha_origem") or 0),
+                avisos=list(bruta.get("avisos") or [])))
+
+        cenario = parametros.get("cenario") or CENARIO_BANCARIA
+        if cenario not in (CENARIO_BANCARIA, CENARIO_NEGOCIACAO):
+            raise ValueError("Cenário inválido.")
+
+        data_consulta = parametros.get("data") or date.today().isoformat()
+        competencia = (parametros.get("competencia")
+                       or competencia_de_data(data_consulta))
+        metodo_cva = parametros.get("metodo_cva") or mod_cva.METODO_ALTERNATIVO
+        metodo_ccr = parametros.get("metodo_ccr") or mod_cva.CCR_SACCR
+        if metodo_cva not in (mod_cva.METODO_ALTERNATIVO, mod_cva.METODO_COMPLETO):
+            raise ValueError("Abordagem do RWACVA inválida.")
+        if metodo_ccr not in (mod_cva.CCR_SACCR, mod_cva.CCR_CEM):
+            raise ValueError("Método de apuração da exposição inválido.")
+
+        self._exigir_competencia(competencia)
+        self._recarregar_enriquecimento()
+        resultado = mod_portfolio.processar(
+            self.motor, posicoes, competencia, cenario=cenario,
+            profundidade=int(parametros.get("profundidade") or PROFUNDIDADE_PADRAO),
+            info_publica=bool(parametros.get("info_publica", True)),
+            acp=float(parametros.get("acp", ACP_CONSERVACAO)),
+            metodo_cva=metodo_cva, metodo_ccr=metodo_ccr, repositorio=self.repo)
+
+        resultado["resumo"]["data_consulta"] = data_consulta
+        resultado["checkpoint"] = mod_checkpoint.como_dicionario(
+            self._contexto_checkpoint(resultado["resumo"]))
+        resultado["origem_dados"] = {
+            "cvm_cda": f"dados.cvm.gov.br/dados/FI/DOC/CDA ({competencia})",
+            "anbima": self.anbima.status(),
+            "enriquecimento": self.enriquecimento.status(),
+            "modo_demo": self.modo_demo,
+        }
+
+        ident = uuid.uuid4().hex[:12]
+        resultado["id"] = ident
+        with self.trava_portfolios:
+            self.portfolios[ident] = resultado
+            if len(self.portfolios) > 10:
+                for chave in list(self.portfolios)[:-10]:
+                    del self.portfolios[chave]
+        return resultado
+
+    @staticmethod
+    def _contexto_checkpoint(resumo: dict) -> dict:
+        return {
+            "cenario": resumo.get("cenario"),
+            "rotulo": resumo.get("rotulo"),
+            "competencia": resumo.get("competencia"),
+            "profundidade": resumo.get("profundidade"),
+            "acp": resumo.get("acp"),
+            "metodo_cva": resumo.get("metodo_cva"),
+            "metodo_ccr": resumo.get("metodo_ccr"),
+            "majoracao_art_17_7": resumo.get("majoracao_art_17_7"),
+        }
+
+    def obter_portfolio(self, ident: str) -> Optional[dict]:
+        with self.trava_portfolios:
+            return self.portfolios.get(ident)
+
     def obter_relatorio(self, ident: str) -> Optional[dict]:
         with self.trava_relatorios:
             return self.relatorios.get(ident)
@@ -220,6 +334,8 @@ class Aplicacao:
             "enriquecimento": self.enriquecimento.status(),
             "cache": self.repo.dir_cache,
             "profundidade_padrao": PROFUNDIDADE_PADRAO,
+            "colunas_portfolio": {k: list(v) for k, v in
+                                  mod_portfolio.COLUNAS_ACEITAS.items()},
             "acp_padrao": ACP_CONSERVACAO,
         }
 
@@ -251,8 +367,15 @@ class Manipulador(BaseHTTPRequestHandler):
     def _erro(self, mensagem: str, codigo: int = 400):
         self._json({"erro": mensagem}, codigo)
 
+    #: Teto do corpo da requisição (planilhas de portfólio chegam por aqui).
+    LIMITE_CORPO = 40 * 1024 * 1024
+
     def _corpo_json(self) -> dict:
         tamanho = int(self.headers.get("Content-Length") or 0)
+        if tamanho > self.LIMITE_CORPO:
+            raise ValueError(
+                f"Arquivo grande demais ({tamanho / 1048576:.1f} MB). O limite é "
+                f"{self.LIMITE_CORPO // 1048576} MB.")
         if not tamanho:
             return {}
         try:
@@ -284,6 +407,12 @@ class Manipulador(BaseHTTPRequestHandler):
                 return self._json(self.app.trabalhos.obter(ident))
             if caminho == "/api/exportar":
                 return self._exportar(consulta)
+            if caminho == "/api/checkpoint":
+                return self._json(mod_checkpoint.como_dicionario(None))
+            if caminho == "/api/portfolio/exportar":
+                return self._exportar_portfolio(consulta)
+            if caminho == "/api/portfolio/modelo":
+                return self._modelo_portfolio()
             if caminho == "/api/relatorio":
                 ident = (consulta.get("id") or [""])[0]
                 relatorio = self.app.obter_relatorio(ident)
@@ -308,11 +437,27 @@ class Manipulador(BaseHTTPRequestHandler):
                 return self._json({"trabalho": ident})
             if caminho == "/api/analisar":
                 return self._json(self.app.analisar(corpo))
+            if caminho == "/api/portfolio/importar":
+                nome = corpo.get("arquivo") or "portfolio.csv"
+                conteudo = corpo.get("conteudo") or ""
+                try:
+                    dados = base64.b64decode(conteudo, validate=False)
+                except Exception as exc:
+                    return self._erro(f"Conteúdo do arquivo inválido: {exc}")
+                if not dados:
+                    return self._erro("O arquivo enviado está vazio.")
+                return self._json(self.app.importar_portfolio(nome, dados))
+            if caminho == "/api/portfolio/calcular":
+                return self._json(self.app.calcular_portfolio(corpo))
             if caminho == "/api/demo":
                 info = semear(self.app.repo)
                 self.app.modo_demo = True
                 return self._json({"ok": True, "demo": info})
             return self._erro("Rota não encontrada.", 404)
+        except mod_planilha.ErroPlanilha as exc:
+            return self._erro(str(exc), 400)
+        except mod_portfolio.ErroImportacao as exc:
+            return self._erro(str(exc), 400)
         except ValueError as exc:
             return self._erro(str(exc), 400)
         except ErroFonteDados as exc:
@@ -334,6 +479,36 @@ class Manipulador(BaseHTTPRequestHandler):
         with open(destino, "rb") as fh:
             conteudo = fh.read()
         self._responder(200, conteudo, tipo or "application/octet-stream")
+
+    def _modelo_portfolio(self):
+        corpo = "\ufeff".encode("utf-8") + MODELO_PORTFOLIO.encode("utf-8")
+        self._responder(200, corpo, "text/csv; charset=utf-8",
+                        {"Content-Disposition":
+                         'attachment; filename="RiskData_modelo_portfolio.csv"'})
+
+    def _exportar_portfolio(self, consulta):
+        ident = (consulta.get("id") or [""])[0]
+        formato = (consulta.get("formato") or ["csv"])[0].lower()
+        resultado = self.app.obter_portfolio(ident)
+        if not resultado:
+            return self._erro("Portfólio não encontrado ou expirado. Refaça o "
+                              "cálculo.", 404)
+        resumo = resultado["resumo"]
+        base = (f"RiskData_portfolio_{resumo['competencia']}_"
+                f"{resumo['cenario']}")
+        if formato in ("xlsx", "excel"):
+            conteudo = mod_portfolio_export.exportar_xlsx(
+                resultado, self.app._contexto_checkpoint(resumo))
+            tipo = ("application/vnd.openxmlformats-officedocument."
+                    "spreadsheetml.sheet")
+            nome = base + ".xlsx"
+        else:
+            conteudo = "\ufeff".encode("utf-8") + \
+                mod_portfolio_export.exportar_csv(resultado).encode("utf-8")
+            tipo = "text/csv; charset=utf-8"
+            nome = base + ".csv"
+        self._responder(200, conteudo, tipo,
+                        {"Content-Disposition": f'attachment; filename="{nome}"'})
 
     def _exportar(self, consulta):
         ident = (consulta.get("id") or [""])[0]
@@ -360,6 +535,13 @@ class Manipulador(BaseHTTPRequestHandler):
             nome = base + ".csv"
         self._responder(200, conteudo, tipo,
                         {"Content-Disposition": f'attachment; filename="{nome}"'})
+
+
+MODELO_PORTFOLIO = (
+    "Nome do Fundo;CNPJ;Valor da Posicao\r\n"
+    "EXEMPLO FUNDO MULTIMERCADO FIC FIM;00.000.000/0001-00;10.000.000,00\r\n"
+    "EXEMPLO FUNDO RENDA FIXA CREDITO PRIVADO;11.111.111/0001-11;5.000.000,00\r\n"
+)
 
 
 def executar(host: str = "127.0.0.1", porta: int = 8000,

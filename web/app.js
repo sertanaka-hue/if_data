@@ -627,6 +627,7 @@
         $("busca").value = "RISK DATA DEMO MULTIMERCADO FIC FIM";
         $("cnpjSelecionado").value = "11111111000191";
         $("dataPesquisa").value = "2026-08-31";
+        if ($("dataPortfolio")) $("dataPortfolio").value = "2026-08-31";
         $("valorPosicao").value = "100000000";
         $("resumoBase").innerHTML = alerta("", "ok", "Carteira de demonstração carregada. ",
           "Estrutura de três níveis com um fundo sem composição publicada, para exercitar " +
@@ -670,7 +671,600 @@
     document.body.removeChild(link);
   }
 
+  // Utilitários compartilhados com o módulo de portfólio e checkpoint.
+  window.RiskData = {
+    api: api, moeda: moeda, moedaCurta: moedaCurta, pct: pct, esc: esc,
+    alerta: alerta, formatarCnpj: formatarCnpj, classeFator: classeFator,
+  };
+
   if (document.readyState === "loading")
     document.addEventListener("DOMContentLoaded", ligar);
   else ligar();
+})();
+
+/* ==========================================================================
+   Portfólio de Cotas e Checkpoint
+   ========================================================================== */
+(function () {
+  "use strict";
+
+  var U = window.RiskData;
+  var $ = function (id) { return document.getElementById(id); };
+
+  var estado = {
+    posicoes: [],
+    importacao: null,
+    resultado: null,
+    checkpoint: null,
+    filtroFundo: "",
+    filtroTexto: "",
+    somentePendentes: false,
+  };
+
+  /* ---------------------------------------------------------- navegação */
+
+  function trocarVisao(nome) {
+    ["consulta", "portfolio", "checkpoint"].forEach(function (v) {
+      var alvo = $("visao" + v.charAt(0).toUpperCase() + v.slice(1));
+      if (alvo) alvo.classList.toggle("oculto", v !== nome);
+    });
+    document.querySelectorAll(".nav-item").forEach(function (b) {
+      b.classList.toggle("ativa", b.dataset.visao === nome);
+    });
+    if (nome === "checkpoint" && !estado.checkpoint) carregarCheckpoint();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  /* ------------------------------------------------------- importação */
+
+  function ligarZonaSolta() {
+    var zona = $("zonaSolta");
+    var campo = $("arquivoPortfolio");
+    if (!zona || !campo) return;
+
+    zona.addEventListener("click", function () { campo.click(); });
+    zona.addEventListener("keydown", function (ev) {
+      if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); campo.click(); }
+    });
+    campo.addEventListener("change", function () {
+      if (campo.files && campo.files[0]) enviarArquivo(campo.files[0]);
+    });
+
+    ["dragenter", "dragover"].forEach(function (evento) {
+      zona.addEventListener(evento, function (ev) {
+        ev.preventDefault(); ev.stopPropagation();
+        zona.classList.add("sobre");
+      });
+    });
+    ["dragleave", "drop"].forEach(function (evento) {
+      zona.addEventListener(evento, function (ev) {
+        ev.preventDefault(); ev.stopPropagation();
+        zona.classList.remove("sobre");
+      });
+    });
+    zona.addEventListener("drop", function (ev) {
+      var arquivos = ev.dataTransfer && ev.dataTransfer.files;
+      if (arquivos && arquivos[0]) enviarArquivo(arquivos[0]);
+    });
+  }
+
+  function lerComoBase64(arquivo) {
+    return new Promise(function (resolver, rejeitar) {
+      var leitor = new FileReader();
+      leitor.onload = function () {
+        var texto = String(leitor.result || "");
+        resolver(texto.slice(texto.indexOf(",") + 1));
+      };
+      leitor.onerror = function () { rejeitar(new Error("Falha ao ler o arquivo.")); };
+      leitor.readAsDataURL(arquivo);
+    });
+  }
+
+  async function enviarArquivo(arquivo) {
+    var zona = $("zonaSolta");
+    $("infoImportacao").innerHTML = "";
+    $("previaPosicoes").innerHTML = "";
+    $("zonaTitulo").textContent = "Lendo " + arquivo.name + "…";
+    zona.classList.remove("carregado");
+
+    try {
+      var conteudo = await lerComoBase64(arquivo);
+      var resposta = await U.api("/api/portfolio/importar", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ arquivo: arquivo.name, conteudo: conteudo }),
+      });
+      estado.importacao = resposta;
+      estado.posicoes = resposta.posicoes || [];
+      zona.classList.add("carregado");
+      $("zonaTitulo").textContent = arquivo.name;
+      $("zonaDetalhe").textContent =
+        estado.posicoes.length + " posição(ões) lida(s) — clique para trocar o arquivo";
+      desenharImportacao();
+      $("cartaoCenarioPortfolio").classList.remove("oculto");
+    } catch (e) {
+      zona.classList.remove("carregado");
+      $("zonaTitulo").textContent = "Arraste a planilha aqui";
+      $("zonaDetalhe").textContent =
+        "ou clique para escolher — .xlsx, .xlsm ou .csv";
+      $("infoImportacao").innerHTML = U.alerta("", "critico",
+        "Não foi possível importar a planilha. ", e.message);
+    }
+  }
+
+  function desenharImportacao() {
+    var d = estado.importacao.diagnostico;
+    var reconhecidas = Object.keys(d.colunas_reconhecidas).map(function (k) {
+      return k + " → “" + d.colunas_reconhecidas[k] + "”";
+    }).join("; ");
+
+    var html = U.alerta("", "ok", "Planilha lida. ",
+      d.posicoes_lidas + " posição(ões), somando " +
+      U.moeda(d.total_informado) + ". Cabeçalho na linha " + d.linha_cabecalho +
+      ". Colunas reconhecidas: " + reconhecidas + ".");
+
+    if (d.colunas_ausentes && d.colunas_ausentes.length) {
+      html += U.alerta("", "info", "Colunas não informadas: " +
+        d.colunas_ausentes.join(", ") + ". ",
+        d.colunas_ausentes.indexOf("valor") !== -1
+          ? "Sem o valor da posição, a carteira de cada fundo será analisada " +
+            "integralmente, sem a proporção do art. 16 da Resolução BCB nº 229/2022."
+          : "Isso não impede o cálculo.");
+    }
+    if (d.linhas_descartadas) {
+      html += U.alerta("", "alerta", d.linhas_descartadas +
+        " linha(s) descartada(s). ", "Valor de posição ausente ou não positivo.");
+    }
+    $("infoImportacao").innerHTML = html;
+
+    var avisadas = estado.posicoes.filter(function (p) { return p.avisos.length; });
+    $("previaPosicoes").innerHTML =
+      '<div class="envolve-tabela" style="margin-top:13px"><table>' +
+      "<thead><tr><th>Linha</th><th>Nome informado</th><th>CNPJ</th>" +
+      '<th class="direita">Valor</th><th>Situação</th></tr></thead><tbody>' +
+      estado.posicoes.map(function (p) {
+        return "<tr" + (p.avisos.length ? ' class="linha-pendente"' : "") + ">" +
+          '<td class="direita">' + p.linha_origem + "</td>" +
+          "<td>" + U.esc(p.nome || "—") + "</td>" +
+          "<td>" + U.esc(p.cnpj_formatado || "—") + "</td>" +
+          '<td class="direita">' + (p.valor === null ? "carteira integral" : U.moeda(p.valor)) + "</td>" +
+          "<td>" + (p.avisos.map(function (a) {
+            return '<span class="pendencia-chip">' + U.esc(a) + "</span>";
+          }).join("") || '<span class="etiqueta fpr-baixo">pronta</span>') + "</td></tr>";
+      }).join("") + "</tbody></table></div>" +
+      (avisadas.length ? "" : "");
+  }
+
+  /* ----------------------------------------------------------- cálculo */
+
+  async function calcular() {
+    var botao = $("btnCalcularPortfolio");
+    $("erroPortfolio").innerHTML = "";
+    botao.disabled = true;
+    botao.innerHTML = '<span class="carregando"></span> Abrindo as carteiras…';
+    try {
+      var cenario = document.querySelector(
+        'input[name="cenarioPortfolio"]:checked').value;
+      var resultado = await U.api("/api/portfolio/calcular", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          posicoes: estado.posicoes,
+          cenario: cenario,
+          data: $("dataPortfolio").value,
+          profundidade: $("profundidadePortfolio").value,
+          info_publica: $("infoPublicaPortfolio").checked,
+          acp: Number($("acpPortfolio").value),
+          metodo_cva: $("metodoCvaPortfolio").value,
+          metodo_ccr: $("metodoCcrPortfolio").value,
+        }),
+      });
+      estado.resultado = resultado;
+      estado.checkpoint = resultado.checkpoint;
+      $("resultadoPortfolio").classList.remove("oculto");
+      desenharResultado();
+      desenharCheckpoint();
+      $("resultadoPortfolio").scrollIntoView({ behavior: "smooth", block: "start" });
+    } catch (e) {
+      $("erroPortfolio").innerHTML = U.alerta("", "critico",
+        "Não foi possível calcular o portfólio. ", e.message);
+    } finally {
+      botao.disabled = false;
+      botao.textContent = "Calcular portfólio";
+    }
+  }
+
+  /* ---------------------------------------------------------- resultado */
+
+  function desenharResultado() {
+    var r = estado.resultado, s = r.resumo, cva = r.cva || {};
+    $("tituloPortfolio").textContent = "Resumo do portfólio — " + s.rotulo;
+
+    $("indicadoresPortfolio").innerHTML = [
+      { k: "Fundos no portfólio", v: String(s.qtd_fundos),
+        c: s.qtd_posicoes + " posição(ões) informada(s)", cl: "" },
+      { k: "Fundos abertos", v: String(s.qtd_fundos_abertos),
+        c: s.qtd_ativos_finais + " ativos finais, " + s.profundidade_maxima + " nível(is)", cl: "" },
+      { k: "Exposição total", v: U.moedaCurta(s.exposicao_total),
+        c: U.moeda(s.exposicao_total), cl: "" },
+      { k: "RWA da parcela", v: U.moedaCurta(s.rwa_total),
+        c: U.moeda(s.rwa_total), cl: "" },
+      { k: "RWA CVA", v: U.moedaCurta(s.rwa_cva),
+        c: cva.calculavel ? "Res. BCB nº 291/2023" : "não apurável", cl: "" },
+      { k: "RWA com CVA", v: U.moedaCurta(s.rwa_com_cva),
+        c: "capital " + U.moedaCurta(s.capital_minimo), cl: "destaque" },
+      { k: "FPR médio ponderado", v: U.pct(s.fpr_medio), c: "RWA ÷ exposição", cl: "" },
+      { k: "Com pendência de dados", v: String(s.qtd_pendencias),
+        c: U.moedaCurta(s.valor_pendente) + " de exposição",
+        cl: s.valor_pendente > 0 ? "aviso" : "" },
+    ].map(function (i) {
+      return '<div class="indicador ' + i.cl + '"><div class="rotulo">' + U.esc(i.k) +
+        '</div><div class="valor">' + U.esc(i.v) + '</div><div class="complemento">' +
+        U.esc(i.c) + "</div></div>";
+    }).join("");
+
+    var avisos = "";
+    if (s.qtd_nao_processadas) {
+      avisos += U.alerta("", "alerta", s.qtd_nao_processadas +
+        " posição(ões) não foram processadas. ",
+        "Os motivos estão detalhados na seção de dados faltantes, no fim desta página.");
+    }
+    avisos += U.alerta("", "info", "Escopo do cálculo. ",
+      s.cenario === "negociacao"
+        ? "O RWA da parcela é o RWA DRC (Resolução BCB nº 313/2023). A parcela RWA CVA " +
+          "é apurada à parte, agregada por contraparte para todo o portfólio " +
+          "(Resolução BCB nº 291/2023, art. 2º). O risco de mercado das posições corre " +
+          "pela parcela RWA MPAD, que não é calculada aqui."
+        : "O RWA da parcela é o RWA CPAD (Resolução BCB nº 229/2022, art. 2º), com cada " +
+          "fundo aberto por transparência na forma dos arts. 16 a 18. A parcela RWA CVA " +
+          "é apurada à parte, agregada por contraparte para todo o portfólio.");
+    $("avisosPortfolio").innerHTML = avisos;
+
+    desenharBarras("rwaPorTipo", r.rwa_por_tipo);
+    desenharTops();
+    desenharTabelaPortfolio();
+    desenharPendenciasPortfolio();
+  }
+
+  function desenharBarras(destino, grupos) {
+    if (!grupos || !grupos.length) { $(destino).innerHTML = ""; return; }
+    var maior = Math.max.apply(null, grupos.map(function (g) { return g.rwa; })) || 1;
+    $(destino).innerHTML = grupos.map(function (g) {
+      return '<div class="barra-grupo"><div class="barra-rotulo">' +
+        "<span><strong>" + U.esc(g.chave) + "</strong> — " + g.qtd +
+        " ativo(s), FPR médio " + U.pct(g.fpr_medio) + '</span><span class="peso">' +
+        U.moeda(g.rwa) + " &nbsp;(" + U.pct(g.participacao_rwa) + ")</span></div>" +
+        '<div class="barra-trilha"><div class="barra-preenchida" style="width:' +
+        (g.rwa / maior * 100).toFixed(2) + '%"></div></div></div>';
+    }).join("");
+  }
+
+  function tabelaTop(titulo, fundos, colunaValor) {
+    return '<h3 style="font-size:13px;margin:4px 0 9px">' + U.esc(titulo) + "</h3>" +
+      '<div class="envolve-tabela" style="margin-bottom:18px"><table><thead><tr>' +
+      "<th>Fundo</th><th>CNPJ</th><th>Categoria</th>" +
+      '<th class="direita">Exposição</th><th class="direita">RWA</th>' +
+      '<th class="direita">FPR médio</th><th class="direita">' +
+      (colunaValor === "rwa" ? "% do RWA" : "% da exposição") +
+      "</th></tr></thead><tbody>" +
+      fundos.map(function (f) {
+        return "<tr><td>" + U.esc(f.nome) + "</td><td>" + U.esc(f.cnpj_formatado) +
+          "</td><td>" + U.esc(f.categoria || "—") + "</td>" +
+          '<td class="direita">' + U.moeda(f.exposicao) + "</td>" +
+          '<td class="direita">' + U.moeda(f.rwa) + "</td>" +
+          '<td class="direita"><span class="etiqueta ' + U.classeFator(f.fpr_medio) +
+          '">' + U.pct(f.fpr_medio) + "</span></td>" +
+          '<td class="direita">' + U.pct(colunaValor === "rwa"
+            ? f.participacao_rwa : f.participacao_exposicao) + "</td></tr>";
+      }).join("") + "</tbody></table></div>";
+  }
+
+  function desenharTops() {
+    var r = estado.resultado;
+    $("topFundos").innerHTML =
+      tabelaTop("Top 5 fundos por exposição", r.top_fundos_exposicao, "exposicao") +
+      tabelaTop("Top 5 fundos por RWA gerado", r.top_fundos_rwa, "rwa");
+  }
+
+  function linhasPortfolio() {
+    var r = estado.resultado;
+    if (!r) return [];
+    var saida = [];
+    r.itens.forEach(function (item) {
+      if (!item.encontrado) return;
+      if (estado.filtroFundo && item.fundo_cnpj !== estado.filtroFundo) return;
+      item.linhas.forEach(function (l) {
+        if (estado.somentePendentes && !(l.pendencias && l.pendencias.length)) return;
+        if (estado.filtroTexto) {
+          var alvo = [l.nome, l.emissor, l.tipo_aplicacao, item.fundo_nome]
+            .join(" ").toLowerCase();
+          if (alvo.indexOf(estado.filtroTexto) === -1) return;
+        }
+        var copia = Object.assign({}, l);
+        copia.fundo_topo = item.fundo_nome;
+        saida.push(copia);
+      });
+    });
+    return saida;
+  }
+
+  function desenharTabelaPortfolio() {
+    var r = estado.resultado;
+    var seletor = $("filtroFundoPortfolio");
+    if (seletor.options.length <= 1) {
+      r.itens.filter(function (i) { return i.encontrado; }).forEach(function (i) {
+        var o = document.createElement("option");
+        o.value = i.fundo_cnpj;
+        o.textContent = i.fundo_nome;
+        seletor.appendChild(o);
+      });
+    }
+
+    $("cabecalhoPortfolio").innerHTML =
+      "<th>Fundo do portfólio</th><th>Nível</th><th>Estrutura</th>" +
+      '<th class="direita">Valor</th><th class="direita">' +
+      (r.resumo.cenario === "negociacao" ? "RW" : "FPR") + "</th>" +
+      "<th>Base normativa</th>" +
+      '<th class="direita">RWA</th><th class="direita">Capital</th><th>Situação</th>';
+
+    var linhas = linhasPortfolio();
+    $("contadorPortfolio").textContent = linhas.length + " linha(s)";
+
+    $("corpoPortfolio").innerHTML = linhas.map(function (l) {
+      var fundo = l.tipo === "FUNDO";
+      var pend = (l.pendencias || []).length > 0;
+      var classes = fundo ? "linha-fundo" : (pend ? "linha-pendente" : "");
+      var situacao = fundo
+        ? '<span class="etiqueta fpr-medio">' + (l.nivel === 0 ? "posição do portfólio"
+            : "cota aberta") + "</span>"
+        : ((l.pendencias || []).map(function (p) {
+            return '<span class="pendencia-chip">' + U.esc(p) + "</span>";
+          }).join("") || '<span class="etiqueta fpr-baixo">enquadrado</span>');
+
+      return '<tr class="' + classes + '">' +
+        "<td>" + U.esc(l.fundo_topo) + "</td>" +
+        '<td><span class="nivel-marca">N' + l.nivel + "</span></td>" +
+        '<td class="estrutura">' + U.esc(l.estrutura) +
+          (fundo && l.cnpj_formatado ? '<span class="base-legal">' +
+            U.esc(l.cnpj_formatado) + (l.categoria ? " · " + U.esc(l.categoria) : "") +
+            "</span>" : "") +
+          (!fundo && (l.tipo_aplicacao || l.emissor) ? '<span class="base-legal">' +
+            U.esc(l.tipo_aplicacao || "") + (l.emissor ? " · " + U.esc(l.emissor) : "") +
+            "</span>" : "") + "</td>" +
+        '<td class="direita">' + (l.valor === null ? "—" : U.moeda(l.valor)) + "</td>" +
+        '<td class="direita">' + (l.fator === null || l.fator === undefined ? "—" :
+          '<span class="etiqueta ' + U.classeFator(l.fator) + '">' +
+          U.esc(l.fator_pct) + "</span>") + "</td>" +
+        "<td>" + (l.artigo ? '<span class="artigo">' + U.esc(l.artigo) +
+          '</span><span class="base-legal">' + U.esc(l.resolucao) + "</span>" +
+          (l.descricao_regra ? '<span class="base-legal resumo-regra">' +
+            U.esc(String(l.descricao_regra).slice(0, 90)) +
+            (String(l.descricao_regra).length > 90 ? "…" : "") + "</span>" : "")
+          : '<span class="base-legal">soma dos ativos abaixo</span>') + "</td>" +
+        '<td class="direita">' + U.moeda(l.rwa) + "</td>" +
+        '<td class="direita">' + U.moeda(l.capital) + "</td>" +
+        "<td>" + situacao + "</td></tr>";
+    }).join("");
+  }
+
+  function desenharPendenciasPortfolio() {
+    var r = estado.resultado;
+    var html = "";
+
+    if (r.nao_processadas && r.nao_processadas.length) {
+      html += '<h3 style="font-size:13px;margin:0 0 9px">Posições não processadas</h3>' +
+        '<div class="envolve-tabela" style="margin-bottom:18px"><table><thead><tr>' +
+        "<th>Linha do arquivo</th><th>Nome informado</th><th>CNPJ informado</th>" +
+        "<th>Motivo</th></tr></thead><tbody>" +
+        r.nao_processadas.map(function (n) {
+          return '<tr class="linha-critica"><td class="direita">' + n.linha + "</td>" +
+            "<td>" + U.esc(n.nome || "—") + "</td><td>" +
+            U.esc(n.cnpj ? U.formatarCnpj(n.cnpj) : "—") + "</td>" +
+            "<td>" + U.esc(n.motivo) + "</td></tr>";
+        }).join("") + "</tbody></table></div>";
+    }
+
+    if (r.pendencias && r.pendencias.length) {
+      html += '<h3 style="font-size:13px;margin:0 0 9px">Dados faltantes</h3>' +
+        U.alerta("", "alerta", "Enquanto o dado não é fornecido, o tratamento " +
+          "conservador do normativo é aplicado. ",
+          "Alimente a planilha de enriquecimento para eliminar estas pendências.") +
+        '<div class="envolve-tabela" style="margin-top:12px"><table><thead><tr>' +
+        "<th>Dado faltante</th><th class='direita'>Ocorrências</th>" +
+        "<th class='direita'>Exposição afetada</th></tr></thead><tbody>" +
+        r.pendencias.map(function (p) {
+          return "<tr><td>" + U.esc(p.descricao) + '</td><td class="direita">' +
+            p.ocorrencias + '</td><td class="direita">' +
+            U.moeda(p.valor_afetado) + "</td></tr>";
+        }).join("") + "</tbody></table></div>";
+    }
+
+    if (!html) {
+      html = U.alerta("", "ok", "Nenhuma pendência. ",
+        "Todas as posições foram processadas e todos os ativos finais enquadrados.");
+    }
+    $("pendPortfolio").innerHTML = html;
+  }
+
+  /* --------------------------------------------------------- checkpoint */
+
+  async function carregarCheckpoint() {
+    try {
+      estado.checkpoint = await U.api("/api/checkpoint");
+      desenharCheckpoint();
+    } catch (e) {
+      $("corpoCheckpoint").innerHTML = U.alerta("", "critico",
+        "Não foi possível carregar o checkpoint. ", e.message);
+    }
+  }
+
+  function desenharCheckpoint() {
+    var c = estado.checkpoint;
+    if (!c) return;
+
+    $("resumoCheckpoint").innerHTML =
+      '<div class="grade-resumo">' + [
+        { k: "Parâmetros no motor", v: String(c.total), c: "todos listados abaixo" },
+        { k: "Com base normativa", v: String(c.com_base_legal),
+          c: "resolução e artigo identificados" },
+        { k: "Sem base normativa", v: String(c.sem_base_legal),
+          c: "operacionais ou de entrada de dados" },
+        { k: "Configuráveis", v: String(c.configuraveis),
+          c: "definidos na consulta, não pelo normativo" },
+      ].map(function (i) {
+        return '<div class="indicador"><div class="rotulo">' + U.esc(i.k) +
+          '</div><div class="valor">' + U.esc(i.v) + '</div><div class="complemento">' +
+          U.esc(i.c) + "</div></div>";
+      }).join("") + "</div>" +
+      U.alerta("", "info", "Para conferência contra a parametrização da instituição. ",
+        "Cada linha traz o valor aplicado pelo Risk Data e o dispositivo que o " +
+        "originou. Os parâmetros sem base normativa são decisões operacionais do " +
+        "sistema ou dados que precisam vir de fora da CDA — é onde a divergência " +
+        "costuma aparecer.");
+
+    var seletor = $("filtroSecaoCheckpoint");
+    if (seletor.options.length <= 1) {
+      c.secoes.forEach(function (s) {
+        var o = document.createElement("option");
+        o.value = s.secao; o.textContent = s.secao;
+        seletor.appendChild(o);
+      });
+    }
+    filtrarCheckpoint();
+  }
+
+  function filtrarCheckpoint() {
+    var c = estado.checkpoint;
+    if (!c) return;
+    var termo = ($("filtroCheckpoint").value || "").toLowerCase().trim();
+    var secaoAlvo = $("filtroSecaoCheckpoint").value;
+    var semNorma = $("filtroSemNorma").checked;
+
+    var total = 0;
+    var html = c.secoes.map(function (secao) {
+      if (secaoAlvo && secao.secao !== secaoAlvo) return "";
+      var parametros = secao.parametros.filter(function (p) {
+        if (semNorma && p.resolucao) return false;
+        if (!termo) return true;
+        return [p.nome, p.artigo, p.resolucao, p.observacao, String(p.valor_exibicao)]
+          .join(" ").toLowerCase().indexOf(termo) !== -1;
+      });
+      if (!parametros.length) return "";
+      total += parametros.length;
+
+      return '<div class="secao-checkpoint"><h3>' + U.esc(secao.secao) +
+        "<span>" + parametros.length + " parâmetro(s)</span></h3>" +
+        '<div class="envolve-tabela"><table><thead><tr>' +
+        "<th>Parâmetro</th><th>Valor aplicado</th><th>Resolução</th><th>Artigo</th>" +
+        "<th>Observação</th></tr></thead><tbody>" +
+        parametros.map(function (p) {
+          return "<tr" + (p.resolucao ? "" : ' class="linha-pendente"') + ">" +
+            "<td>" + U.esc(p.nome) +
+              (p.configuravel ? ' <span class="marca-config">configurável</span>' : "") +
+              (p.resolucao ? "" : ' <span class="marca-sem-norma">sem base normativa</span>') +
+              ((p.requer && p.requer.length)
+                ? '<span class="base-legal">exige: ' +
+                  U.esc(p.requer.join("; ")) + "</span>" : "") + "</td>" +
+            '<td class="valor-param">' + U.esc(p.valor_exibicao) + "</td>" +
+            "<td>" + U.esc(p.resolucao || "—") + "</td>" +
+            '<td><span class="artigo">' + U.esc(p.artigo || "—") + "</span></td>" +
+            '<td class="obs-param">' + U.esc(p.observacao || "") + "</td></tr>";
+        }).join("") + "</tbody></table></div></div>";
+    }).join("");
+
+    $("contadorCheckpoint").textContent = total + " de " + c.total + " parâmetros";
+    $("corpoCheckpoint").innerHTML = html ||
+      '<p class="vazio">Nenhum parâmetro corresponde ao filtro.</p>';
+  }
+
+  function exportarCheckpointCsv() {
+    var c = estado.checkpoint;
+    if (!c) return;
+    var linhas = [["Secao", "Parametro", "Valor aplicado", "Resolucao", "Artigo",
+                   "Configuravel", "Dados exigidos", "Observacao"]];
+    c.secoes.forEach(function (s) {
+      s.parametros.forEach(function (p) {
+        linhas.push([s.secao, p.nome, p.valor_exibicao, p.resolucao || "",
+                     p.artigo || "", p.configuravel ? "Sim" : "Nao",
+                     (p.requer || []).join("; "), p.observacao || ""]);
+      });
+    });
+    var csv = "﻿" + linhas.map(function (linha) {
+      return linha.map(function (celula) {
+        var texto = String(celula === null || celula === undefined ? "" : celula);
+        return /[;"\n\r]/.test(texto) ? '"' + texto.replace(/"/g, '""') + '"' : texto;
+      }).join(";");
+    }).join("\r\n");
+
+    var blob = new Blob([csv], { type: "text/csv;charset=utf-8" });
+    var url = URL.createObjectURL(blob);
+    var link = document.createElement("a");
+    link.href = url;
+    link.download = "RiskData_checkpoint_parametros.csv";
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+    setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+  }
+
+  /* ------------------------------------------------------------ eventos */
+
+  function ligarPortfolio() {
+    var hoje = new Date().toISOString().slice(0, 10);
+    if ($("dataPortfolio")) $("dataPortfolio").value = hoje;
+
+    document.querySelectorAll(".nav-item").forEach(function (b) {
+      b.addEventListener("click", function () { trocarVisao(b.dataset.visao); });
+    });
+
+    ligarZonaSolta();
+
+    document.querySelectorAll('input[name="cenarioPortfolio"]').forEach(function (r) {
+      r.addEventListener("change", function () {
+        document.querySelectorAll(".escolha").forEach(function (e) {
+          var entrada = e.querySelector("input");
+          e.classList.toggle("marcada", entrada && entrada.checked);
+        });
+      });
+    });
+
+    $("btnCalcularPortfolio").addEventListener("click", calcular);
+
+    $("filtroFundoPortfolio").addEventListener("change", function () {
+      estado.filtroFundo = this.value; desenharTabelaPortfolio();
+    });
+    $("filtroTextoPortfolio").addEventListener("input", function () {
+      estado.filtroTexto = (this.value || "").toLowerCase().trim();
+      desenharTabelaPortfolio();
+    });
+    $("filtroPendPortfolio").addEventListener("change", function () {
+      estado.somentePendentes = this.checked; desenharTabelaPortfolio();
+    });
+
+    $("btnPortCsv").addEventListener("click", function () { exportarPortfolio("csv"); });
+    $("btnPortXlsx").addEventListener("click", function () { exportarPortfolio("xlsx"); });
+    $("btnPortImprimir").addEventListener("click", function () { window.print(); });
+
+    ["filtroCheckpoint", "filtroSecaoCheckpoint", "filtroSemNorma"].forEach(function (id) {
+      var alvo = $(id);
+      if (alvo) alvo.addEventListener("input", filtrarCheckpoint);
+      if (alvo) alvo.addEventListener("change", filtrarCheckpoint);
+    });
+    $("btnCheckCsv").addEventListener("click", exportarCheckpointCsv);
+    $("btnCheckImprimir").addEventListener("click", function () { window.print(); });
+  }
+
+  function exportarPortfolio(formato) {
+    if (!estado.resultado) return;
+    var link = document.createElement("a");
+    link.href = "/api/portfolio/exportar?id=" +
+      encodeURIComponent(estado.resultado.id) + "&formato=" + formato;
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+  }
+
+  if (document.readyState === "loading")
+    document.addEventListener("DOMContentLoaded", ligarPortfolio);
+  else ligarPortfolio();
 })();

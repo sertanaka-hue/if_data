@@ -175,6 +175,110 @@ subestimado nessa medida.
 
 ---
 
+## Portfólio de Cotas
+
+Módulo para processar **várias posições de uma vez**. Arraste uma planilha Excel
+(.xlsx) ou CSV com as cotas detidas, escolha o cenário e o sistema abre cada
+fundo por transparência, consolida o portfólio inteiro e gera o relatório.
+
+### O arquivo de entrada
+
+Basta uma linha de cabeçalho e uma linha por posição. O botão **Baixar modelo**
+gera um arquivo pronto.
+
+| Coluna | Obrigatória | Sinônimos aceitos |
+| --- | --- | --- |
+| CNPJ | sim | `cnpj`, `cnpj do fundo`, `cnpj da classe`, `cpf/cnpj`, `documento` |
+| Nome do fundo | não | `nome`, `fundo`, `denominacao`, `razao social`, `produto` |
+| Valor da posição | não | `valor`, `posicao`, `saldo`, `valor aplicado`, `financeiro`, `exposicao` |
+| Quantidade | não | `quantidade`, `qtd`, `cotas` |
+
+O cabeçalho não precisa estar na primeira linha — planilhas com título no topo
+são reconhecidas. Números aceitam formato brasileiro (`1.234.567,89`) ou
+americano. Sem CNPJ válido, o fundo é procurado pelo nome na base da CVM. Sem o
+valor da posição, a carteira é analisada integralmente, sem a proporção do
+art. 16.
+
+### Os dois cenários
+
+O cálculo roda em um cenário por vez, escolhido na tela:
+
+1. **Carteira bancária** — RWA<sub>CPAD</sub>, Resolução BCB nº 229/2022, art. 2º
+2. **Carteira de negociação** — RWA<sub>DRC</sub>, Resolução BCB nº 313/2023, art. 3º
+
+A parcela RWA<sub>CVA</sub> é apurada uma única vez sobre os derivativos de
+**todo** o portfólio, porque a agregação do art. 2º da Resolução BCB nº 291/2023
+é por contraparte e atravessa os fundos — um mesmo banco aparecendo em três
+fundos é uma exposição só. Ela entra nos dois cenários (art. 3º).
+
+### O resumo no dashboard
+
+- **Quantidade de fundos** — no portfólio e abertos no look-through
+- **RWA por tipo de ativo** — classe do ativo final, com FPR médio e participação
+- **Top 5 fundos por exposição**
+- **Top 5 fundos por RWA gerado**
+- Exposição, RWA da parcela, RWA<sub>CVA</sub>, RWA combinado, capital e FPR médio
+
+### O relatório exportado
+
+**CSV** e **Excel**, ambos com a explosão hierárquica: cada fundo do portfólio
+com seus ativos abaixo e, quando há cotas de outros fundos, esses fundos abertos
+no nível seguinte, indentados.
+
+```
+RISK DATA DEMO MULTIMERCADO FIC FIM                    100.000.000,00   247,65%
+├─ LETRA FINANCEIRA DO TESOURO 01/03/2029               14.000.000,00        0%   Art. 23, I
+└─ SALDO EM CONTA CORRENTE                               1.000.000,00        0%   Art. 23, II
+├─ RISK DATA DEMO CREDITO PRIVADO MASTER FI RF          60.000.000,00   316,92%
+    ├─ NOTA DO TESOURO NACIONAL SERIE B 15/05/2035      15.000.000,00        0%   Art. 23, I
+    ├─ DEBENTURE VALE S.A. 2028                         12.000.000,00       65%   Art. 35
+    ├─ CERTIFICADO DE RECEBIVEIS IMOBILIARIOS            4.500.000,00     1250%   Art. 62
+    └─ RISK DATA DEMO FIDC MULTISETORIAL SENIOR          9.000.000,00     1250%   Art. 59, II
+```
+
+A linha do fundo soma os ativos abaixo dela. O Excel sai com dez abas: Resumo,
+RWA por tipo, RWA por artigo, Fundos, Top 5, Explosão de ativos, Dados faltantes,
+Não processadas, RWA CVA e Checkpoint.
+
+O leitor e o escritor de XLSX são escritos sobre `zipfile` e XML da biblioteca
+padrão, mantendo a instalação sem dependências externas.
+
+---
+
+## Checkpoint
+
+Seção do dashboard que lista **todo parâmetro aplicado pelo motor**, com o valor,
+a resolução e o artigo que o originaram — para conferir contra a parametrização
+vigente na instituição. São 151 parâmetros em sete seções, na ordem em que
+entram no cálculo:
+
+| Seção | Conteúdo |
+| --- | --- |
+| 1. Requerimento de capital | Fator F, multiplicador 1/F, ACP |
+| 2. Abertura do fundo | Arts. 16 a 18 e 59: proporção, defasagens, majoração, teto, vedação de inferência |
+| 3. FPR — carteira bancária | As 44 regras da Resolução BCB nº 229/2022 |
+| 4. RW e fator de perda — negociação | As 25 regras da Resolução BCB nº 313/2023, mais os fatores do art. 6º |
+| 5. RWA<sub>CVA</sub> | Fórmulas, fatores de escala, correlação, decaimento, alfa, exclusões |
+| 6. Escolhas desta execução | O que foi selecionado na consulta, não fixado pelo normativo |
+| 7. Dados exigidos fora da CDA | Os campos que a planilha de enriquecimento alimenta |
+
+Três marcações importam na conferência:
+
+- **sem base normativa** (44 parâmetros) — decisões operacionais do Risk Data ou
+  dados de entrada. É aqui que a divergência costuma estar, e cada um traz a
+  explicação do que faz e por quê.
+- **configurável** (12 parâmetros) — definido na consulta, não pelo normativo.
+- **exige** — os campos que a regra precisa e que a CDA não fornece.
+
+Duas divergências conhecidas estão declaradas explicitamente no Checkpoint: o
+RWA<sub>DRC</sub> não reconhece compensação com posições vendidas (arts. 7º e 9º)
+e o RWA<sub>CVA</sub> agrega por contraparte sem conjunto de compensação.
+
+O Checkpoint é exportável em CSV pela própria tela e sai como aba do Excel do
+portfólio, para conferência lado a lado.
+
+---
+
 ## Planilha de enriquecimento
 
 A CDA informa o que o fundo detém, mas não os atributos de contraparte que
@@ -265,12 +369,16 @@ riskdata/
   enriquecimento.py  planilha de atributos ausentes na CDA
   lookthrough.py  abertura recursiva com as travas dos arts. 17 e 18
   cva.py          parcela RWACVA (Resolução BCB nº 291/2023)
+  planilha.py     leitor e escritor de XLSX sobre a biblioteca padrão
+  portfolio.py    Portfólio de Cotas: importação e consolidação
+  portfolio_export.py  relatório do portfólio em CSV e Excel
+  checkpoint.py   inventário de parâmetros com a base normativa
   engine.py       motores RWACPAD, RWADRC e RWACVA e consolidação
   report.py       montagem do relatório e exportadores CSV/XML
   server.py       API HTTP e servidor da interface
   demo.py         carteira sintética de demonstração
 web/              interface Risk Data (HTML, CSS e JavaScript)
-samples/          planilha de enriquecimento de exemplo
+samples/          planilhas de exemplo (enriquecimento e portfólio)
 docs/             normativos de referência
 tests/            verificação dos cálculos
 ```

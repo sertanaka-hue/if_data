@@ -359,6 +359,10 @@ class RepositorioCVM:
         self.con.executemany(
             "INSERT INTO carteira VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)", lote)
 
+    def competencia_disponivel(self, competencia: str) -> bool:
+        """True quando há ao menos uma posição de carteira na competência."""
+        return self._contar_carteira(so_digitos(competencia)[:6]) > 0
+
     def _contar_carteira(self, competencia: str) -> int:
         return self.con.execute(
             "SELECT COUNT(*) c FROM carteira WHERE competencia = ?",

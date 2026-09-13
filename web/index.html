@@ -62,6 +62,26 @@
     </div>
   </section>
 
+  <nav class="navegacao nao-imprimir" id="navegacao">
+    <button class="nav-item ativa" data-visao="consulta" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      Consulta de fundo
+    </button>
+    <button class="nav-item" data-visao="portfolio" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18v13H3zM3 7l2-3h14l2 3M9 12h6"/></svg>
+      Portfólio de cotas
+    </button>
+    <button class="nav-item" data-visao="checkpoint" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3 6-6M21 12a9 9 0 1 1-6.2-8.6"/></svg>
+      Checkpoint
+    </button>
+  </nav>
+
+  <div id="visaoConsulta" class="visao">
+
   <!-- --------------------------------------------------- consulta -->
   <section class="cartao nao-imprimir">
     <div class="cartao-cabecalho">
@@ -219,6 +239,208 @@
       Carregue a base da CVM para a competência desejada e informe o CNPJ ou o nome do fundo.</p>
     </div>
   </div>
+
+  </div><!-- fim visaoConsulta -->
+
+  <!-- =============================================== PORTFÓLIO DE COTAS -->
+  <div id="visaoPortfolio" class="visao oculto">
+
+    <section class="cartao nao-imprimir">
+      <div class="cartao-cabecalho">
+        <h2>Importar portfólio</h2>
+        <span class="legenda">Planilha Excel (.xlsx) ou CSV com as cotas detidas</span>
+        <div class="topo-espaco"></div>
+        <a class="botao secundario" id="btnModelo" href="/api/portfolio/modelo"
+           download>Baixar modelo</a>
+      </div>
+      <div class="cartao-corpo">
+        <div class="solta" id="zonaSolta" tabindex="0" role="button"
+             aria-label="Arraste a planilha ou clique para escolher">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M17 8l-5-5-5 5M12 3v12"/>
+          </svg>
+          <strong id="zonaTitulo">Arraste a planilha aqui</strong>
+          <span id="zonaDetalhe">ou clique para escolher — .xlsx, .xlsm ou .csv,
+            com as colunas de nome do fundo, CNPJ e valor da posição</span>
+        </div>
+        <input type="file" id="arquivoPortfolio" accept=".csv,.xlsx,.xlsm,.txt" hidden>
+        <div id="infoImportacao" style="margin-top:14px"></div>
+        <div id="previaPosicoes"></div>
+      </div>
+    </section>
+
+    <section class="cartao nao-imprimir oculto" id="cartaoCenarioPortfolio">
+      <div class="cartao-cabecalho">
+        <h2>Cenário de cálculo</h2>
+        <span class="legenda">Escolha o livro em que as cotas estão classificadas</span>
+      </div>
+      <div class="cartao-corpo">
+        <div class="escolhas">
+          <label class="escolha marcada" id="escolhaBancaria">
+            <input type="radio" name="cenarioPortfolio" value="bancaria" checked>
+            <span>
+              <span class="titulo">1. Carteira bancária</span>
+              <span class="detalhe">Soma das exposições ponderadas pelos respectivos
+                FPR, com a carteira aberta por transparência.</span>
+              <span class="norma">RWA<sub>CPAD</sub> · Resolução BCB nº 229/2022, art. 2º</span>
+            </span>
+          </label>
+          <label class="escolha" id="escolhaNegociacao">
+            <input type="radio" name="cenarioPortfolio" value="negociacao">
+            <span>
+              <span class="titulo">2. Carteira de negociação</span>
+              <span class="detalhe">JTD por instrumento e requerimento por categoria,
+                multiplicado por 12,5.</span>
+              <span class="norma">RWA<sub>DRC</sub> · Resolução BCB nº 313/2023, art. 3º</span>
+            </span>
+          </label>
+        </div>
+
+        <div class="grade-consulta" style="grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));">
+          <div class="campo">
+            <label for="dataPortfolio">Data da pesquisa</label>
+            <input type="date" id="dataPortfolio">
+          </div>
+          <div class="campo">
+            <label for="profundidadePortfolio">Níveis de abertura</label>
+            <select id="profundidadePortfolio">
+              <option value="1">1 nível</option>
+              <option value="2">2 níveis</option>
+              <option value="3">3 níveis</option>
+              <option value="6" selected>6 níveis (padrão)</option>
+              <option value="10">10 níveis</option>
+            </select>
+          </div>
+          <div class="campo">
+            <label for="acpPortfolio">ACP de conservação</label>
+            <select id="acpPortfolio">
+              <option value="0">Sem adicional (8,0%)</option>
+              <option value="0.025" selected>2,5% — total 10,5%</option>
+              <option value="0.035">3,5% — total 11,5%</option>
+            </select>
+          </div>
+          <div class="campo">
+            <label for="metodoCvaPortfolio">Abordagem do RWA<sub>CVA</sub></label>
+            <select id="metodoCvaPortfolio">
+              <option value="alternativa" selected>Alternativa — art. 2º, § 2º</option>
+              <option value="completa">Completa — art. 2º, caput</option>
+            </select>
+          </div>
+          <div class="campo">
+            <label for="metodoCcrPortfolio">Exposição do derivativo</label>
+            <select id="metodoCcrPortfolio">
+              <option value="sa-ccr" selected>SA-CCR — Anexo I</option>
+              <option value="cem">CEM — Anexo II</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="linha-botoes" style="margin-top:15px">
+          <button class="botao" id="btnCalcularPortfolio" type="button">Calcular portfólio</button>
+          <label class="check" title="Art. 17, § 7º da Resolução BCB nº 229/2022">
+            <input type="checkbox" id="infoPublicaPortfolio" checked>
+            Informação de domínio público ou fornecida pelo administrador
+          </label>
+        </div>
+        <div id="erroPortfolio" style="margin-top:13px"></div>
+      </div>
+    </section>
+
+    <div id="resultadoPortfolio" class="oculto">
+
+      <section class="cartao">
+        <div class="cartao-cabecalho">
+          <h2 id="tituloPortfolio">Resumo do portfólio</h2>
+          <div class="topo-espaco"></div>
+          <div class="linha-botoes nao-imprimir">
+            <button class="botao secundario" id="btnPortCsv" type="button">Exportar CSV</button>
+            <button class="botao secundario" id="btnPortXlsx" type="button">Exportar Excel</button>
+            <button class="botao escuro" id="btnPortImprimir" type="button">Imprimir / PDF</button>
+          </div>
+        </div>
+        <div class="cartao-corpo">
+          <div class="grade-resumo" id="indicadoresPortfolio"></div>
+          <div id="avisosPortfolio" style="margin-top:16px"></div>
+        </div>
+      </section>
+
+      <section class="cartao">
+        <div class="cartao-cabecalho">
+          <h2>RWA por tipo de ativo</h2>
+          <span class="legenda">Classe do ativo final, após a abertura de todas as cotas</span>
+        </div>
+        <div class="cartao-corpo" id="rwaPorTipo"></div>
+      </section>
+
+      <section class="cartao">
+        <div class="cartao-cabecalho">
+          <h2>Maiores posições</h2>
+          <span class="legenda">Top 5 por exposição e top 5 por RWA gerado</span>
+        </div>
+        <div class="cartao-corpo" id="topFundos"></div>
+      </section>
+
+      <section class="cartao">
+        <div class="cartao-cabecalho">
+          <h2>Explosão de ativos por fundo</h2>
+          <span class="legenda">Hierarquia completa: cada cota aberta sob o fundo que a detém</span>
+        </div>
+        <div class="cartao-corpo">
+          <div class="filtros nao-imprimir">
+            <select id="filtroFundoPortfolio"><option value="">Todos os fundos do portfólio</option></select>
+            <input type="text" id="filtroTextoPortfolio" placeholder="Filtrar por ativo ou emissor…">
+            <label class="check"><input type="checkbox" id="filtroPendPortfolio">
+              Apenas linhas com pendência</label>
+            <div class="topo-espaco"></div>
+            <span class="legenda" id="contadorPortfolio"></span>
+          </div>
+          <div class="envolve-tabela">
+            <table>
+              <thead><tr id="cabecalhoPortfolio"></tr></thead>
+              <tbody id="corpoPortfolio"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="cartao" id="cartaoPendPortfolio">
+        <div class="cartao-cabecalho">
+          <h2>Dados faltantes e posições não processadas</h2>
+        </div>
+        <div class="cartao-corpo" id="pendPortfolio"></div>
+      </section>
+
+    </div>
+  </div><!-- fim visaoPortfolio -->
+
+  <!-- ===================================================== CHECKPOINT -->
+  <div id="visaoCheckpoint" class="visao oculto">
+    <section class="cartao">
+      <div class="cartao-cabecalho">
+        <h2>Checkpoint de parâmetros</h2>
+        <span class="legenda">Todo parâmetro aplicado pelo motor, com a resolução e o
+          artigo que o originaram</span>
+        <div class="topo-espaco"></div>
+        <div class="linha-botoes nao-imprimir">
+          <button class="botao secundario" id="btnCheckCsv" type="button">Exportar CSV</button>
+          <button class="botao escuro" id="btnCheckImprimir" type="button">Imprimir / PDF</button>
+        </div>
+      </div>
+      <div class="cartao-corpo">
+        <div id="resumoCheckpoint"></div>
+        <div class="filtros nao-imprimir" style="margin-top:14px">
+          <input type="text" id="filtroCheckpoint" placeholder="Filtrar por parâmetro, artigo ou resolução…">
+          <select id="filtroSecaoCheckpoint"><option value="">Todas as seções</option></select>
+          <label class="check"><input type="checkbox" id="filtroSemNorma">
+            Apenas parâmetros sem base normativa</label>
+          <div class="topo-espaco"></div>
+          <span class="legenda" id="contadorCheckpoint"></span>
+        </div>
+        <div id="corpoCheckpoint"></div>
+      </div>
+    </section>
+  </div><!-- fim visaoCheckpoint -->
 
   <p class="rodape">
     <strong>Risk Data</strong> — apuração de FPR e RWA sobre a carteira aberta por transparência.<br>

@@ -133,9 +133,12 @@ def semear(repositorio, competencia: str = COMPETENCIA_DEMO,
         "VALUES (?,?,?,?,0,0,0)",
         [(competencia, c, data_base, pl) for c, _, _, _, _, _, pl in FUNDOS])
 
-    con.execute(
+    # Registra a competência como carregada: os dados estão de fato no banco,
+    # e sem isso a checagem de disponibilidade do servidor não a enxerga.
+    con.executemany(
         "INSERT OR REPLACE INTO controle (chave, valor, atualizado_em) "
-        "VALUES (?, 'ok', ?)", (f"demo:{competencia}", data_base))
+        "VALUES (?, 'ok', ?)",
+        [(f"demo:{competencia}", data_base), (f"cda:{competencia}", data_base)])
     con.commit()
     return {"fundos": len(FUNDOS), "posicoes": len(CARTEIRAS),
             "competencia": competencia, "data_base": data_base,
