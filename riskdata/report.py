@@ -168,15 +168,11 @@ def montar_relatorio(resultado: ResultadoLookthrough, competencia: str,
             },
         },
         "normativos": [
-            {"resolucao": reg.RES_229, "objeto": "RWACPAD - risco de crédito, "
-             "abordagem padronizada; arts. 16 a 18 (fundos) e 59 e 60 (FPR de cotas)"},
-            {"resolucao": reg.RES_313, "objeto": "RWADRC - risco de crédito dos "
-             "instrumentos da carteira de negociação"},
-            {"resolucao": reg.RES_291, "objeto": "RWACVA - variação do valor dos "
-             "derivativos pela qualidade creditícia da contraparte"},
-            {"resolucao": reg.RES_202, "objeto": "RWASP - risco operacional"},
-            {"resolucao": reg.CIRC_3809, "objeto": "Instrumentos mitigadores do "
-             "risco de crédito"},
+            {"resolucao": resolucao, "artigo": artigo,
+             "objeto": f"{sigla} - {nome}",
+             "calculado": situacao == "calculado", "observacao": observacao}
+            for sigla, nome, resolucao, artigo, situacao, observacao
+            in reg.MAPA_PARCELAS
         ],
     }
 

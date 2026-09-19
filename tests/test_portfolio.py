@@ -388,3 +388,92 @@ class TesteCheckpoint(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
+
+
+class TestePerimetroRegulatorio(unittest.TestCase):
+    """Mapa de parcelas do RWA e exatidão das citações.
+
+    Conferido contra o catálogo de normativos prudenciais mantido pela área
+    (146 normas BCB/CMN e BIS), que apontou três citações erradas no motor.
+    """
+
+    def test_parcelas_calculadas_sao_exatamente_tres(self):
+        calculadas = [p[0] for p in reg.MAPA_PARCELAS if p[4] == "calculado"]
+        self.assertEqual(sorted(calculadas), ["RWACPAD", "RWACVA", "RWADRC"])
+
+    def test_toda_parcela_declara_norma_situacao_e_observacao(self):
+        for sigla, nome, resolucao, artigo, situacao, observacao in reg.MAPA_PARCELAS:
+            self.assertTrue(sigla, "parcela sem sigla")
+            self.assertTrue(nome, sigla)
+            self.assertTrue(resolucao, sigla)
+            self.assertTrue(artigo, sigla)
+            self.assertIn(situacao, ("calculado", "não calculado"), sigla)
+            self.assertTrue(observacao, sigla)
+
+    def test_parcelas_de_risco_de_mercado_estao_declaradas_como_nao_calculadas(self):
+        """RWAMPAD e componentes ficam fora: sem isso o total parece o RWA todo."""
+        mercado = {"RWAJUR1", "RWAJUR2", "RWAJUR3", "RWAJUR4", "RWAACS",
+                   "RWACOM", "RWACAM", "RWAMINT", "RWASENS"}
+        nao_calculadas = {p[0] for p in reg.MAPA_PARCELAS if p[4] != "calculado"}
+        self.assertTrue(mercado.issubset(nao_calculadas))
+
+    def test_res_202_e_servicos_de_pagamento_e_nao_risco_operacional(self):
+        """O risco operacional é a Res. BCB 356/2023, não a 202/2022."""
+        por_sigla = {p[0]: p for p in reg.MAPA_PARCELAS}
+        self.assertEqual(por_sigla["RWASP"][2], reg.RES_202)
+        self.assertIn("pagamento", por_sigla["RWASP"][1].lower())
+        self.assertEqual(por_sigla["RWAOPAD"][2], reg.RES_356)
+        self.assertIn("operacional", por_sigla["RWAOPAD"][1].lower())
+
+    def test_datas_das_resolucoes_no_cabecalho_do_modulo(self):
+        """Datas conferidas contra o catálogo e contra os PDFs oficiais."""
+        import inspect
+        doc = inspect.getdoc(reg) or ""
+        self.assertIn("nº 313, de 26/4/2023", doc)
+        self.assertIn("nº 291, de 8/2/2023", doc)
+        self.assertIn("nº 229, de 12/5/2022", doc)
+        self.assertNotIn("11/4/2023", doc)
+        self.assertNotIn("16/2/2023", doc)
+
+    def test_normas_de_apoio_nao_sao_parcelas(self):
+        siglas = {p[0] for p in reg.MAPA_PARCELAS}
+        for resolucao, artigo, observacao in reg.NORMAS_DE_APOIO:
+            self.assertNotIn(resolucao, siglas)
+            self.assertTrue(artigo and observacao, resolucao)
+
+    def test_checkpoint_abre_com_a_secao_de_perimetro(self):
+        inventario = mod_checkpoint.como_dicionario(None)
+        primeira = inventario["secoes"][0]
+        self.assertTrue(primeira["secao"].startswith("0."))
+        self.assertEqual(len(primeira["parametros"]),
+                         len(reg.MAPA_PARCELAS) + len(reg.NORMAS_DE_APOIO))
+
+    def test_checkpoint_separa_calculadas_de_nao_calculadas(self):
+        inventario = mod_checkpoint.como_dicionario(None)
+        self.assertEqual(sorted(inventario["parcelas_calculadas"]),
+                         ["RWACPAD", "RWACVA", "RWADRC"])
+        self.assertGreaterEqual(len(inventario["parcelas_nao_calculadas"]), 10)
+
+    def test_parcela_nao_calculada_diz_isso_no_valor(self):
+        inventario = mod_checkpoint.como_dicionario(None)
+        primeira = inventario["secoes"][0]
+        nao = [p for p in primeira["parametros"]
+               if p["valor_exibicao"].startswith("NÃO calculado")]
+        self.assertGreaterEqual(len(nao), 10)
+
+
+class TesteNormativosNoRelatorio(BasePortfolio):
+    """A lista de normativos do relatório reflete o perímetro."""
+
+    def test_relatorio_lista_todas_as_parcelas_com_a_marca_de_cobertura(self):
+        from riskdata.report import montar_relatorio as montar
+        resultado = self.motor.resolver("11111111000191", COMPETENCIA_DEMO,
+                                        valor_posicao=100_000_000.0)
+        relatorio = montar(resultado, COMPETENCIA_DEMO, "2026-08-31",
+                           valor_posicao=100_000_000.0)
+        normativos = relatorio["normativos"]
+        self.assertEqual(len(normativos), len(reg.MAPA_PARCELAS))
+        calculadas = [n for n in normativos if n["calculado"]]
+        self.assertEqual(len(calculadas), 3)
+        for n in normativos:
+            self.assertTrue(n["resolucao"] and n["artigo"] and n["objeto"])

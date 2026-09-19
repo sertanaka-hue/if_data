@@ -6,10 +6,13 @@ relatório exportado seja auditável linha a linha.
 
 Fontes (conforme normativos anexados ao projeto, em docs/):
     Resolução BCB nº 229, de 12/5/2022  - RWACPAD (abordagem padronizada de crédito)
-    Resolução BCB nº 313, de 11/4/2023  - RWADRC  (risco de crédito da carteira de negociação)
-    Resolução BCB nº 291, de 16/2/2023  - RWACVA  (ajuste de variação do valor do derivativo)
-    Resolução BCB nº 202, de 11/3/2022  - RWASP   (risco operacional)
+    Resolução BCB nº 313, de 26/4/2023  - RWADRC  (risco de crédito da carteira de negociação)
+    Resolução BCB nº 291, de 8/2/2023   - RWACVA  (qualidade creditícia da contraparte)
+    Resolução BCB nº 202, de 11/3/2022  - RWASP   (riscos de serviços de pagamento)
     Circular nº 3.809, de 25/8/2016     - mitigadores do risco de crédito
+
+O perímetro completo das parcelas do RWA, com a norma de cada uma e o que o
+Risk Data calcula ou não, está em MAPA_PARCELAS, mais abaixo.
 """
 
 from dataclasses import dataclass, field
@@ -45,7 +48,99 @@ RES_229 = "Resolução BCB nº 229/2022"
 RES_313 = "Resolução BCB nº 313/2023"
 RES_291 = "Resolução BCB nº 291/2023"
 RES_202 = "Resolução BCB nº 202/2022"
+RES_303 = "Resolução BCB nº 303/2023"
+RES_356 = "Resolução BCB nº 356/2023"
+RES_470 = "Resolução BCB nº 470/2025"
+RES_111 = "Resolução BCB nº 111/2021"
+RES_CMN_4955 = "Resolução CMN nº 4.955/2021"
+RES_CMN_4958 = "Resolução CMN nº 4.958/2021"
+RES_CMN_4557 = "Resolução nº 4.557/2017"
 CIRC_3809 = "Circular nº 3.809/2016"
+CIRC_3646 = "Circular nº 3.646/2013"
+
+
+# ---------------------------------------------------------------------------
+# Perímetro regulatório: as parcelas do RWA e o que o sistema cobre
+# ---------------------------------------------------------------------------
+
+#: Mapa das parcelas do montante RWA (Resolução CMN nº 4.958/2021, art. 3º),
+#: com a norma de cada uma e a cobertura do Risk Data. Serve para delimitar o
+#: que o sistema calcula e, sobretudo, o que ele não calcula.
+#: (sigla, nome, resolução, artigo, situação, observação)
+MAPA_PARCELAS = (
+    ("RWACPAD", "Risco de crédito — abordagem padronizada", RES_229, "Art. 2º",
+     "calculado",
+     "Cenário 2 do sistema. Inclui a abertura de fundos por transparência "
+     "(arts. 16 a 18) e o FPR das cotas (arts. 59 e 60)."),
+    ("RWACIRB", "Risco de crédito — sistemas internos de classificação",
+     RES_303, "Norma integral", "não calculado",
+     "Alternativa ao RWACPAD para instituição autorizada a usar modelos "
+     "internos. O Risk Data opera apenas pela abordagem padronizada."),
+    ("RWADRC", "Risco de crédito da carteira de negociação", RES_313, "Art. 3º",
+     "calculado",
+     "Cenário 1 do sistema. Apuração diária no normativo; aqui é apurado na "
+     "data-base escolhida."),
+    ("RWACVA", "Qualidade creditícia da contraparte em derivativos", RES_291,
+     "Art. 2º", "calculado",
+     "Apurada uma vez por contraparte e somada aos dois cenários (art. 3º)."),
+    ("RWAJUR1", "Risco de mercado — juros prefixados em real",
+     "Circular nº 3.634/2013", "Norma integral", "não calculado",
+     "Componente do RWAMPAD. Parâmetros na Circular nº 3.645/2013."),
+    ("RWAJUR2", "Risco de mercado — cupons de moedas estrangeiras",
+     "Circular nº 3.635/2013", "Norma integral", "não calculado",
+     "Componente do RWAMPAD."),
+    ("RWAJUR3", "Risco de mercado — cupons de índices de preços",
+     "Circular nº 3.636/2013", "Norma integral", "não calculado",
+     "Componente do RWAMPAD."),
+    ("RWAJUR4", "Risco de mercado — cupons de taxa de juros",
+     "Circular nº 3.637/2013", "Norma integral", "não calculado",
+     "Componente do RWAMPAD."),
+    ("RWAACS", "Risco de mercado — preço de ações",
+     "Circular nº 3.638/2013", "Norma integral", "não calculado",
+     "Componente do RWAMPAD. As ações da carteira do fundo aparecem no "
+     "RWACPAD apenas quando classificadas na carteira bancária "
+     f"({RES_229}, art. 3º, § 1º)."),
+    ("RWACOM", "Risco de mercado — preço de mercadorias",
+     "Circular nº 3.639/2013", "Norma integral", "não calculado",
+     "Componente do RWAMPAD."),
+    ("RWACAM", "Risco de mercado — ouro, moeda estrangeira e variação cambial",
+     "Circular nº 3.641/2013", "Norma integral", "não calculado",
+     "Componente do RWAMPAD."),
+    ("RWAMINT", "Risco de mercado — modelos internos", CIRC_3646,
+     "Norma integral", "não calculado",
+     "Alternativa ao RWAMPAD mediante autorização do Banco Central."),
+    ("RWASENS", "Risco de mercado — sensibilidades", RES_470, "Norma integral",
+     "não calculado",
+     "Em vigor a partir de 1º de janeiro de 2027; substituirá o arcabouço "
+     "atual de risco de mercado."),
+    ("RWAOPAD", "Risco operacional — abordagem padronizada", RES_356,
+     "Norma integral", "não calculado",
+     "Depende do Indicador de Negócios (IN BCB nº 479/2024), que não vem da "
+     "carteira do fundo."),
+    ("RWASP", "Riscos associados a serviços de pagamento", RES_202,
+     "Norma integral", "não calculado",
+     "Aplicável a instituição de pagamento; não decorre da carteira do fundo."),
+)
+
+#: Normas que condicionam o cálculo sem constituir parcela do RWA.
+NORMAS_DE_APOIO = (
+    (RES_CMN_4958, "Art. 3º",
+     "Define o montante RWA como a soma das parcelas e fixa os requerimentos "
+     "mínimos de PR, Nível I e Capital Principal, além do ACP."),
+    (RES_CMN_4955, "Norma integral",
+     "Metodologia de apuração do Patrimônio de Referência, denominador dos "
+     "índices e referência dos limites dos arts. 42 e 45 da Res. BCB 229/2022."),
+    (RES_111, "Norma integral",
+     "Critérios mínimos de classificação na carteira de negociação. Define de "
+     "qual cenário a posição participa; o Risk Data recebe essa classificação "
+     "como entrada, não a determina."),
+    (RES_CMN_4557, "Arts. 24 e 26",
+     "Definições de ativo problemático e das carteiras bancária e de "
+     "negociação, referenciadas pela Res. BCB 229/2022."),
+    (CIRC_3809, "Norma integral",
+     "Instrumentos mitigadores do risco de crédito. Reconhecidos pelo "
+     "normativo no RWACPAD, mas ainda não aplicados pelo Risk Data."),
+)
 
 
 # ---------------------------------------------------------------------------

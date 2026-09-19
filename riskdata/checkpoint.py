@@ -76,6 +76,7 @@ class Parametro:
         }
 
 
+SECAO_PERIMETRO = "0. Perímetro: parcelas do RWA e o que o sistema cobre"
 SECAO_GLOBAL = "1. Requerimento de capital"
 SECAO_LOOKTHROUGH = "2. Abertura do fundo por transparência"
 SECAO_FPR = "3. Fatores de ponderação — carteira bancária (RWACPAD)"
@@ -83,6 +84,27 @@ SECAO_DRC = "4. Ponderadores e fatores de perda — carteira de negociação (RW
 SECAO_CVA = "5. Parcela RWACVA"
 SECAO_EXECUCAO = "6. Escolhas desta execução"
 SECAO_DADOS = "7. Dados exigidos que a CDA/CVM não fornece"
+
+
+def _perimetro() -> List[Parametro]:
+    """As parcelas do montante RWA e a cobertura do Risk Data.
+
+    Declara explicitamente o que o sistema não calcula: sem essa fronteira, um
+    total parcial pode ser lido como o RWA da instituição.
+    """
+    saida = []
+    for sigla, nome, resolucao, artigo, situacao, observacao in reg.MAPA_PARCELAS:
+        saida.append(Parametro(
+            SECAO_PERIMETRO, f"{sigla} — {nome}",
+            "Calculado pelo Risk Data" if situacao == "calculado"
+            else "NÃO calculado pelo Risk Data",
+            FORMATO_TEXTO, resolucao, artigo, observacao))
+    for resolucao, artigo, observacao in reg.NORMAS_DE_APOIO:
+        saida.append(Parametro(
+            SECAO_PERIMETRO, f"Norma de apoio — {resolucao}",
+            "Condiciona o cálculo, não é parcela do RWA",
+            FORMATO_TEXTO, resolucao, artigo, observacao))
+    return saida
 
 
 def _globais() -> List[Parametro]:
@@ -322,8 +344,8 @@ def _dados_externos() -> List[Parametro]:
 
 def montar(contexto: Optional[dict] = None) -> List[Parametro]:
     """Inventário completo, na ordem em que os parâmetros entram no cálculo."""
-    return (_globais() + _lookthrough() + _fpr() + _drc() + _cva()
-            + _execucao(contexto) + _dados_externos())
+    return (_perimetro() + _globais() + _lookthrough() + _fpr() + _drc()
+            + _cva() + _execucao(contexto) + _dados_externos())
 
 
 def como_dicionario(contexto: Optional[dict] = None) -> dict:
@@ -344,15 +366,15 @@ def como_dicionario(contexto: Optional[dict] = None) -> dict:
         "sem_base_legal": sum(1 for p in parametros if not p.resolucao),
         "configuraveis": sum(1 for p in parametros if p.configuravel),
         "normativos": [
-            {"resolucao": reg.RES_229, "objeto": "RWACPAD — risco de crédito, "
-             "abordagem padronizada"},
-            {"resolucao": reg.RES_313, "objeto": "RWADRC — risco de crédito da "
-             "carteira de negociação"},
-            {"resolucao": reg.RES_291, "objeto": "RWACVA — qualidade creditícia "
-             "da contraparte em derivativos"},
-            {"resolucao": reg.RES_202, "objeto": "RWASP — risco operacional "
-             "(não calculado pelo sistema)"},
-            {"resolucao": reg.CIRC_3809, "objeto": "Mitigadores do risco de crédito "
-             "(não aplicados pelo sistema)"},
+            {"resolucao": r, "objeto": f"{sigla} — {nome}"
+             + ("" if sit == "calculado" else " (não calculado pelo sistema)")}
+            for sigla, nome, r, _a, sit, _o in reg.MAPA_PARCELAS
+        ] + [
+            {"resolucao": r, "objeto": obs.split(".")[0]}
+            for r, _a, obs in reg.NORMAS_DE_APOIO
         ],
+        "parcelas_calculadas": [p[0] for p in reg.MAPA_PARCELAS
+                                if p[4] == "calculado"],
+        "parcelas_nao_calculadas": [p[0] for p in reg.MAPA_PARCELAS
+                                    if p[4] != "calculado"],
     }

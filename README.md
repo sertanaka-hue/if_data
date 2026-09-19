@@ -391,16 +391,38 @@ python3 -m unittest discover -s tests -v
 
 ---
 
-## Normativos de referência
+## Perímetro regulatório
 
-- **Resolução BCB nº 229/2022** — RWA<sub>CPAD</sub>, risco de crédito pela
-  abordagem padronizada; arts. 16 a 18 (fundos), 59 e 60 (FPR de cotas)
-- **Resolução BCB nº 313/2023** — RWA<sub>DRC</sub>, risco de crédito da
-  carteira de negociação
-- **Resolução BCB nº 291/2023** — RWA<sub>CVA</sub>
-- **Resolução BCB nº 202/2022** — RWA<sub>SP</sub>, risco operacional
-- **Resolução BCB nº 303/2023** — RWA<sub>CIRB</sub>, abordagem IRB
-- **Circular nº 3.809/2016** — instrumentos mitigadores do risco de crédito
+O montante RWA é a soma das parcelas do art. 3º da Resolução CMN nº 4.958/2021.
+O Risk Data calcula **três** delas. A seção 0 do Checkpoint declara o mapa
+completo, para que um total parcial não seja lido como o RWA da instituição.
+
+| Parcela | Norma | Situação |
+| --- | --- | --- |
+| RWA<sub>CPAD</sub> — risco de crédito, abordagem padronizada | Res. BCB nº 229/2022 | **calculado** (cenário 2) |
+| RWA<sub>DRC</sub> — risco de crédito da carteira de negociação | Res. BCB nº 313/2023 | **calculado** (cenário 1) |
+| RWA<sub>CVA</sub> — qualidade creditícia da contraparte | Res. BCB nº 291/2023 | **calculado** |
+| RWA<sub>CIRB</sub> — risco de crédito por modelos internos | Res. BCB nº 303/2023 | não calculado |
+| RWA<sub>JUR1..4</sub> — juros prefixados, cupons cambiais, de índices e de juros | Circ. nº 3.634 a 3.637/2013 | não calculado |
+| RWA<sub>ACS</sub> — preço de ações | Circ. nº 3.638/2013 | não calculado |
+| RWA<sub>COM</sub> — preço de mercadorias | Circ. nº 3.639/2013 | não calculado |
+| RWA<sub>CAM</sub> — ouro, moeda estrangeira e variação cambial | Circ. nº 3.641/2013 | não calculado |
+| RWA<sub>MINT</sub> — risco de mercado por modelos internos | Circ. nº 3.646/2013 | não calculado |
+| RWA<sub>SENS</sub> — sensibilidades | Res. BCB nº 470/2025 | não calculado (vigência em 1º/1/2027) |
+| RWA<sub>OPAD</sub> — risco operacional | Res. BCB nº 356/2023 | não calculado |
+| RWA<sub>SP</sub> — riscos de serviços de pagamento | Res. BCB nº 202/2022 | não calculado |
+
+Normas que condicionam o cálculo sem constituir parcela:
+
+- **Resolução CMN nº 4.958/2021** — montante RWA, requerimentos mínimos e ACP
+- **Resolução CMN nº 4.955/2021** — apuração do Patrimônio de Referência
+- **Resolução BCB nº 111/2021** — critérios de classificação na carteira de
+  negociação; define de qual cenário a posição participa, e entra no sistema
+  como classificação dada, não apurada
+- **Resolução nº 4.557/2017** — ativo problemático (art. 24) e definição das
+  carteiras bancária e de negociação (art. 26)
+- **Circular nº 3.809/2016** — mitigadores do risco de crédito, reconhecidos
+  pelo normativo no RWA<sub>CPAD</sub> mas ainda não aplicados pelo sistema
 
 ---
 
