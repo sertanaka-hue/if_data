@@ -94,11 +94,11 @@ def bcbs():
             gravar(f"bcbs/rss_{rss}.xml", baixar(f"https://www.bis.org/doclist/{rss}.rss"))
         except Exception as e:  # noqa: BLE001
             print("  rss", rss, e)
-    links = sorted(set(re.findall(r'href="(/bcbs/publ/d\d+\.htm)"', html)))
+    links = sorted(set(re.findall(r'href="(/publications/[a-z0-9][a-z0-9-]*)"', html)))
     vistos = 0
     for link in links:
-        cod = link.rsplit("/", 1)[-1][:-4]
-        rel = f"bcbs/publ/{cod}.htm"
+        cod = link.rsplit("/", 1)[-1]
+        rel = f"bcbs/publ/{nome_seguro(cod)}.html"
         if ja_tem(rel):
             continue
         pagina = baixar("https://www.bis.org" + link)
@@ -106,11 +106,15 @@ def bcbs():
         titulo = re.search(rb"<title>(.*?)</title>", pagina, re.S)
         titulo = unescape(titulo.group(1).decode("utf-8", "replace").strip()) if titulo else cod
         novidade("bcbs", cod, titulo, None, "https://www.bis.org" + link)
-        for pdf in set(re.findall(rb'href="(/bcbs/publ/d\d+[^"]*\.pdf)"', pagina)):
-            relp = f"bcbs/publ/{nome_seguro(pdf.decode().rsplit('/', 1)[-1])}"
-            if gravar(relp, baixar("https://www.bis.org" + pdf.decode())):
+        for pdf in sorted(set(re.findall(rb'href="([^"]+?\.pdf)"', pagina)))[:5]:
+            url = urllib.parse.urljoin("https://www.bis.org/", pdf.decode())
+            if "bis.org" not in url:
+                continue
+            relp = f"bcbs/publ/{nome_seguro(cod)}__{nome_seguro(url.rsplit('/', 1)[-1])}"
+            if gravar(relp, baixar(url)):
                 pdf_extrair(relp)
         vistos += 1
+        time.sleep(1)
     return {"itens_na_pagina": len(links), "novos": vistos}
 
 
@@ -175,7 +179,14 @@ def finra():
         rel = f"finra/notices/{cod}.html"
         if ja_tem(rel):
             continue
-        gravar(rel, baixar("https://www.finra.org" + link))
+        if novos >= 5:  # no máximo 5 por execução, para não ser bloqueado (HTTP 429)
+            break
+        time.sleep(5)
+        try:
+            gravar(rel, baixar("https://www.finra.org" + link, tentativas=1))
+        except RuntimeError as e:
+            print("  finra: parou nesta execução,", e)
+            break
         novidade("finra", cod, f"Regulatory Notice {cod}", None, "https://www.finra.org" + link)
         novos += 1
     return {"itens_na_pagina": len(links), "novos": novos}
@@ -207,12 +218,20 @@ def bcb_pdfs():
                + urllib.parse.quote(tipo) + "&p2=" + num)
         js = baixar(url)
         gravar(base + "/normativo.json", js)
-        texto = js.decode("utf-8", "replace").replace("\\/", "/")
-        pdfs = set(re.findall(r'(https?://[^"\s<>]+?\.pdf)', texto, re.I))
-        pdfs |= {"https://normativos.bcb.gov.br" + p for p in re.findall(r'(/Lists/Normativos/Attachments/[^"\s<>]+?\.pdf)', texto, re.I)}
-        for p in sorted(pdfs):
-            relp = f"{base}/{nome_seguro(urllib.parse.unquote(p.rsplit('/', 1)[-1]))}"
-            if gravar(relp, baixar(urllib.parse.quote(p, safe=":/?=&%"))):
+        item = json.loads(js)["conteudo"][0]
+        arquivos = [a.split(";")[0] for a in (item.get("Documentos") or "").split("#") if a.strip(";").strip()]
+        # versão compilada mais recente (_vN_L) e a original (_v1_O ou _O)
+        def versao(a):
+            m = re.search(r"_v(\d+)_", a)
+            return int(m.group(1)) if m else 0
+        lidas = [a for a in arquivos if a.upper().endswith("_L.PDF")]
+        escolhidos = ([max(lidas, key=versao)] if lidas else []) + [a for a in arquivos if a.upper().endswith("_O.PDF")][:1]
+        if not escolhidos:
+            escolhidos = arquivos[-1:]
+        for a in escolhidos:
+            url = f"https://normativos.bcb.gov.br/Lists/Normativos/Attachments/{item['Id']}/{urllib.parse.quote(a)}"
+            relp = f"{base}/{nome_seguro(a)}"
+            if gravar(relp, baixar(url)):
                 pdf_extrair(relp)
             n += 1
     avulsos = os.path.join(RAIZ, "config", "pdfs.txt")

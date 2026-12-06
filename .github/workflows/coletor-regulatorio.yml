@@ -30,4 +30,4 @@ jobs:
           git add coletor-regulatorio
           if git diff --cached --quiet; then echo "sem mudancas"; exit 0; fi
           git commit -q -m "coleta $(date -u +%Y-%m-%dT%H:%MZ)"
-          git push
+          git pull -q --rebase origin main && git push
