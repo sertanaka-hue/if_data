@@ -222,6 +222,10 @@ def bcb_pdfs():
         js = baixar(url)
         gravar(base + "/normativo.json", js)
         item = json.loads(js)["conteudo"][0]
+        if item.get("Texto"):  # normas com texto em HTML no portal
+            h = re.sub(r"(?i)<br\s*/?>|</p>|</div>|</tr>|</li>|</h\d>", "\n", item["Texto"])
+            h = unescape(re.sub(r"<[^>]+>", "", h))
+            gravar(base + "/texto.txt", re.sub(r"\n\s*\n+", "\n\n", h).strip() + "\n")
         arquivos = [a.strip(";").split(";")[0] for a in (item.get("Documentos") or "").split("#") if a.strip(";").strip()]
         # versão compilada mais recente (_vN_L) e a original (_v1_O ou _O)
         def versao(a):

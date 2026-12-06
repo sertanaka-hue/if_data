@@ -15,3 +15,17 @@ Carta Circular|3499
 Circular|3978
 Circular|3809
 Circular|3748
+Circular|3634
+Circular|3635
+Circular|3638
+Circular|3639
+Circular|3641
+Circular|3646
+Circular|3692
+Circular|3769
+Circular|3644
+Instrução Normativa BCB|292
+Instrução Normativa BCB|609
+Instrução Normativa BCB|685
+Instrução Normativa BCB|772
+Resolução BCB|527
