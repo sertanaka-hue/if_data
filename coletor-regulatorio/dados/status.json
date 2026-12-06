@@ -1,48 +1,48 @@
 {
  "bcb_pdfs": {
   "resultado": {
-   "pdfs": 4
+   "pdfs": 27
   },
-  "ultima_ok": "2026-12-06T04:09:39Z",
-  "ultima_tentativa": "2026-12-06T04:09:39Z"
+  "ultima_ok": "2026-12-06T04:12:42Z",
+  "ultima_tentativa": "2026-12-06T04:12:42Z"
  },
  "bcb_rss": {
   "resultado": {
    "ok": true
   },
-  "ultima_ok": "2026-12-06T04:09:39Z",
-  "ultima_tentativa": "2026-12-06T04:09:39Z"
+  "ultima_ok": "2026-12-06T04:12:42Z",
+  "ultima_tentativa": "2026-12-06T04:12:42Z"
  },
  "bcbs": {
   "resultado": {
    "itens_na_pagina": 9,
-   "novos": 9
+   "novos": 0
   },
-  "ultima_ok": "2026-12-06T04:09:39Z",
-  "ultima_tentativa": "2026-12-06T04:09:39Z"
+  "ultima_ok": "2026-12-06T04:12:42Z",
+  "ultima_tentativa": "2026-12-06T04:12:42Z"
  },
  "edgar_xp": {
   "erro": "https://data.sec.gov/submissions/CIK0001787425.json: HTTP Error 403: Forbidden",
-  "ultima_tentativa": "2026-12-06T04:09:39Z"
+  "ultima_tentativa": "2026-12-06T04:12:42Z"
  },
  "federal_register": {
   "resultado": {
    "documentos": 663,
    "novos": 0
   },
-  "ultima_ok": "2026-12-06T04:09:39Z",
-  "ultima_tentativa": "2026-12-06T04:09:39Z"
+  "ultima_ok": "2026-12-06T04:12:42Z",
+  "ultima_tentativa": "2026-12-06T04:12:42Z"
  },
  "finra": {
   "resultado": {
    "itens_na_pagina": 23,
-   "novos": 5
+   "novos": 4
   },
-  "ultima_ok": "2026-12-06T04:09:39Z",
-  "ultima_tentativa": "2026-12-06T04:09:39Z"
+  "ultima_ok": "2026-12-06T04:12:42Z",
+  "ultima_tentativa": "2026-12-06T04:12:42Z"
  },
  "sec_rulemaking": {
   "erro": "https://www.sec.gov/rules-regulations/rulemaking-activity: HTTP Error 403: Forbidden",
-  "ultima_tentativa": "2026-12-06T04:09:39Z"
+  "ultima_tentativa": "2026-12-06T04:12:42Z"
  }
 }

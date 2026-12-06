@@ -1,0 +1,181 @@
+                                     CIRCULAR N° 3.082
+
+                                                  Estabelece e consolida critérios para registro e
+                                                  avaliação contábil de instrumentos financeiros
+                                                  derivativos.
+
+                A Diretoria Colegiada do Banco Central do Brasil, em sessão realizada em 30 de
+janeiro de 2002, com fundamento no art. 4º, inciso XII, da Lei 4.595, de 31 de dezembro de
+1964, por competência delegada pelo Conselho Monetário Nacional, por ato de 19 de julho de
+1978, e tendo em vista o disposto no art. 22 da Lei 6.385, de 7 de dezembro de 1976, com as
+alterações introduzidas pelo art. 14 da Lei 9.447, de 14 de março de 1997,
+
+               D E C I D I U:
+
+              Art. 1º Estabelecer que as operações com instrumentos financeiros derivativos
+realizadas por conta própria pelas instituições financeiras, demais instituições autorizadas a
+funcionar pelo Banco Central do Brasil e administradoras de consórcios devem ser registradas
+observados os seguintes procedimentos:
+
+                I - nas operações a termo deve ser registrado, na data da operação, o valor final
+contratado deduzido da diferença entre esse valor e o preço à vista do bem ou direito em
+subtítulo retificador de uso interno da adequada conta de ativo ou passivo, reconhecendo as
+receitas e despesas em razão do prazo de fluência dos contratos, no mínimo, por ocasião dos
+balancetes mensais e balanços;
+
+               II - (Revogado, a partir de 1º/1/2025, pela Resolução CMN nº 5.100, de
+24/8/2023.)
+
+             III - nas operações de futuro deve ser registrado o valor dos ajustes diários na
+adequada conta de ativo ou passivo, devendo ser apropriados como receita ou despesa, no
+mínimo, por ocasião dos balancetes mensais e balanços;
+
+               IV - (Revogado, a partir de 1º/1/2025, pela Resolução CMN nº 5.100, de
+24/8/2023.)
+
+               V - (Revogado, a partir de 1º/1/2025, pela Resolução CMN nº 5.100, de
+24/8/2023.)
+
+               Parágrafo 1º Entende-se por instrumentos financeiros derivativos aqueles cujo
+valor varia em decorrência de mudanças em taxa de juros, preço de título ou valor mobiliário,
+preço de mercadoria, taxa de câmbio, índice de bolsa de valores, índice de preço, índice ou
+classificação de crédito, ou qualquer outra variável similar específica, cujo investimento inicial
+seja inexistente ou pequeno em relação ao valor do contrato, e que sejam liquidados em data
+futura.
+
+               Parágrafo 2º (Revogado, a partir de 1º/1/2025, pela Resolução CMN nº 4.966, de
+25/11/2021.)
+                 Parágrafo 3º (Revogado, a partir de 1º/1/2025, pela Resolução CMN nº 4.966, de
+25/11/2021.)
+
+                 Parágrafo 4º (Revogado, a partir de 1º/1/2025, pela Resolução CMN nº 4.966, de
+25/11/2021.)
+
+                 Parágrafo 5º (Revogado, a partir de 1º/1/2025, pela Resolução CMN nº 4.966, de
+25/11/2021.)
+
+                 Art. 2º (Revogado, a partir de 1º/1/2025, pela Resolução CMN nº 5.100, de
+24/8/2023.)
+
+               Art. 3º As operações com instrumentos financeiros derivativos destinadas a
+"hedge" realizadas pelas instituições de que trata o art. 1º devem ser classificadas em uma das
+categorias a seguir:
+
+                 I - "hedge" de risco de mercado;
+
+                 II - "hedge" de fluxo de caixa.
+
+               Parágrafo 1º Para fins do disposto nesta circular, entende-se por "hedge" a
+designação de um ou mais instrumentos financeiros derivativos com o objetivo de compensar, no
+todo ou em parte, os riscos decorrentes da exposição às variações no valor de mercado ou no
+fluxo de caixa de qualquer ativo, passivo, compromisso ou transação futura prevista, registrado
+contabilmente ou não, ou ainda grupos ou partes desses itens com características similares e cuja
+resposta ao risco objeto de "hedge" ocorra de modo semelhante.
+
+              Parágrafo 2º Na categoria "hedge" de risco de mercado devem ser classificados
+os instrumentos financeiros derivativos que se destinem a compensar riscos decorrentes da
+exposição à variação no valor de mercado do item objeto de "hedge".
+
+              Parágrafo 3º Na categoria "hedge" de fluxo de caixa devem ser classificados os
+instrumentos financeiros derivativos que se destinem a compensar variação no fluxo de caixa
+futuro estimado da instituição.
+
+                 Parágrafo 4º (Revogado, a partir de 1º/1/2025, pela Resolução CMN nº 4.966, de
+25/11/2021.)
+
+               Art. 4º Os instrumentos financeiros derivativos destinados a "hedge" e os
+respectivos itens objeto de "hedge" devem ser ajustados ao valor de mercado, no mínimo, por
+ocasião dos balancetes mensais e balanços, observado o seguinte:
+
+              I - para aqueles classificados na categoria referida no art. 3º, inciso I, a
+valorização ou a desvalorização deve ser registrada em contrapartida a adequada conta de receita
+ou despesa, no resultado do período;
+
+              II - para aqueles classificados na categoria referida no art. 3º, inciso II, a
+valorização ou desvalorização deve ser registrada:
+Circular n° 3082, de 30 de janeiro de 2002                                           Página 2 de 4
+              a) a parcela efetiva, em contrapartida a conta destacada do patrimônio líquido,
+deduzida dos efeitos tributários;
+
+               b) qualquer outra variação, em contrapartida a adequada conta de receita ou
+despesa, no resultado do período.
+
+              Parágrafo 1º Entende-se por parcela efetiva aquela em que a variação no item
+objeto de "hedge", diretamente relacionada ao risco correspondente, é compensada pela variação
+no instrumento de "hedge", considerando o efeito acumulado da operação.
+
+             Parágrafo 2º Os ganhos ou perdas decorrentes da valorização ou desvalorização
+mencionadas no inciso II, alínea "a", deste artigo devem ser reconhecidos no resultado
+simultaneamente ao registro contábil das perdas e ganhos no item objeto de "hedge".
+
+              Art. 5º As operações com instrumentos financeiros derivativos destinadas a
+"hedge" nos termos dos arts. 3º e 4º devem atender, cumulativamente, às seguintes condições:
+
+               I - possuir identificação documental do risco objeto de "hedge", com informação
+detalhada sobre a operação, destacados o processo de gerenciamento de risco e a metodologia
+utilizada na avaliação da efetividade do "hedge" desde a concepção da operação;
+
+               II - comprovar a efetividade do "hedge" desde a concepção e no decorrer da
+operação, com indicação de que as variações no valor de mercado ou no fluxo de caixa do
+instrumento de "hedge" compensam as variações no valor de mercado ou no fluxo de caixa do
+item objeto de "hedge" num intervalo entre 80% (oitenta por cento) e 125% (cento e vinte e
+cinco por cento);
+
+               III - prever a necessidade de renovação ou de contratação de nova operação no
+caso daquelas em que o instrumento financeiro derivativo apresente vencimento anterior ao do
+item objeto de "hedge";
+
+               IV - demonstrar, no caso dos compromissos ou transações futuras objeto de
+"hedge" de fluxo de caixa, elevada probabilidade de ocorrência e comprovar que tal exposição a
+variações no fluxo de caixa pode afetar o resultado da instituição;
+
+                 V - (Revogado, a partir de 1º/1/2022, pela Resolução CMN nº 4.950, de
+30/9/2021.)
+
+               Parágrafo único. O não atendimento, a qualquer tempo, das exigências previstas
+neste artigo implica observância dos critérios previstos no art. 2º e imediata transferência, ao
+resultado do período, no caso do "hedge" de fluxo de caixa, dos valores referentes à operação
+registrados em conta destacada do patrimônio líquido, na forma do art. 4º, inciso II.
+
+                 Art. 6º (Revogado, a partir de 1º/1/2025, pela Resolução CMN nº 5.100, de
+24/8/2023.)
+
+                 Art. 7º (Revogado, a partir de 1º/1/2025, pela Resolução CMN nº 5.100, de
+24/8/2023.)
+Circular n° 3082, de 30 de janeiro de 2002                                          Página 3 de 4
+                 Art. 8º (Revogado, a partir de 1º/1/2025, pela Resolução CMN nº 5.100, de
+24/8/2023.)
+
+                 Art. 9º (Revogado, a partir de 1º/1/2025, pela Resolução CMN nº 5.100, de
+24/8/2023.)
+
+                 Art. 10. (Revogado, a partir de 1º/1/2025, pela Resolução CMN nº 5.100, de
+24/8/2023.)
+
+                 Art. 11. (Revogado, a partir de 1º/1/2025, pela Resolução CMN nº 5.100, de
+24/8/2023.)
+
+                 Art. 12. (Revogado, a partir de 1º/1/2025, pela Resolução CMN nº 5.100, de
+24/8/2023.)
+
+               Art. 13. Esta circular entra em vigor na data de sua publicação, admitindo-se que
+o enquadramento às suas disposições seja efetuado até 30 de junho de 2002, quando ficarão
+revogados a Circular 2.328, de 7 de julho de 1993, o art. 1º da Circular 2.583, de 21 de junho de
+1995, e os arts. 1º e 4º da Circular 2.770, de 30 de julho de 1997. (Redação dada pela Circular nº
+3.123, de 29/5/2002.)
+
+                                                                      Brasília, 30 de janeiro de 2002
+
+
+
+
+                                        Sérgio Darcy da Silva Alves
+                                                  Diretor
+
+                 Este texto não substitui o publicado no DOU e no Sisbacen.
+
+
+
+
+Circular n° 3082, de 30 de janeiro de 2002                                               Página 4 de 4
+
