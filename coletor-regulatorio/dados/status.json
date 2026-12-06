@@ -1,0 +1,44 @@
+{
+ "bcb_pdfs": {
+  "resultado": {
+   "pdfs": 0
+  },
+  "ultima_ok": "2026-12-06T04:04:40Z",
+  "ultima_tentativa": "2026-12-06T04:04:40Z"
+ },
+ "bcb_rss": {
+  "resultado": {
+   "ok": true
+  },
+  "ultima_ok": "2026-12-06T04:04:40Z",
+  "ultima_tentativa": "2026-12-06T04:04:40Z"
+ },
+ "bcbs": {
+  "resultado": {
+   "itens_na_pagina": 0,
+   "novos": 0
+  },
+  "ultima_ok": "2026-12-06T04:04:40Z",
+  "ultima_tentativa": "2026-12-06T04:04:40Z"
+ },
+ "edgar_xp": {
+  "erro": "https://data.sec.gov/submissions/CIK0001787425.json: HTTP Error 403: Forbidden",
+  "ultima_tentativa": "2026-12-06T04:04:40Z"
+ },
+ "federal_register": {
+  "resultado": {
+   "documentos": 663,
+   "novos": 3
+  },
+  "ultima_ok": "2026-12-06T04:04:40Z",
+  "ultima_tentativa": "2026-12-06T04:04:40Z"
+ },
+ "finra": {
+  "erro": "https://www.finra.org/rules-guidance/notices/26-12: HTTP Error 429: Too Many Requests",
+  "ultima_tentativa": "2026-12-06T04:04:40Z"
+ },
+ "sec_rulemaking": {
+  "erro": "https://www.sec.gov/rules-regulations/rulemaking-activity: HTTP Error 403: Forbidden",
+  "ultima_tentativa": "2026-12-06T04:04:40Z"
+ }
+}
