@@ -223,6 +223,26 @@ def bcb_pdfs():
         gravar(base + "/normativo.json", js)
         item = json.loads(js)["conteudo"][0]
         if item.get("Texto"):  # normas com texto em HTML no portal
+            # imagens (fórmulas) na ordem do texto, com marcador [imagem NNN] no .txt
+            cont = [0]
+            def _img(m):
+                cont[0] += 1
+                src = unescape(m.group(1))
+                nome = f"{base}/_imagens/img_{cont[0]:03d}"
+                try:
+                    if src.startswith("data:"):
+                        import base64
+                        cab, dado = src.split(",", 1)
+                        ext = re.search(r"image/(\w+)", cab)
+                        gravar(nome + "." + (ext.group(1) if ext else "png"), base64.b64decode(dado))
+                    else:
+                        url = urllib.parse.urljoin("https://www.bcb.gov.br/", src)
+                        ext = re.search(r"\.(png|jpe?g|gif|svg|bmp|emf|wmf)(\?|$)", url, re.I)
+                        gravar(nome + "." + (ext.group(1).lower() if ext else "png"), baixar(url, tentativas=2))
+                except Exception as e:  # noqa: BLE001
+                    print("  imagem não baixada:", base, cont[0], str(e)[:120])
+                return f" [imagem {cont[0]:03d}] "
+            item["Texto"] = re.sub(r'(?is)<img[^>]*?src=["\']([^"\']+)["\'][^>]*>', _img, item["Texto"])
             h = re.sub(r"(?i)<br\s*/?>|</p>|</div>|</tr>|</li>|</h\d>", "\n", item["Texto"])
             h = unescape(re.sub(r"<[^>]+>", "", h))
             gravar(base + "/texto.txt", re.sub(r"\n\s*\n+", "\n\n", h).strip() + "\n")
