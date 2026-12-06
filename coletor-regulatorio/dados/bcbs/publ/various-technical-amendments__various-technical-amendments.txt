@@ -1,0 +1,132 @@
+Basel Committee
+on Banking Supervision
+
+
+
+
+Technical Amendment
+
+Various technical
+amendments
+
+Technical amendment issued for comment by 14 January
+2027
+
+
+
+
+30 November 2026
+This publication is available on the BIS website (www.bis.org).
+
+
+
+
+©   Bank for International Settlements 2026. All rights reserved. Brief excerpts may be reproduced or
+    translated provided the source is stated.
+
+
+
+
+ISBN 978-92-9279-011-0 (online)
+Introduction
+
+To promote a consistent global implementation of the Basel Framework, the Basel Committee on Banking
+Supervision1 regularly monitors and reviews issues that arise from the implementation of its standards.
+Where necessary, it publishes clarifications and interpretative guidance. In some instances, implementation
+issues can be clarified in the form of answers to frequently asked questions (FAQs), without any changes
+to the standard. On other occasions, the issue, though minor in effect, cannot be resolved unambiguously
+without an amendment to the text of the standard itself. In these cases, the Committee publishes the
+clarification as a proposed technical amendment (TA). Such amendments are published for a short
+consultation period, typically for 45 calendar days.
+        Set out below are two TAs to the Basel Framework on which the Committee would welcome
+feedback:
+•         The first TA relates to the counterparty credit risk framework. It proposes to correct the formula
+          of effective expected positive exposure in counterparty credit risk for maturities less than one
+          year, to match the description in the text of the standard.
+•         The second TA updates a reference in a footnote related to the criteria for deposit insurance
+          schemes to apply a run-off rate of 3% to stable deposits, to consider updates to the International
+          Association of Deposit Insurers’ (IADI’s) Core Principles for Effective Deposit Insurance Systems. 2
+
+
+Counterparty credit risk
+
+CRE53 (2023 version)
+In the internal model method (IMM) for calculating the exposure at default (EAD), banks are required to
+calculate expected values of possible exposures (or average exposures) at different points in time
+throughout one calendar year. CRE53.13 specifies that the “Effective EPE” is the average Effective expected
+exposure (EE) during the first year of future exposure. The Effective EPE is computed as the time weighted
+average of the Effective EE. The standard provides a formula for this requirement. The text and the formula
+align for nettings sets with a maturity of more than one year. However, if the longest maturity in the netting
+set is below one year, the text states that the calculation needs to account for all EPEs until all contracts in
+the netting set mature, but the formula presented after the text scales down this weighted average by the
+ratio of the netting set maturity to one year. This issue is relevant for netting sets dominated by, or
+consisting of, short-term derivatives and netting sets of SFTs, where maturities less than one year are
+frequent.
+         To remove this contradiction, the proposed TA corrects the formula to match the description in
+the text of CRE53, the proposal adds a multiplier to the formula. This multiplier equals the ratio of the
+one-year horizon over the maturity of the netting set capped at one year.
+CRE53.13        In this regard, “Effective EPE” is the average Effective EE during the first year of future
+                exposure. If all contracts in the netting set mature before one year, Effective EPE is the
+                average of the Effective EE expected exposure until all contracts in the netting set mature.
+                Effective EPE is computed as a weighted average of Effective EE, using the following formula
+
+
+
+1
+     The Basel Committee on Banking Supervision is the primary global standard setter for the prudential regulation of banks, as
+     well as providing a forum for cooperation on banking supervisory matters. Its mandate is to strengthen the regulation,
+     supervision and practices of banks worldwide with the purpose of enhancing financial stability.
+2
+     See Core Principles - IADI | International Association of Deposit Insurers.
+
+
+
+Various technical amendments                                                                                                  1
+               where the weights Δtk = tk – tk-1 allows for the case when future exposure is calculated at
+               dates that are not equally spaced over time:
+                                                    min(1 year,maturity)
+                                     1
+            Effective EPE =                                 ∑              Effective EEtk ∙ ∆t k   (equation 3)
+                            min(1 year, maturity)
+                                                            k=1
+
+
+
+The Liquidity Coverage Ratio (LCR)
+
+LCR40 (2019 version)
+The Basel LCR standard (LCR40.11) sets out a national discretion for applying a 3% run-off rate to stable
+deposits and includes the criteria. Footnote 3 to LCR40.11 includes a clause linking the review of the criteria
+with IADI’s Core Principles. Given that IADI reviews its Core Principles periodically, the TA proposes to keep
+a reference in the framework to review the LCR criteria for deposit guarantee schemes whenever there is
+a new version of IADI’s Core Principles available.
+LCR40.11       Jurisdictions may choose to apply a run-off rate of 3% to stable deposits in their jurisdiction,
+               if they meet the above stable deposit criteria and the following additional criteria for deposit
+               insurance schemes:[3]
+         (1)       the insurance scheme is based on a system of prefunding via the periodic collection of
+                   levies on banks with insured deposits;[4]
+         (2)       the scheme has adequate means of ensuring ready access to additional funding in the
+                   event of a large call on its reserves, eg an explicit and legally binding guarantee from
+                   the government, or a standing authority to borrow from the government; and
+         (3)       access to insured deposits is available to depositors in a short period of time once the
+                   deposit insurance scheme is triggered.[5]
+         Footnotes
+         [3]       The Financial Stability Board has asked The Core Principles for Effective Deposit Insurance
+                   Systems sets the international standard for deposit insurance and is overseen by the
+                   International Association of Deposit Insurers (IADI), in conjunction with the Basel
+                   Committee and other relevant bodies where appropriate, to Occasionally, IADI updates its
+                   Core Principles and other guidance to better reflect leading practices, lessons learned from
+                   practical implementation and new structural developments, with the last update occurring
+                   in 2025. Upon these occasions, the Committee will review the criteria in this paragrap. The
+                   criteria in this paragraph will therefore be reviewed by the Committee once the work by
+                   IADI has been completed.
+         [4]       The requirement for periodic collection of levies from banks does not preclude that deposit
+                   insurance schemes may, on occasion, provide for contribution holidays due to the scheme
+                   being well-funded at a given point in time.
+         [5]       This period of time would typically be expected to be no more than seven business days.
+
+
+
+
+2                                                                                                  Various technical amendments
+
