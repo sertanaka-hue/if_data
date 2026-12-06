@@ -236,7 +236,7 @@ def bcb_pdfs():
                         ext = re.search(r"image/(\w+)", cab)
                         gravar(nome + "." + (ext.group(1) if ext else "png"), base64.b64decode(dado))
                     else:
-                        url = urllib.parse.urljoin("https://www.bcb.gov.br/", src)
+                        url = urllib.parse.urljoin("https://www.bcb.gov.br/", src).replace("//edicao-www.bcb.gov.br", "//www.bcb.gov.br")
                         ext = re.search(r"\.(png|jpe?g|gif|svg|bmp|emf|wmf)(\?|$)", url, re.I)
                         gravar(nome + "." + (ext.group(1).lower() if ext else "png"), baixar(url, tentativas=2))
                 except Exception as e:  # noqa: BLE001
