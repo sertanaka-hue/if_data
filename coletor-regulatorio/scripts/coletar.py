@@ -94,7 +94,7 @@ def bcbs():
             gravar(f"bcbs/rss_{rss}.xml", baixar(f"https://www.bis.org/doclist/{rss}.rss"))
         except Exception as e:  # noqa: BLE001
             print("  rss", rss, e)
-    links = sorted(set(re.findall(r'href="(/publications/[a-z0-9][a-z0-9-]*)"', html)))
+    links = sorted(set(re.findall(r'href="(/publications/[a-z0-9][a-z0-9-]*)" class="card-link"', html)))
     vistos = 0
     for link in links:
         cod = link.rsplit("/", 1)[-1]
@@ -111,8 +111,11 @@ def bcbs():
             if "bis.org" not in url:
                 continue
             relp = f"bcbs/publ/{nome_seguro(cod)}__{nome_seguro(url.rsplit('/', 1)[-1])}"
-            if gravar(relp, baixar(url)):
-                pdf_extrair(relp)
+            try:
+                if gravar(relp, baixar(url, tentativas=2)):
+                    pdf_extrair(relp)
+            except RuntimeError as e:
+                print("  bcbs: PDF ignorado,", e)
         vistos += 1
         time.sleep(1)
     return {"itens_na_pagina": len(links), "novos": vistos}
@@ -219,7 +222,7 @@ def bcb_pdfs():
         js = baixar(url)
         gravar(base + "/normativo.json", js)
         item = json.loads(js)["conteudo"][0]
-        arquivos = [a.split(";")[0] for a in (item.get("Documentos") or "").split("#") if a.strip(";").strip()]
+        arquivos = [a.strip(";").split(";")[0] for a in (item.get("Documentos") or "").split("#") if a.strip(";").strip()]
         # versão compilada mais recente (_vN_L) e a original (_v1_O ou _O)
         def versao(a):
             m = re.search(r"_v(\d+)_", a)
