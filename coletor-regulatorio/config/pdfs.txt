@@ -1,0 +1,3 @@
+# PDFs oficiais para baixar sempre (texto e imagens extraidos com poppler).
+# Uma URL por linha. Use para normas que o espelho normas-bcb nao traz (PDF antigo, formulas em imagem).
+# Exemplo (preencher com a URL do anexo em normativos.bcb.gov.br/Lists/Normativos/Attachments/<Id>/<arquivo>.pdf):

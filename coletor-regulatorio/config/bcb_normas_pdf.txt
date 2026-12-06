@@ -1,0 +1,4 @@
+# Normas do BCB cujo texto so existe em PDF ou tem formulas/tabelas em imagem.
+# Formato: Tipo|Numero (como na Busca de Normas do BCB)
+Circular|3876
+Circular|3365
