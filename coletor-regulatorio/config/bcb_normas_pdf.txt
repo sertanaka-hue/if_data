@@ -2,3 +2,16 @@
 # Formato: Tipo|Numero (como na Busca de Normas do BCB)
 Circular|3876
 Circular|3365
+Circular|3343
+Circular|3636
+Circular|3637
+Circular|3645
+Circular|3861
+Circular|3863
+Circular|3947
+Circular|3082
+Carta Circular|3498
+Carta Circular|3499
+Circular|3978
+Circular|3809
+Circular|3748
