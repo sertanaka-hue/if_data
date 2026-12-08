@@ -3,10 +3,33 @@
   <title type="text">Atos e Comunicados</title>
   <subtitle type="text"></subtitle>
   <id>demaisnormativos</id>
-  <updated>2026-12-07T12:33:15-03:00</updated>
+  <updated>2026-12-08T02:06:47-03:00</updated>
   <category term="Atos e Comunicados" />
   <category term="" />
   <link rel="alternate" href="https://www.bcb.gov.br/" />
+  <entry>
+    <id>demaisnormativos_136865</id>
+    <title type="text">BC - Comunicado N° 46.456 de 07/12/2026</title>
+    <updated>2026-12-07T18:30:30-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46456" />
+    <content type="html">&lt;div class="ExternalClassDA09E80B454D433FBEE88C632F6A6A6D"&gt;
+Divulga as condições de oferta pública para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub). &lt;/div&gt;</content>
+  </entry>
+  <entry>
+    <id>demaisnormativos_136864</id>
+    <title type="text">BC - Comunicado N° 46.455 de 07/12/2026</title>
+    <updated>2026-12-07T18:30:23-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46455" />
+    <content type="html">&lt;div class="ExternalClass00191AA928D849DE8C814B772F62A6CC"&gt;Divulga a realização de leilões de venda conjugados com leilões de compra de moeda estrangeira no mercado interbancário de câmbio, na modalidade pós-fixado Selic&lt;/div&gt;</content>
+  </entry>
+  <entry>
+    <id>demaisnormativos_136863</id>
+    <title type="text">BC - Comunicado N° 46.454 de 07/12/2026</title>
+    <updated>2026-12-07T15:58:28-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46454" />
+    <content type="html">&lt;div class="ExternalClass990661DF81744556A2AE6DB23B3D7CEF"&gt;Comunica às instituições financeiras, às demais instituições autorizadas a funcionar pelo Banco Central do Brasil, às bolsas de valores e às entidades autorizadas a exercer a atividade de registro de ativos financeiros e de valores mobiliários a incidência da indisponibilidade sobre os bens de conselheiros de administração da BMP Sociedade de Crédito Direto S.A. – Em liquidação extrajudicial.
+&lt;/div&gt;</content>
+  </entry>
   <entry>
     <id>demaisnormativos_136862</id>
     <title type="text">BC - Comunicado N° 46.453 de 07/12/2026</title>
@@ -56,27 +79,5 @@
     <updated>2026-12-04T18:30:14-03:00</updated>
     <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46447" />
     <content type="html">&lt;div class="ExternalClassF36E6C4E664F48128737F313CF35F3DC"&gt;Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 04/01/2027&lt;/div&gt;</content>
-  </entry>
-  <entry>
-    <id>demaisnormativos_136855</id>
-    <title type="text">BC - Comunicado N° 46.446 de 04/12/2026</title>
-    <updated>2026-12-04T18:30:07-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46446" />
-    <content type="html">&lt;div class="ExternalClassFFC8347F70844BD190A0428AFBBF0D33"&gt;
-Divulga as condições de oferta pública para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub). &lt;/div&gt;</content>
-  </entry>
-  <entry>
-    <id>demaisnormativos_136854</id>
-    <title type="text">BC - Comunicado N° 46.445 de 04/12/2026</title>
-    <updated>2026-12-04T11:47:37-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46445" />
-    <content type="html">&lt;div class="ExternalClass0A4AA913EAA841D3B83500633F361695"&gt;Divulga o resultado de leilões de swap&lt;/div&gt;</content>
-  </entry>
-  <entry>
-    <id>demaisnormativos_136853</id>
-    <title type="text">BC - Comunicado N° 46.444 de 04/12/2026</title>
-    <updated>2026-12-04T11:30:16-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46444" />
-    <content type="html">&lt;div class="ExternalClass4FEC65A6969141F2B165680F41ABD054"&gt;Divulga a realização de leilão de Swap Cambial Tradicional para fins de rolagem&lt;/div&gt;</content>
   </entry>
 </feed>
