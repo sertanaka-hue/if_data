@@ -3,10 +3,18 @@
   <title type="text">Atos e Comunicados</title>
   <subtitle type="text"></subtitle>
   <id>demaisnormativos</id>
-  <updated>2026-12-08T13:49:40-03:00</updated>
+  <updated>2026-12-08T23:43:24-03:00</updated>
   <category term="Atos e Comunicados" />
   <category term="" />
   <link rel="alternate" href="https://www.bcb.gov.br/" />
+  <entry>
+    <id>demaisnormativos_136874</id>
+    <title type="text">BC - Comunicado N° 46.464 de 08/12/2026</title>
+    <updated>2026-12-08T18:32:04-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46464" />
+    <content type="html">&lt;div class="ExternalClass82AFD1FE4E6B4D52B0BA97598C237001"&gt;
+Divulga as condições de oferta pública para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub). &lt;/div&gt;</content>
+  </entry>
   <entry>
     <id>demaisnormativos_136873</id>
     <title type="text">BC - Comunicado N° 46.463 de 08/12/2026</title>
@@ -73,12 +81,5 @@ Designa servidores para compor a Comissão que procederá a inquérito nas insti
     <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46456" />
     <content type="html">&lt;div class="ExternalClassDA09E80B454D433FBEE88C632F6A6A6D"&gt;
 Divulga as condições de oferta pública para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub). &lt;/div&gt;</content>
-  </entry>
-  <entry>
-    <id>demaisnormativos_136864</id>
-    <title type="text">BC - Comunicado N° 46.455 de 07/12/2026</title>
-    <updated>2026-12-07T18:30:23-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46455" />
-    <content type="html">&lt;div class="ExternalClass00191AA928D849DE8C814B772F62A6CC"&gt;Divulga a realização de leilões de venda conjugados com leilões de compra de moeda estrangeira no mercado interbancário de câmbio, na modalidade pós-fixado Selic&lt;/div&gt;</content>
   </entry>
 </feed>
