@@ -3,10 +3,45 @@
   <title type="text">Atos e Comunicados</title>
   <subtitle type="text"></subtitle>
   <id>demaisnormativos</id>
-  <updated>2026-12-08T23:43:24-03:00</updated>
+  <updated>2026-12-09T13:55:16-03:00</updated>
   <category term="Atos e Comunicados" />
   <category term="" />
   <link rel="alternate" href="https://www.bcb.gov.br/" />
+  <entry>
+    <id>demaisnormativos_136878</id>
+    <title type="text">BC - Comunicado N° 46.468 de 09/12/2026</title>
+    <updated>2026-12-09T11:55:10-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46468" />
+    <content type="html">&lt;div class="ExternalClass4225511833F4470FBE33EF6010FCABFF"&gt;
+
+
+Comunica a atualização do Sistema Gerenciador de Séries Temporais (SGS),&amp;#160;
+com novo serviço de dados no padrão OData e&amp;#160;
+desativação do serviço web SOAP
+&lt;/div&gt;</content>
+  </entry>
+  <entry>
+    <id>demaisnormativos_136877</id>
+    <title type="text">BC - Comunicado N° 46.467 de 09/12/2026</title>
+    <updated>2026-12-09T09:56:38-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46467" />
+    <content type="html">&lt;div class="ExternalClass40CC7E5FED524220B8C12FEE3F6C6DB7"&gt;Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar
+&lt;/div&gt;</content>
+  </entry>
+  <entry>
+    <id>demaisnormativos_136876</id>
+    <title type="text">BC - Comunicado N° 46.466 de 09/12/2026</title>
+    <updated>2026-12-09T09:55:45-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46466" />
+    <content type="html">&lt;div class="ExternalClass3F9EA8F126F947D590F8C7520E833E10"&gt;Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil.&lt;/div&gt;</content>
+  </entry>
+  <entry>
+    <id>demaisnormativos_136875</id>
+    <title type="text">BC - Comunicado N° 46.465 de 09/12/2026</title>
+    <updated>2026-12-09T09:17:40-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46465" />
+    <content type="html">&lt;div class="ExternalClass69E1DA748D2346D7AFB975E45D12E34C"&gt;Divulga a Taxa Básica Financeira (TBF), o Redutor &amp;quot;R&amp;quot; e a Taxa Referencial (TR) relativos a 8 de dezembro de 2026.&lt;/div&gt;</content>
+  </entry>
   <entry>
     <id>demaisnormativos_136874</id>
     <title type="text">BC - Comunicado N° 46.464 de 08/12/2026</title>
@@ -50,36 +85,5 @@ Divulga as condições de oferta pública para a realização de operações com
     <updated>2026-12-08T10:30:29-03:00</updated>
     <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46459" />
     <content type="html">&lt;div class="ExternalClassCF0ED869067341028AD520A619F51E9B"&gt;Divulga a realização de leilão de venda conjugado com leilão de compra pós-fixado Selic no mercado interbancário de câmbio&lt;/div&gt;</content>
-  </entry>
-  <entry>
-    <id>demaisnormativos_136868</id>
-    <title type="text">BC - Comunicado N° 46.458 de 08/12/2026</title>
-    <updated>2026-12-08T10:30:28-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46458" />
-    <content type="html">&lt;div class="ExternalClass71571C55BED147D78A68AE897CA85D4C"&gt;Divulga a realização de leilão de venda conjugado com leilão de compra pós-fixado Selic no mercado interbancário de câmbio&lt;/div&gt;</content>
-  </entry>
-  <entry>
-    <id>demaisnormativos_136867</id>
-    <title type="text">BC - Comunicado N° 46.457 de 08/12/2026</title>
-    <updated>2026-12-08T09:22:07-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46457" />
-    <content type="html">&lt;div class="ExternalClass1010D12117BD4202849EB8FB5E300F20"&gt;Divulga as Taxas Básicas Financeiras (TBF), os Redutores &amp;quot;R&amp;quot; e as Taxas Referenciais (TR) relativos a 5, 6 e 7 de dezembro de 2026.&lt;/div&gt;</content>
-  </entry>
-  <entry>
-    <id>demaisnormativos_136866</id>
-    <title type="text">BC - Ato de Diretor N° 708 de 08/12/2026</title>
-    <updated>2026-12-08T09:15:04-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Ato%20de%20Diretor&amp;numero=708" />
-    <content type="html">&lt;div class="ExternalClass8E7926F5AEBF47E4B12FB81E0EA90ADD"&gt;
-Designa servidores para compor a Comissão que procederá a inquérito nas instituições do conglomerado Trustee/Banvox.
-&lt;/div&gt;</content>
-  </entry>
-  <entry>
-    <id>demaisnormativos_136865</id>
-    <title type="text">BC - Comunicado N° 46.456 de 07/12/2026</title>
-    <updated>2026-12-07T18:30:30-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46456" />
-    <content type="html">&lt;div class="ExternalClassDA09E80B454D433FBEE88C632F6A6A6D"&gt;
-Divulga as condições de oferta pública para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub). &lt;/div&gt;</content>
   </entry>
 </feed>
