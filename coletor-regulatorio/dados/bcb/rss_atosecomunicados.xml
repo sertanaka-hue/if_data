@@ -3,10 +3,18 @@
   <title type="text">Atos e Comunicados</title>
   <subtitle type="text"></subtitle>
   <id>demaisnormativos</id>
-  <updated>2026-12-09T13:55:16-03:00</updated>
+  <updated>2026-12-10T03:56:08-03:00</updated>
   <category term="Atos e Comunicados" />
   <category term="" />
   <link rel="alternate" href="https://www.bcb.gov.br/" />
+  <entry>
+    <id>demaisnormativos_136879</id>
+    <title type="text">BC - Comunicado N° 46.470 de 09/12/2026</title>
+    <updated>2026-12-09T19:13:53-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46470" />
+    <content type="html">&lt;div class="ExternalClassB04303A5486F45F49311E0D350880B00"&gt;Divulga a meta para a Taxa Selic, a partir de 10 de dezembro de 2026.
+&lt;/div&gt;</content>
+  </entry>
   <entry>
     <id>demaisnormativos_136878</id>
     <title type="text">BC - Comunicado N° 46.468 de 09/12/2026</title>
@@ -78,12 +86,5 @@ Divulga as condições de oferta pública para a realização de operações com
     <updated>2026-12-08T10:44:26-03:00</updated>
     <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46460" />
     <content type="html">&lt;div class="ExternalClass8B73333C7F744518BABA3FF795021F6F"&gt;Divulga o resultado de leilão de venda conjugado com leilão de compra pós-fixado Selic no mercado interbancário de câmbio&lt;/div&gt;</content>
-  </entry>
-  <entry>
-    <id>demaisnormativos_136869</id>
-    <title type="text">BC - Comunicado N° 46.459 de 08/12/2026</title>
-    <updated>2026-12-08T10:30:29-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46459" />
-    <content type="html">&lt;div class="ExternalClassCF0ED869067341028AD520A619F51E9B"&gt;Divulga a realização de leilão de venda conjugado com leilão de compra pós-fixado Selic no mercado interbancário de câmbio&lt;/div&gt;</content>
   </entry>
 </feed>

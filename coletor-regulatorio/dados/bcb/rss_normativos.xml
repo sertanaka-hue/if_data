@@ -3,10 +3,18 @@
   <title type="text">Normativos</title>
   <subtitle type="text"></subtitle>
   <id>normativos</id>
-  <updated>2026-12-09T13:55:15-03:00</updated>
+  <updated>2026-12-10T03:56:07-03:00</updated>
   <category term="Normativos" />
   <category term="" />
   <link rel="alternate" href="https://www.bcb.gov.br/" />
+  <entry>
+    <id>normativos_53067</id>
+    <title type="text">BC - Instrução Normativa BCB N° 792 de 09/12/2026</title>
+    <updated>2026-12-09T17:01:08-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&amp;numero=792" />
+    <content type="html">Altera as Instruções de preenchimento e o Leiaute do documento de código 2061 - Demonstrativo de Limites Operacionais - DLO, de que trata a Instrução Normativa BCB nº 81, de 23 de fevereiro de 2021.
+</content>
+  </entry>
   <entry>
     <id>normativos_53066</id>
     <title type="text">BC - Resolução BCB N° 613 de 03/12/2026</title>
@@ -70,12 +78,5 @@
     <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&amp;numero=610" />
     <content type="html">
  Altera a Resolução BCB nº 96, de 19 de maio de 2021, que dispõe sobre a abertura, a manutenção e o encerramento de contas de pagamento. </content>
-  </entry>
-  <entry>
-    <id>normativos_53056</id>
-    <title type="text">BC - Resolução BCB N° 608 de 25/11/2026</title>
-    <updated>2026-12-02T18:09:56-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&amp;numero=608" />
-    <content type="html"> Altera a Resolução BCB nº 265, de 25 de novembro de 2022, que dispõe sobre a estrutura de gerenciamento de riscos, a estrutura de gerenciamento de capital e a política de divulgação de informações de instituição classificada como Tipo 3 enquadrada no Segmento 2 – S2, Segmento 3 – S3 ou Segmento 4 – S4, a Resolução BCB nº 201, de 11 de março de 2022, que dispõe sobre a metodologia facultativa simplificada para apuração do requerimento mínimo de Patrimônio de Referência Simplificado – PRS5 para as instituições classificadas como do Tipo 3, sobre os requisitos para opção por essa metodologia e sobre a estrutura simplificada de gerenciamento contínuo de riscos, e a Resolução BCB nº 198, de 11 de março de 2022, que dispõe sobre o requerimento mínimo de Patrimônio de Referência de Instituição de Pagamento – PRIP de conglomerado do Tipo 2 e de instituição de pagamento não integrante de conglomerado prudencial, sobre a metodologia de apuração desse requerimento e sobre a respectiva estrutura de gerenciamento contínuo de riscos. </content>
   </entry>
 </feed>
