@@ -3,10 +3,73 @@
   <title type="text">Normativos</title>
   <subtitle type="text"></subtitle>
   <id>normativos</id>
-  <updated>2026-12-10T03:56:07-03:00</updated>
+  <updated>2026-12-10T21:17:34-03:00</updated>
   <category term="Normativos" />
   <category term="" />
   <link rel="alternate" href="https://www.bcb.gov.br/" />
+  <entry>
+    <id>normativos_53075</id>
+    <title type="text">BC - Resolução BCB N° 621 de 10/12/2026</title>
+    <updated>2026-12-10T18:04:02-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&amp;numero=621" />
+    <content type="html">
+Institui a Política de Gestão da Continuidade de Negócios do Banco Central do Brasil – PGCN-BCB. </content>
+  </entry>
+  <entry>
+    <id>normativos_53074</id>
+    <title type="text">BC - Resolução BCB N° 620 de 10/12/2026</title>
+    <updated>2026-12-10T18:03:35-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&amp;numero=620" />
+    <content type="html">
+Divulga a Política de Gestão Integrada de Riscos do Banco Central do Brasil – PGR-BCB. </content>
+  </entry>
+  <entry>
+    <id>normativos_53073</id>
+    <title type="text">BC - Resolução BCB N° 619 de 10/12/2026</title>
+    <updated>2026-12-10T18:03:01-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&amp;numero=619" />
+    <content type="html">
+Altera a Resolução BCB nº 249, de 5 de outubro de 2022, que divulga a Política de Governança da Informação do Banco Central do Brasil, e a Resolução BCB nº 250, de 5 de outubro de 2022, que divulga o Regulamento do Comitê de Governança da Informação. </content>
+  </entry>
+  <entry>
+    <id>normativos_53072</id>
+    <title type="text">BC - Resolução BCB N° 618 de 10/12/2026</title>
+    <updated>2026-12-10T18:02:31-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&amp;numero=618" />
+    <content type="html">
+Altera as Resoluções BCB ns. 352, de 23 de novembro de 2023, e 15, de 17 de setembro de 2020. </content>
+  </entry>
+  <entry>
+    <id>normativos_53071</id>
+    <title type="text">BC - Resolução BCB N° 617 de 10/12/2026</title>
+    <updated>2026-12-10T18:01:54-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&amp;numero=617" />
+    <content type="html">
+Altera a Resolução BCB nº 443, de 12 de dezembro de 2024, com o objetivo de alterar o prazo estabelecido para observância das disposições referentes ao boleto de cobrança dinâmico. </content>
+  </entry>
+  <entry>
+    <id>normativos_53070</id>
+    <title type="text">BC - Resolução BCB N° 616 de 10/12/2026</title>
+    <updated>2026-12-10T18:01:19-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&amp;numero=616" />
+    <content type="html">
+Dispõe sobre a remessa de informações referentes ao valor da parcela dos ativos ponderados pelo risco – RWA relativa ao cálculo do capital requerido para as exposições ao risco de crédito dos instrumentos financeiros classificados na carteira de negociação – RWADRC e às sensibilidades dos instrumentos sujeitos ao risco de mercado – RWASENS. </content>
+  </entry>
+  <entry>
+    <id>normativos_53069</id>
+    <title type="text">BC - Resolução BCB N° 615 de 10/12/2026</title>
+    <updated>2026-12-10T18:00:45-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&amp;numero=615" />
+    <content type="html">
+Altera a Resolução BCB nº 69, de 10 de fevereiro de 2021, que altera e consolida os procedimentos para a remessa de informações relativas à apuração dos limites e padrões regulamentares que especifica. </content>
+  </entry>
+  <entry>
+    <id>normativos_53068</id>
+    <title type="text">BC - Resolução BCB N° 614 de 10/12/2026</title>
+    <updated>2026-12-10T18:00:03-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&amp;numero=614" />
+    <content type="html">Estabelece a metodologia de cálculo do indicador Liquidez de Curto Prazo Simplificado – LCRS e altera a Circular nº 3.749, de 5 de março de 2015, que dispõe sobre o indicador Liquidez de Curto Prazo – LCR. </content>
+  </entry>
   <entry>
     <id>normativos_53067</id>
     <title type="text">BC - Instrução Normativa BCB N° 792 de 09/12/2026</title>
@@ -21,62 +84,5 @@
     <updated>2026-12-07T16:01:15-03:00</updated>
     <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&amp;numero=613" />
     <content type="html">Altera o regulamento anexo à Resolução BCB nº 304, de 20 de março de 2023, que disciplina, no âmbito do Sistema de Pagamentos Brasileiro, o funcionamento dos sistemas de liquidação, o exercício das atividades de registro e de depósito centralizado de ativos financeiros e a constituição de ônus e gravames sobre ativos financeiros registrados ou depositados. </content>
-  </entry>
-  <entry>
-    <id>normativos_53065</id>
-    <title type="text">BC - Resolução BCB N° 612 de 03/12/2026</title>
-    <updated>2026-12-07T17:59:49-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&amp;numero=612" />
-    <content type="html">Divulga alterações no Regimento Interno do Banco Central do Brasil. </content>
-  </entry>
-  <entry>
-    <id>normativos_53064</id>
-    <title type="text">BC - Instrução Normativa BCB N° 791 de 01/12/2026</title>
-    <updated>2026-12-02T17:28:33-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&amp;numero=791" />
-    <content type="html">Dispõe sobre procedimento a ser observado por cooperativa de crédito previamente ao início de sua atuação no Programa de Garantia da Atividade Agropecuária (Proagro), relativo à utilização de Conta de Liquidação ou conta Reservas Bancárias de outra instituição financeira.</content>
-  </entry>
-  <entry>
-    <id>normativos_53063</id>
-    <title type="text">BC - Resolução CMN N° 5.353 de 26/11/2026</title>
-    <updated>2026-12-02T15:52:28-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&amp;numero=5353" />
-    <content type="html">Altera a Resolução CMN nº 5.095, de 24 de agosto de 2023, que dispõe sobre os financiamentos ao amparo de recursos do Fundo Nacional sobre Mudança do Clima – FNMC. </content>
-  </entry>
-  <entry>
-    <id>normativos_53062</id>
-    <title type="text">BC - Resolução CMN N° 5.352 de 26/11/2026</title>
-    <updated>2026-12-02T15:35:07-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&amp;numero=5352" />
-    <content type="html"> Altera o anexo à Resolução CMN nº 4.995, de 24 de março de 2022. </content>
-  </entry>
-  <entry>
-    <id>normativos_53061</id>
-    <title type="text">BC - Resolução CMN N° 5.351 de 26/11/2026</title>
-    <updated>2026-11-30T16:15:42-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&amp;numero=5351" />
-    <content type="html"> Disciplina as operações de crédito com recursos do Fundo Nacional de Desenvolvimento Científico e Tecnológico destinadas à disseminação tecnológica na produção agrícola, nos termos do art. 15-A da Lei nº 11.540, de 12 de novembro de 2007, com a redação dada pela Lei nº 15.528, de 11 de novembro de 2026. </content>
-  </entry>
-  <entry>
-    <id>normativos_53060</id>
-    <title type="text">BC - Resolução BCB N° 611 de 26/11/2026</title>
-    <updated>2026-12-01T17:15:40-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&amp;numero=611" />
-    <content type="html">Altera a Resolução BCB nº 146, de 28 de setembro de 2021, que dispõe sobre os critérios gerais para elaboração e remessa de documentos contábeis pelas instituições obrigadas a utilizar o Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil – Cosif por força da Resolução BCB nº 92, de 6 de maio de 2021, e sobre os procedimentos específicos a serem observados na elaboração e remessa de documentos contábeis pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil. </content>
-  </entry>
-  <entry>
-    <id>normativos_53059</id>
-    <title type="text">BC - Instrução Normativa BCB N° 790 de 26/11/2026</title>
-    <updated>2026-12-08T16:08:51-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&amp;numero=790" />
-    <content type="html">Altera as Instruções Normativas BCB ns. 426, 428, 429, 430, 431, 432 e 433, todas de 1º de dezembro de 2023, que definem as rubricas contábeis do elenco de contas do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif).</content>
-  </entry>
-  <entry>
-    <id>normativos_53058</id>
-    <title type="text">BC - Resolução BCB N° 610 de 25/11/2026</title>
-    <updated>2026-11-25T18:37:17-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&amp;numero=610" />
-    <content type="html">
- Altera a Resolução BCB nº 96, de 19 de maio de 2021, que dispõe sobre a abertura, a manutenção e o encerramento de contas de pagamento. </content>
   </entry>
 </feed>

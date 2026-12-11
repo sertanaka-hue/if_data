@@ -1,9 +1,64 @@
 {
- "description": "Documents published on or after 09/11/2026 and from Securities and Exchange Commission",
- "count": 663,
+ "description": "Documents published on or after 09/12/2026 and from Securities and Exchange Commission",
+ "count": 660,
  "total_pages": 4,
- "next_page_url": "https://www.federalregister.gov/api/v1/documents?conditions%5Bagencies%5D%5B%5D=securities-and-exchange-commission&conditions%5Bpublication_date%5D%5Bgte%5D=2026-09-11&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=publication_date&fields%5B%5D=html_url&fields%5B%5D=raw_text_url&fields%5B%5D=pdf_url&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&format=json&order=newest&page=2&per_page=200&search_after_cursor=WzE3OTQ1MjgwMDAwMDAsIjIwMjYtMjMxODQiXQ",
+ "next_page_url": "https://www.federalregister.gov/api/v1/documents?conditions%5Bagencies%5D%5B%5D=securities-and-exchange-commission&conditions%5Bpublication_date%5D%5Bgte%5D=2026-09-12&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=publication_date&fields%5B%5D=html_url&fields%5B%5D=raw_text_url&fields%5B%5D=pdf_url&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&format=json&order=newest&page=2&per_page=200&search_after_cursor=WzE3OTQ4NzM2MDAwMDAsIjIwMjYtMjMzMTkiXQ",
  "results": [
+  {
+   "document_number": "2026-25102",
+   "title": "Self-Regulatory Organizations; NYSE American LLC; Stay Order",
+   "type": "Notice",
+   "publication_date": "2026-12-10",
+   "html_url": "https://www.federalregister.gov/documents/2026/12/10/2026-25102/self-regulatory-organizations-nyse-american-llc-stay-order",
+   "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/12/10/2026-25102.txt",
+   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-10/pdf/2026-25102.pdf",
+   "effective_on": null,
+   "comments_close_on": null
+  },
+  {
+   "document_number": "2026-25019",
+   "title": "Self-Regulatory Organizations; Financial Industry Regulatory Authority, Inc.; Notice of Filing of Partial Amendment No. 1 and Order Instituting Proceedings To Determine Whether To Approve or Disapprove a Proposed Rule Change, as Modified by Partial Amendment No. 1, To Amend FINRA Rules 0150 (Application of Rules To Exempted Securities Except Municipal Securities), 2165 (Financial Exploitation of Specified Adults) and 4512 (Customer Account Information) and To Adopt FINRA Rule 2166 (Temporary Delays for Suspected Fraud)",
+   "type": "Notice",
+   "publication_date": "2026-12-10",
+   "html_url": "https://www.federalregister.gov/documents/2026/12/10/2026-25019/self-regulatory-organizations-financial-industry-regulatory-authority-inc-notice-of-filing-of",
+   "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/12/10/2026-25019.txt",
+   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-10/pdf/2026-25019.pdf",
+   "effective_on": null,
+   "comments_close_on": null
+  },
+  {
+   "document_number": "2026-25018",
+   "title": "Self-Regulatory Organizations; The Depository Trust Company; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend the DTC Operational Arrangements (Necessary for Securities To Become and Remain Eligible for DTC Services)",
+   "type": "Notice",
+   "publication_date": "2026-12-10",
+   "html_url": "https://www.federalregister.gov/documents/2026/12/10/2026-25018/self-regulatory-organizations-the-depository-trust-company-notice-of-filing-and-immediate",
+   "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/12/10/2026-25018.txt",
+   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-10/pdf/2026-25018.pdf",
+   "effective_on": null,
+   "comments_close_on": null
+  },
+  {
+   "document_number": "2026-25017",
+   "title": "Brown Advisory Funds and Brown Advisory LLC",
+   "type": "Notice",
+   "publication_date": "2026-12-10",
+   "html_url": "https://www.federalregister.gov/documents/2026/12/10/2026-25017/brown-advisory-funds-and-brown-advisory-llc",
+   "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/12/10/2026-25017.txt",
+   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-10/pdf/2026-25017.pdf",
+   "effective_on": null,
+   "comments_close_on": null
+  },
+  {
+   "document_number": "2026-25016",
+   "title": "CVC-PSEC Private Secondaries Fund and CVC Secondary Partners (U.S.), LLC",
+   "type": "Notice",
+   "publication_date": "2026-12-10",
+   "html_url": "https://www.federalregister.gov/documents/2026/12/10/2026-25016/cvc-psec-private-secondaries-fund-and-cvc-secondary-partners-us-llc",
+   "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/12/10/2026-25016.txt",
+   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-10/pdf/2026-25016.pdf",
+   "effective_on": null,
+   "comments_close_on": null
+  },
   {
    "document_number": "2026-24989",
    "title": "Sunshine Act Meeting",
@@ -2146,61 +2201,6 @@
    "html_url": "https://www.federalregister.gov/documents/2026/11/17/2026-23319/sunshine-act-meetings",
    "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/11/17/2026-23319.txt",
    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-17/pdf/2026-23319.pdf",
-   "effective_on": null,
-   "comments_close_on": null
-  },
-  {
-   "document_number": "2026-23188",
-   "title": "Self-Regulatory Organizations; MX2 LLC; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend the Exchange's Fee Schedule",
-   "type": "Notice",
-   "publication_date": "2026-11-13",
-   "html_url": "https://www.federalregister.gov/documents/2026/11/13/2026-23188/self-regulatory-organizations-mx2-llc-notice-of-filing-and-immediate-effectiveness-of-a-proposed",
-   "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/11/13/2026-23188.txt",
-   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-13/pdf/2026-23188.pdf",
-   "effective_on": null,
-   "comments_close_on": null
-  },
-  {
-   "document_number": "2026-23187",
-   "title": "Self-Regulatory Organizations; Investors Exchange LLC; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Extend the Implementation Timeframe of a Recent Rule Filing",
-   "type": "Notice",
-   "publication_date": "2026-11-13",
-   "html_url": "https://www.federalregister.gov/documents/2026/11/13/2026-23187/self-regulatory-organizations-investors-exchange-llc-notice-of-filing-and-immediate-effectiveness-of",
-   "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/11/13/2026-23187.txt",
-   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-13/pdf/2026-23187.pdf",
-   "effective_on": null,
-   "comments_close_on": null
-  },
-  {
-   "document_number": "2026-23186",
-   "title": "Self-Regulatory Organizations; 24X National Exchange LLC; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend Rule 14.1 Regarding Information Circular Requirements",
-   "type": "Notice",
-   "publication_date": "2026-11-13",
-   "html_url": "https://www.federalregister.gov/documents/2026/11/13/2026-23186/self-regulatory-organizations-24x-national-exchange-llc-notice-of-filing-and-immediate-effectiveness",
-   "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/11/13/2026-23186.txt",
-   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-13/pdf/2026-23186.pdf",
-   "effective_on": null,
-   "comments_close_on": null
-  },
-  {
-   "document_number": "2026-23185",
-   "title": "Self-Regulatory Organizations; Financial Industry Regulatory Authority, Inc.; Notice of Filing of a Proposed Rule Change To Amend the FINRA By-Laws, the FINRA Regulation By-Laws, the Plan of Allocation and Delegation of Functions by FINRA to Subsidiaries, FINRA's Restated Certificate of Incorporation, and FINRA Rule 5110",
-   "type": "Notice",
-   "publication_date": "2026-11-13",
-   "html_url": "https://www.federalregister.gov/documents/2026/11/13/2026-23185/self-regulatory-organizations-financial-industry-regulatory-authority-inc-notice-of-filing-of-a",
-   "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/11/13/2026-23185.txt",
-   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-13/pdf/2026-23185.pdf",
-   "effective_on": null,
-   "comments_close_on": null
-  },
-  {
-   "document_number": "2026-23184",
-   "title": "Self-Regulatory Organizations; 24X National Exchange LLC; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend Rule 11.14 in Light of the Commission's Approval of Overnight Protected Bands for 23/5 Trading",
-   "type": "Notice",
-   "publication_date": "2026-11-13",
-   "html_url": "https://www.federalregister.gov/documents/2026/11/13/2026-23184/self-regulatory-organizations-24x-national-exchange-llc-notice-of-filing-and-immediate-effectiveness",
-   "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/11/13/2026-23184.txt",
-   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-13/pdf/2026-23184.pdf",
    "effective_on": null,
    "comments_close_on": null
   }
