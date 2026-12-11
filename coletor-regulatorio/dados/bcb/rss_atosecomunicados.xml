@@ -3,10 +3,32 @@
   <title type="text">Atos e Comunicados</title>
   <subtitle type="text"></subtitle>
   <id>demaisnormativos</id>
-  <updated>2026-12-10T21:17:34-03:00</updated>
+  <updated>2026-12-11T12:27:10-03:00</updated>
   <category term="Atos e Comunicados" />
   <category term="" />
   <link rel="alternate" href="https://www.bcb.gov.br/" />
+  <entry>
+    <id>demaisnormativos_136887</id>
+    <title type="text">BC - Comunicado N° 46.478 de 11/12/2026</title>
+    <updated>2026-12-11T10:09:42-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46478" />
+    <content type="html">&lt;div class="ExternalClass755DB8E0A7E04496A499B93F62715076"&gt;Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar
+&lt;/div&gt;</content>
+  </entry>
+  <entry>
+    <id>demaisnormativos_136886</id>
+    <title type="text">BC - Comunicado N° 46.477 de 11/12/2026</title>
+    <updated>2026-12-11T10:08:32-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46477" />
+    <content type="html">&lt;div class="ExternalClassE2A1D6B56B264E38A41DC996B4369488"&gt;Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil.&lt;/div&gt;</content>
+  </entry>
+  <entry>
+    <id>demaisnormativos_136885</id>
+    <title type="text">BC - Comunicado N° 46.476 de 11/12/2026</title>
+    <updated>2026-12-11T09:27:14-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46476" />
+    <content type="html">&lt;div class="ExternalClass7A4B501410A94FFD89A1A698D0C31EB3"&gt;Divulga a Taxa Básica Financeira (TBF), o Redutor &amp;quot;R&amp;quot; e a Taxa Referencial (TR) relativos a 10 de dezembro de 2026.&lt;/div&gt;</content>
+  </entry>
   <entry>
     <id>demaisnormativos_136884</id>
     <title type="text">BC - Comunicado N° 46.475 de 10/12/2026</title>
@@ -65,27 +87,5 @@ Comunica a atualização do Sistema Gerenciador de Séries Temporais (SGS),&amp;
 com novo serviço de dados no padrão OData e&amp;#160;
 desativação do serviço web SOAP
 &lt;/div&gt;</content>
-  </entry>
-  <entry>
-    <id>demaisnormativos_136877</id>
-    <title type="text">BC - Comunicado N° 46.467 de 09/12/2026</title>
-    <updated>2026-12-09T09:56:38-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46467" />
-    <content type="html">&lt;div class="ExternalClass40CC7E5FED524220B8C12FEE3F6C6DB7"&gt;Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar
-&lt;/div&gt;</content>
-  </entry>
-  <entry>
-    <id>demaisnormativos_136876</id>
-    <title type="text">BC - Comunicado N° 46.466 de 09/12/2026</title>
-    <updated>2026-12-09T09:55:45-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46466" />
-    <content type="html">&lt;div class="ExternalClass3F9EA8F126F947D590F8C7520E833E10"&gt;Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil.&lt;/div&gt;</content>
-  </entry>
-  <entry>
-    <id>demaisnormativos_136875</id>
-    <title type="text">BC - Comunicado N° 46.465 de 09/12/2026</title>
-    <updated>2026-12-09T09:17:40-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46465" />
-    <content type="html">&lt;div class="ExternalClass69E1DA748D2346D7AFB975E45D12E34C"&gt;Divulga a Taxa Básica Financeira (TBF), o Redutor &amp;quot;R&amp;quot; e a Taxa Referencial (TR) relativos a 8 de dezembro de 2026.&lt;/div&gt;</content>
   </entry>
 </feed>
