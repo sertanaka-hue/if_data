@@ -3,10 +3,18 @@
   <title type="text">Atos e Comunicados</title>
   <subtitle type="text"></subtitle>
   <id>demaisnormativos</id>
-  <updated>2026-12-11T12:27:10-03:00</updated>
+  <updated>2026-12-12T05:16:08-03:00</updated>
   <category term="Atos e Comunicados" />
   <category term="" />
   <link rel="alternate" href="https://www.bcb.gov.br/" />
+  <entry>
+    <id>demaisnormativos_136888</id>
+    <title type="text">BC - Comunicado N° 46.479 de 11/12/2026</title>
+    <updated>2026-12-11T18:30:15-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46479" />
+    <content type="html">&lt;div class="ExternalClass27B9D864895B4145B905F034F5374B75"&gt;
+Divulga as condições de oferta pública para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub). &lt;/div&gt;</content>
+  </entry>
   <entry>
     <id>demaisnormativos_136887</id>
     <title type="text">BC - Comunicado N° 46.478 de 11/12/2026</title>
@@ -73,19 +81,6 @@ Comunica procedimentos e prazos para a versão 5.14, ordinária, do Catálogo de
     <updated>2026-12-09T19:13:53-03:00</updated>
     <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46470" />
     <content type="html">&lt;div class="ExternalClassB04303A5486F45F49311E0D350880B00"&gt;Divulga a meta para a Taxa Selic, a partir de 10 de dezembro de 2026.
-&lt;/div&gt;</content>
-  </entry>
-  <entry>
-    <id>demaisnormativos_136878</id>
-    <title type="text">BC - Comunicado N° 46.468 de 09/12/2026</title>
-    <updated>2026-12-09T11:55:10-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46468" />
-    <content type="html">&lt;div class="ExternalClass4225511833F4470FBE33EF6010FCABFF"&gt;
-
-
-Comunica a atualização do Sistema Gerenciador de Séries Temporais (SGS),&amp;#160;
-com novo serviço de dados no padrão OData e&amp;#160;
-desativação do serviço web SOAP
 &lt;/div&gt;</content>
   </entry>
 </feed>
