@@ -3,10 +3,49 @@
   <title type="text">Atos e Comunicados</title>
   <subtitle type="text"></subtitle>
   <id>demaisnormativos</id>
-  <updated>2026-12-14T02:09:09-03:00</updated>
+  <updated>2026-12-14T19:49:22-03:00</updated>
   <category term="Atos e Comunicados" />
   <category term="" />
   <link rel="alternate" href="https://www.bcb.gov.br/" />
+  <entry>
+    <id>demaisnormativos_136893</id>
+    <title type="text">BC - Comunicado N° 46.484 de 14/12/2026</title>
+    <updated>2026-12-14T18:31:15-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46484" />
+    <content type="html">&lt;div class="ExternalClassA658971BD3024677B2597D6911DDFC37"&gt;
+ Divulga as condições de oferta pública para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub). &lt;/div&gt;</content>
+  </entry>
+  <entry>
+    <id>demaisnormativos_136892</id>
+    <title type="text">BC - Comunicado N° 46.483 de 14/12/2026</title>
+    <updated>2026-12-14T09:42:48-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46483" />
+    <content type="html">&lt;div class="ExternalClass2B5C575C80F4477DA5C6F6E0D7770BB7"&gt;
+Divulga pedido de cancelamento da autorização para funcionamento da Apec Administradora de Consórcios S/A.
+&lt;/div&gt;</content>
+  </entry>
+  <entry>
+    <id>demaisnormativos_136891</id>
+    <title type="text">BC - Comunicado N° 46.482 de 14/12/2026</title>
+    <updated>2026-12-14T09:39:46-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46482" />
+    <content type="html">&lt;div class="ExternalClass8C2C83BD202C4ED8A4653B7C57B1DBCD"&gt;Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar
+&lt;/div&gt;</content>
+  </entry>
+  <entry>
+    <id>demaisnormativos_136890</id>
+    <title type="text">BC - Comunicado N° 46.481 de 14/12/2026</title>
+    <updated>2026-12-14T09:38:36-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46481" />
+    <content type="html">&lt;div class="ExternalClassF7F8DDBC732D453B824D152019EC8050"&gt;Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil.&lt;/div&gt;</content>
+  </entry>
+  <entry>
+    <id>demaisnormativos_136889</id>
+    <title type="text">BC - Comunicado N° 46.480 de 14/12/2026</title>
+    <updated>2026-12-14T09:04:16-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46480" />
+    <content type="html">&lt;div class="ExternalClass20534D1AF1764DD998F78357780FEA01"&gt;Divulga a Taxa Básica Financeira (TBF), o Redutor &amp;quot;R&amp;quot; e a Taxa Referencial (TR) relativos a 11 de dezembro de 2026.&lt;/div&gt;</content>
+  </entry>
   <entry>
     <id>demaisnormativos_136888</id>
     <title type="text">BC - Comunicado N° 46.479 de 11/12/2026</title>
@@ -44,43 +83,5 @@ Divulga as condições de oferta pública para a realização de operações com
     <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46475" />
     <content type="html">&lt;div class="ExternalClassB073E6DE9C9B4A4DAA471F34C1925F80"&gt;
 Divulga as condições de oferta pública para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub). &lt;/div&gt;</content>
-  </entry>
-  <entry>
-    <id>demaisnormativos_136883</id>
-    <title type="text">BC - Comunicado N° 46.474 de 10/12/2026</title>
-    <updated>2026-12-10T09:55:15-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46474" />
-    <content type="html">&lt;div class="ExternalClassE161B19D4B054C088EF964E0612BAEEA"&gt;Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar
-&lt;/div&gt;</content>
-  </entry>
-  <entry>
-    <id>demaisnormativos_136882</id>
-    <title type="text">BC - Comunicado N° 46.473 de 10/12/2026</title>
-    <updated>2026-12-10T09:54:00-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46473" />
-    <content type="html">&lt;div class="ExternalClass05B154D850D64BAFAB26DC684A0D2E1C"&gt;Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil.&lt;/div&gt;</content>
-  </entry>
-  <entry>
-    <id>demaisnormativos_136881</id>
-    <title type="text">BC - Comunicado N° 46.472 de 10/12/2026</title>
-    <updated>2026-12-10T09:30:09-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46472" />
-    <content type="html">&lt;div class="ExternalClass08259AFEF4D044D3B9891C6097CBF232"&gt;
-Comunica procedimentos e prazos para a versão 5.14, ordinária, do Catálogo de Serviços do SFN.&lt;/div&gt;</content>
-  </entry>
-  <entry>
-    <id>demaisnormativos_136880</id>
-    <title type="text">BC - Comunicado N° 46.471 de 10/12/2026</title>
-    <updated>2026-12-10T09:20:29-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46471" />
-    <content type="html">&lt;div class="ExternalClass63E160CE828942408F1EBF578217E7BE"&gt;Divulga a Taxa Básica Financeira (TBF), o Redutor &amp;quot;R&amp;quot; e a Taxa Referencial (TR) relativos a 9 de dezembro de 2026.&lt;/div&gt;</content>
-  </entry>
-  <entry>
-    <id>demaisnormativos_136879</id>
-    <title type="text">BC - Comunicado N° 46.470 de 09/12/2026</title>
-    <updated>2026-12-09T19:13:53-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46470" />
-    <content type="html">&lt;div class="ExternalClassB04303A5486F45F49311E0D350880B00"&gt;Divulga a meta para a Taxa Selic, a partir de 10 de dezembro de 2026.
-&lt;/div&gt;</content>
   </entry>
 </feed>
