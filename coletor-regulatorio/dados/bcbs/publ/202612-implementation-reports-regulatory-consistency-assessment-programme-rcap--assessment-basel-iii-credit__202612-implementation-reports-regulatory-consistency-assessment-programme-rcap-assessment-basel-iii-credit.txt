@@ -1,0 +1,1682 @@
+Basel Committee
+on Banking Supervision
+
+
+
+
+Regulatory Consistency
+Assessment Programme
+(RCAP)
+Assessment of Basel III
+credit and operational
+risk weighted asset
+standards –
+Hong Kong SAR
+December 2026
+This publication is available on the BIS website (www.bis.org).
+
+
+
+
+©   Bank for International Settlements 2026. All rights reserved. Brief excerpts may be reproduced or
+    translated provided the source is stated.
+
+
+
+
+ISBN 978-92-9279-012-7 (online)
+Contents
+
+Glossary ................................................................................................................................................................................................. 1
+
+Preface ................................................................................................................................................................................................... 2
+
+Executive summary ........................................................................................................................................................................... 3
+
+Response from the Hong Kong authorities ............................................................................................................................ 4
+
+1       Assessment context ................................................................................................................................................................. 5
+        1.1 Regulatory system .......................................................................................................................................................... 5
+        1.2 Status of implementation of the final Basel III standards ............................................................................... 5
+        1.3 Scope of the assessment ............................................................................................................................................. 6
+
+2       Assessment findings ............................................................................................................................................................... 7
+        2.1 Assessment grades and summary of findings ..................................................................................................... 7
+        2.2 Detailed assessment findings..................................................................................................................................... 8
+        2.3 Observations ................................................................................................................................................................... 16
+
+Annexes ............................................................................................................................................................................................... 21
+
+Annex 1: RCAP Assessment Team and Review Team ....................................................................................................... 21
+
+Annex 2: List of Basel standards and implementing regulations issued by the Hong Kong’s authorities .. 22
+
+Annex 3: Materiality assessment ............................................................................................................................................... 24
+
+Annex 4: Rectifications issued or proposed by the Hong Kong’s authorities ......................................................... 25
+
+Annex 5: Areas for further guidance from the Basel Committee ................................................................................. 27
+
+Annex 6: Areas where Hong Kong’s rules are stricter than the Basel standards ................................................... 28
+
+Annex 7: Overview of risk-based capital and RWA of banks in Hong Kong ........................................................... 29
+
+Annex 8: National discretions implemented by the authorities of Hong Kong SAR ............................................ 30
+
+
+
+
+Regulatory Consistency Assessment Programme – Hong Kong SAR                                                                                                                                               iii
+Glossary
+
+AI                           Authorised institutions
+A-IRB                        Advanced internal ratings-based approach
+BCBS                         Basel Committee on Banking Supervision
+BCR                          Banking (Capital) Rules (Hong Kong SAR)
+C                            Compliant (grade)
+CCR                          Counterparty credit risk
+CVA                          Credit valuation adjustment
+EBA                          Domestic systemically important banks
+ECAI                         External credit assessment institutions
+EL                           Expected loss
+F-IRB                        Foundational internal ratings-based approach
+G-SIB                        Global systemically important bank
+LC                           Largely compliant (grade)
+LERS                         Linked exchange rate system
+LGD                          Loss given default
+LTV                          Loan-to-value
+MDB                          Multilateral development banks
+PNC                          Partially non-compliant (grade)
+NC                           Non-compliant (grade)
+PD                           Probability of default
+PSE                          Public sector entity
+QNBFI                        Qualifying non-bank financial institution
+RCAP                         Regulatory Consistency Assessment Programme
+RWA                          Risk weighted assets
+SCRA                         Standardised credit risk assessment approach
+SME                          Small and medium-sized enterprise
+SPM                          Supervisory Policy Manual
+
+
+
+
+Regulatory Consistency Assessment Programme – Hong Kong SAR                 1
+Preface
+
+The Basel Committee on Banking Supervision (BCBS) places a high priority on the implementation of
+regulatory standards underpinning the Basel III framework. The prudential benefits from adopting Basel
+standards can only fully accrue if these are implemented in a full, timely and consistent manner by all
+member jurisdictions. The Basel Committee established the Regulatory Consistency Assessment
+Programme (RCAP) to monitor, assess and evaluate its members’ implementation of the Basel III
+framework.
+         This report presents the findings of the RCAP Assessment Team (Assessment Team) on the
+adoption in Hong Kong SAR of the Basel III revisions to credit and operational risk weighted assets (RWA)
+published in 2017 and certain related disclosure requirements published by the Basel Committee in
+December 2018. The assessment focused on the completeness and consistency of Hong Kong’s
+regulations with these Basel standards and relied on information provided by the Hong Kong authorities.
+        The Assessment Team was led by Steven Maijoor, Chair of Supervision, De Nederlandsche Bank
+and comprised technical experts from the National Bank of Belgium, the European Banking Authority, the
+Reserve Bank of India, the Bank of Japan, the Financial Supervisory Service of Korea and the Bank of
+England (see Annex 1). The main counterpart for the assessment was the Hong Kong Monetary Authority
+(HKMA), which is the regulatory authority responsible for implementing final Basel III standards in Hong
+Kong. The work was coordinated by the Basel Committee Secretariat with support from staff of De
+Nederlandsche Bank.
+         The assessment started in October 2025 and comprised: (i) a self-assessment by the HKMA
+(October 2025 to January 2026); (ii) an assessment phase (February to September 2026); and (iii) a review
+phase (October to December 2026) including a technical review of the Assessment Team’s findings by a
+separate RCAP Review Team and the Basel Committee. The assessment report ultimately reflects the view
+of the Basel Committee.
+        The Assessment Team acknowledges the cooperation received from the HKMA throughout the
+assessment process.
+
+
+
+
+2                                                      Regulatory Consistency Assessment Programme – Hong Kong SAR
+Executive summary
+
+This assessment examined the implementation of the Basel Committee’s 2017 revisions to credit and
+operational risk-weighted assets (RWAs) and related disclosure requirements in Hong Kong SAR. It did not
+cover other parts of the Basel III framework (eg market risk and output floor) or earlier revisions (eg the
+revised securitisation framework and the standardised approach for measuring counterparty credit risk
+exposures). Additionally, the components that were previously assessed and have not been revised since
+(such as the scope of application and the definition of capital) were not part of the scope of this
+assessment. The final Basel III standards in Hong Kong apply to all locally incorporated authorised banks,
+with the exception of small and simple banks that may, subject to specified criteria and prior HKMA
+approval, apply simplified approaches and de minimis exemptions in selected areas.
+        Overall, as of 30 September 2026, the implementation of the Basel III revisions to credit and
+operational RWAs in Hong Kong is assessed as compliant. This is the highest overall grade in a four-grade
+compliance scale.
+         Of the four components reviewed in this RCAP, three are assessed as compliant and the
+standardised approach for credit risk is assessed as largely compliant. The largely compliant grade for the
+standardised approach for credit risk is driven by one material and 12 not material findings. The material
+finding concerns transitional use of bank ratings, that include implicit government support, up to 2030
+(two years beyond the end date of all transitional arrangements in Basel standards). The component grade
+will become compliant once the transitional period for using such ratings by banks concludes on
+1 January 2030.
+         In response to the Assessment Team’s findings, the HKMA proposes to amend certain regulations
+and issue clarifications (see Annex 4) related to credit risk. Although the proposed adjustments relate to
+non-material findings, the Assessment Team welcomes these changes, which should result in greater
+alignment of the regulations in Hong Kong with the Basel Framework. These changes have not been taken
+into account in this assessment as they will be implemented after the cut-off date.
+         The Assessment Team also identified, through undertaking this assessment, certain interpretative
+issues where the Basel Framework may benefit from clarification by the Basel Committee. These
+interpretative issues are set out in Annex 5. Further, in several areas, the HKMA has adopted a stricter
+approach than the minimum standards prescribed by the Basel Committee. These are listed in Annex 6 for
+information. Consistent with the RCAP methodology, the stricter rules have not been taken into account
+as mitigants for deviations identified elsewhere.
+
+
+
+
+Regulatory Consistency Assessment Programme – Hong Kong SAR                                               3
+Response from the Hong Kong authorities
+
+We wish to extend our sincere appreciation to the entire Assessment Team, led by Mr Steven Maijoor, for
+the exceptional level of cooperation, dedication, and open engagement demonstrated throughout the
+assessment process. The Basel III revisions to the credit and operational risk weighted assets are extensive,
+requiring significant coordination work in collating submissions, analyses and document compilation. In
+this regard, we would particularly like to thank the Secretariat for making the entire process smooth and
+collaborative. We also appreciate the open and candid exchanges of views with the Assessment Team and
+the Secretariat and welcome the opportunity to respond to the report’s findings.
+         In implementing the relevant Basel III revisions, we took a conscientious approach to adhering to
+the Basel standards. We are pleased that this effort has been recognised in the overall assessment of our
+implementation of the revised credit and operational risk-weighting frameworks as “compliant”.
+          We also agree with the component-level assessment results, where the rating of “largely
+compliant” is assigned to revised standardised approach, and the rating of “compliant” is assigned to
+revised internal ratings-based approach for credit risk, revised standardised approach for operational risk,
+and disclosure.
+          The “largely compliant” rating assigned to the revised standardised approach for credit risk
+reflects a two-year delay to the conclusion of the five-year transitional period, during which ratings for
+banks that incorporate assumptions of implicit government support are allowed to be used for assigning
+risk-weights for bank exposures. This was a conscious decision at the time of our implementation of the
+revised standard (effective from 1 January 2025) to allow for a parallel shift of the five-year transitional
+period to end on 1 January 2030 as opposed to 1 January 2028 which is the end-date of the transitional
+period under the original Basel text starting on 1 January 2023). As mentioned in the report, the
+component grade will be compliant once the transitional period ends.
+        In conclusion, we strongly endorse the RCAP process and its efforts to promote the uniform
+adoption of Basel standards globally. We remain committed to actively participating in future RCAP
+assessments.
+
+
+
+
+4                                                        Regulatory Consistency Assessment Programme – Hong Kong SAR
+1            Assessment context
+
+1.1          Regulatory system
+
+The Hong Kong Monetary Authority (HKMA), established on 1 April 1993, is the monetary and banking
+authority in Hong Kong SAR. The HKMA’s monetary policy objective is to maintain currency stability within
+the framework of the linked exchange rate system (LERS). In its role as Hong Kong’s banking regulator,
+the HKMA is charged with promoting financial stability and the stability and effective working of the
+banking system, as well as helping to maintain Hong Kong's status as an international financial centre, in
+part through the maintenance and development of Hong Kong's financial infrastructure.
+          As of 30 June 2025, total exposures of locally incorporated authorised institutions (AIs) amounted
+to HKD 25 trillion, 1 equivalent to around eight times GDP (2024). In total, 175 AIs operated in Hong Kong,
+52 of which were locally incorporated AIs (mostly subsidiaries of overseas banks), and 123 were branch
+entities. Locally incorporated AIs accounted for 72% of banking assets in Hong Kong. There is also a
+significant presence of global systemically important banks (G-SIBs) with all the G-SIBs being present in
+Hong Kong. Table 1 below provides an overview of the banking system in Hong Kong.
+
+
+    Hong Kong banking sector overview                                                                                      Table 1
+
+        AI type            Locally incorporated              Overseas incorporated                           All
+                          No.      % of total assets      No.          % of total assets          No.          % of total assets
+                           52              72%            123                 28%                 175                100%
+
+
+         The final Basel III standards were implemented in Hong Kong through rules made by the HKMA
+under powers derived from the Banking Ordinance (BO) enacted by the Legislative Council. The rules made
+by the HKMA are subsidiary legislation that is subject to the scrutiny of the Legislative Council. In addition,
+the BO empowers the HKMA to issue codes of practice and guidelines, which clarify the legal and
+supervisory frameworks, and articulate regulatory and supervisory expectations. Table 2 below presents
+an overview of the legal framework in Hong Kong. More information is provided in Annex 2.
+
+
+    Hierarchy of laws and regulations in Hong Kong SAR                                                                     Table 2
+
+    Primary law                                                     Banking Ordinance (BO)
+    (enacted by the Legislative Council)
+    Subsidiary legislation (subject to scrutiny by the              Rules made by the HKMA under the BO
+    Legislative Council)
+    Codes of practice and statutory guidelines                      Issued by the HKMA under the BO to clarify legal and
+                                                                    supervisory frameworks
+    Other guidelines                                                Issued by the HKMA to articulate regulatory and supervisory
+                                                                    expectations
+
+
+
+1.2          Status of implementation of the final Basel III standards
+
+The final Basel III standards in Hong Kong apply to all locally incorporated AIs (referred to as banks in this
+report henceforth), with the exception of small and simple institutions that may apply local simplified
+approaches and de minimis exemptions in selected areas, subject to specified criteria and prior approval
+by the HKMA. In particular, banks with total assets below HKD 10 billion can seek the HKMA’s permission
+to use the basic approach (BSC) to calculate credit risk for all non-securitisation exposures and can use
+
+
+1
+       Total exposures used in the leverage ratio, which include both on- and off-balance sheet exposures.
+
+
+
+Regulatory Consistency Assessment Programme – Hong Kong SAR                                                                          5
+alternative methods to calculate their counterparty credit risk (CCR) and credit valuation adjustment (CVA)
+capital requirements. The BSC is designed to reduce operational complexity for smaller banks, allowing
+them to comply with regulatory requirements without needing sophisticated risk management
+frameworks. The HKMA notes that the HKD 10 billion threshold in the BSC was established based on its
+assessment of the Hong Kong banking sector at the time of Basel II adoption. There are 14 locally
+incorporated banks that follow the BSC, and these represent less than 1% of the risk weighted assets of
+all banks in Hong Kong.
+         A de minimis exemption introduced by the Hong Kong authorities permits banks to exclude
+market risk from the calculation of their capital adequacy ratios when their market risk positions are
+permanently below: (i) HKD 60 million; and (ii) 6% of total on and off-balance sheet positions. As of 30
+June 2025, the total banking assets of banks operating under the de minimis exemption amounted to
+0.25% of the total banking assets in Hong Kong. The HKMA verifies the market risk positions of exempted
+banks against the thresholds on an annual basis. Further, during the year, if a bank under the de minimis
+exemption expects an increase in market risk positions that would breach the thresholds, it is required to
+report this to the HKMA. In such a scenario, the HKMA can revoke the de minimis exemption previously
+allowed.
+        As of 30 June 2025, credit risk comprised approximately 86% of total RWAs of all banks, while
+operational risk, and market risk and CVA risk comprised approximately 8% and 7% of RWAs, respectively.
+
+
+1.3      Scope of the assessment
+
+The Assessment Team considered the Basel III revisions to credit and operational RWA and certain related
+disclosure requirements applicable to a sample of internationally active banks in Hong Kong as of 30
+September 2026. The assessment had two dimensions:
+•        a comparison of Hong Kong’s regulations with the final Basel III standards on credit and
+         operational RWA to ascertain that all the required provisions have been adopted (completeness
+         of the regulations); and
+•        whether there are any differences in substance between Hong Kong’s regulations and these
+         standards and, if so, their significance (consistency of the regulations).
+         In its assessment, the Assessment Team considered all binding documents that effectively
+implement the Basel III standards in Hong Kong. Annex 2 lists the chapters of the consolidated Basel
+Framework which were used as the basis for the assessment. The assessment did not evaluate the resilience
+of the banking system in Hong Kong or the supervisory effectiveness of the Hong Kong authorities.
+         The Assessment Team evaluated the materiality and potential materiality of identified deviations
+between the final Basel III standards on credit and operational RWA and the Hong Kong regulations. The
+evaluation was made using a sample of five of Hong Kong’s internationally active banks. Together, as of
+30 June 2025, these banks comprise about 77% of the assets of locally incorporated banks in Hong Kong.
+In addition, the Assessment Team reviewed the non-quantifiable impact of identified deviations and
+applied expert judgment as to whether the Hong Kong regulations meet the Basel III standards in letter
+and in spirit. The materiality assessment is summarised in Annex 3, which also lists the sample of banks.
+         The Assessment Team noted that, in some areas, the Hong Kong’s rules go beyond the minimum
+Basel standards. Although these elements (listed in Annex 6) provide for a more rigorous implementation
+of the Basel Framework, they have not been taken into account for the assessment of compliance.
+         The outcome of the assessment is summarised using a four-grade scale, both at the level of each
+of the four key components of the final Basel III standards and of the overall assessment of compliance.
+The four grades are compliant (C), largely compliant (LC), partially non-compliant (PNC) and non-
+compliant (NC). The overall grade reflects the level of compliance with the revisions to credit and
+operational RWA published by the Basel Committee in 2017 and certain related disclosure requirements
+
+
+
+6                                                       Regulatory Consistency Assessment Programme – Hong Kong SAR
+published by the Basel Committee in 2018. It does not represent the level of compliance with the other
+parts of the framework (eg market risk or output floor) or the earlier revisions to components of the
+framework (eg the revised securitisation framework and the standardised approach for measuring
+counterparty credit risk exposures). Additionally, components that were previously assessed and have not
+been revised since were not part of the scope of this assessment. In particular, the definition of capital did
+not form part of this assessment; it was assessed as “compliant” in 2015. 2
+
+
+
+2           Assessment findings
+
+2.1         Assessment grades and summary of findings
+
+Overall, the Assessment Team finds the implementation of the Basel III revisions to credit and operational
+RWA in Hong Kong to be compliant. This grade is based on the materiality assessment as summarised in
+Annex 3.
+
+    Assessment grades                                                                                                     Table 3
+
+        Component of the Basel III revisions to credit and operational RWA                                      Grade
+    Overall grade                                                                                                    C
+           Revised standardised approach for credit risk                                                             LC
+           Revised internal ratings-based approach for credit risk                                                   C
+           Revised standardised approach for operational risk                                                        C
+           Disclosure                                                                                                C
+    Assessment scale: C (compliant), LC (largely compliant), PNC (partially non-compliant) and NC (non-compliant).
+
+
+          The above materiality assessment and grading is based on the RCAP sample banks’ data as of 30
+June 2025 using the jurisdictional rules that will apply as of 1 January 2028. The end-date for the
+transitional arrangements in the final Basel III standards is 1 January 2028. The Hong Kong credit risk
+regulations, however, include a transitional arrangement that extends up to 1 January 2030. As set out in
+the RCAP Handbook, the Assessment Team has also undertaken a materiality assessment based on the
+rules that will apply on 1 January 2030, ie after the expiry of the transitional arrangement, and this does
+not result in a change to the overall grade of this RCAP assessment.
+
+2.1.1       Revised standardised approach for credit risk
+This component is assessed as largely compliant with the Basel standard.
+          The Assessment Team identified 13 findings. One, concerning the transitional use of bank ratings
+that include implicit government support up to 2030 (two years beyond the end date of all transitional
+arrangements in Basel Standards), is assessed as material. The component grade will become compliant
+once the transitional period for using such ratings by banks concludes on 1 January 2030.
+          Several not-material findings relate to grandfathering of pre-2025 exposures where data are
+limited, namely - treating certain mortgages as regulatory real estate without re-testing all current criteria,
+allowing later valuations for legacy loans, assuming no material dependence on property cash flows where
+information is insufficient, and assuming no currency mismatch for legacy loans. Other not-material
+
+
+
+
+2
+      See Basel Committee on Banking Supervision, Regulatory Consistency Assessment Programme (RCAP) Assessment of Basel III
+      risk-based capital regulations – Hong Kong SAR, 2015; www.bis.org/bcbs/publ/d313.pdf
+
+
+
+Regulatory Consistency Assessment Programme – Hong Kong SAR                                                                     7
+deviations relate to unrated exposures to qualifying non-bank financial institutions, treatment of certain
+connected-company investments, aspects of credit risk mitigation and on-balance sheet netting.
+         The Assessment Team also noted a few areas of the Basel standardised approach for credit risk
+that could be interpreted in different ways and, therefore, may benefit from a review by the Basel
+Committee. These provisions relate to the application of domestic currency ratings to foreign currency
+exposures (CRE21.15), general preferential treatment of short-term trade exposures (CRE20.19 and CRE
+21.16 to 21.19) and the possibility of including multilateral development banks (MDBs) in the list of core
+market participants (CRE22.37). These items have been noted as observations in the report (see Annex 5).
+
+2.1.2         Revised internal ratings-based approach for credit risk
+This component is assessed as compliant with the Basel standard.
+         The Assessment Team identified three findings that were all assessed to be not material. These
+findings relate to unsettled clearing items processed through Hong Kong’s interbank clearing systems
+receiving a 0% risk weight, Hong Kong regulations permitting residential mortgages extended to eligible
+property‑holding shell companies to be classified as retail exposures and permitting a preferential 0% risk
+weight to pre‑allotment initial public offering (IPO) financing exposures under a specific settlement
+process.
+          The Assessment Team also observed that use of the substitution approach when both obligor
+and guarantor are subject to an advanced internal ratings-based (A-IRB) approach (CRE32.27–32.28) may
+benefit from clarification by the Basel Committee. This has been noted as an observation in the report (see
+Annex 5 for more details).
+
+2.1.3         Revised standardised approach for operational risk
+This component is assessed as compliant with the Basel standard. No findings were identified.
+
+2.1.4         Disclosure
+This component is assessed as compliant with the Basel standard. No findings were identified.
+
+
+2.2           Detailed assessment findings
+
+2.2.1         Revised standardised approach for credit risk
+    Section grade                 Largely compliant
+    Basel paragraph number        CRE20.18, footnote 13: Transitional arrangement for use of bank ratings that
+                                  incorporate assumptions of implicit government support
+    Reference in the domestic     s.54F(2) and (3) of Banking (Capital) Rules 155L
+    regulation
+    Finding                       CRE20.18 prohibits the use of ratings for banks where the rating incorporates
+                                  assumptions of implicit government support, except that according to footnote 13, this
+                                  is permitted for a transitional period of up to five years starting on 1 January 2023.
+                                  The Hong Kong rules include the same prohibition in s.54F of the Banking (Capital)
+                                  Rules (BCR) with a five-year transitional period. The transitional period, however, starts
+                                  on 1 January 2025 and will therefore continue until 1 January 2030, beyond the end
+                                  date envisaged in the Basel standard.
+                                  The use of ratings incorporating assumptions of implicit government support could
+                                  result in higher credit ratings and lower RWAs than permitted under the Basel
+                                  Framework.
+                                  The HKMA explained that when the policy was implemented in Hong Kong, there was
+                                  limited availability of ratings that do not incorporate implicit government support and,
+
+
+
+
+8                                                             Regulatory Consistency Assessment Programme – Hong Kong SAR
+                                       therefore, a transitional period was felt to be necessary until such ratings became more
+                                       widely available.
+                                       The ratings from one rating agency, which currently produces ratings that exclude
+                                       assumptions of implicit government support, were used by the HKMA to estimate the
+                                       impact on the sample banks of removing the deviation from the Basel standard. The
+                                       impact on sample banks was estimated to be low. The HKMA further noted that the
+                                       deviation is temporary in nature and disappears on 1 January 2030.
+                                       This estimated impact provided by the HKMA presumed a planned portfolio adjustment
+                                       by the sample bank most affected by this deviation. The RCAP methodology, however,
+                                       assesses materiality based on the impact using current bank balance sheets. As such,
+                                       this deviation is assessed as material for the duration of the transitional period.
+    Materiality                        Material
+    Basel paragraph number             CRE20.40: Exposures to securities firms and other financial institutions
+    Reference in the domestic          s.60 of Banking (Capital) Rules 155L
+    regulation
+    Finding                            CRE20.40 requires that exposures to other financial institutions are treated as exposures
+                                       to banks provided that these firms are subject to prudential standards and a level of
+                                       supervision equivalent to those applied to banks (including capital and liquidity
+                                       requirements). Consequently, when these exposures are unrated, they should be risk-
+                                       weighted using the standardised credit risk assessment approach (SCRA). The SCRA
+                                       requires banks to classify such exposures into three risk weight buckets (ie Grades A, B,
+                                       and C) and assign the corresponding risk weights set out in CRE20.21 to CRE20.32.
+                                       Hong Kong regulations stipulate in s.60 of the BCR that exposures to all unrated
+                                       domestic qualifying non-bank financial institutions (QNBFIs) receive a fixed risk weight
+                                       of 75% equivalent to Grade B under the SCRA. Therefore, the regulation does not
+                                       require banks to classify any QNBFI exposures as Grade C, which has an associated risk
+                                       weight of 150% under the SCRA in the Basel standard.
+                                       The HKMA notes that any domestic QNBFI that would fall into Grade C according to the
+                                       Basel standard should have already been subject to supervisory actions taken by the
+                                       Securities and Futures Commission (SFC) or the Insurance Authority (IA). The HKMA,
+                                       therefore, would be able to identify domestic QNBFIs that may warrant a higher risk-
+                                       weight of 150% via the Council of Financial Regulators, 3 comprising representatives
+                                       from the financial regulators in Hong Kong, including the HKMA, the Securities and
+                                       Futures Commission and the Insurance Authority. The HKMA may exercise the power
+                                       under s.54C(5) of the BCR to require banks to assign a higher risk-weight to the
+                                       domestic QNBFI concerned.
+                                       The Assessment Team considers this a deviation, as the regulations do not implement
+                                       the required credit assessment by banks and the potentially higher risk-weight for
+                                       QNBFIs assessed as Grade C. Given the limited exposure of banks to unrated domestic
+                                       QNBFIs and recognising the mechanism in place for the HKMA to identify and subject
+                                       such QNBFIs to higher risk weights, the Assessment Team concludes that this is not a
+                                       material deviation.
+    Materiality                        Not material
+    Basel paragraph number             CRE20.62: Treatment of investments in significant minority or majority owned and
+                                       controlled entities
+    Reference in the domestic          s.65H of Banking (Capital) Rules 155L
+    regulation
+    Finding                            CRE20.62 requires investments in commercial entities in excess of materiality thresholds
+                                       to be risk-weighted at 1250%.
+                                       Under s.65H of the BCR, such investments are generally required to be risk-weighted at
+                                       1250% except investments in a connected company 4, which are to be deducted from
+                                       capital under s. 43(1)(n) of the BCR, rather than subject to risk weighting.
+
+
+
+
+3
+      The terms of reference of the Council are available at www.fstb.gov.hk/fsb/en/topical/doc/cfr-tor_e.pdf
+4
+      Please refer to s.35 of the BCR for the definition of connected company.
+
+
+
+Regulatory Consistency Assessment Programme – Hong Kong SAR                                                                   9
+                                 The HKMA views the capital deduction approach to be equivalent to applying a 1250%
+                                 risk weight at the 8% minimum capital requirement, as both impose a full capital charge
+                                 equal to 100% of the exposure amount.
+                                 The Assessment Team considers that deducting such exposures to banks’ connected
+                                 companies from capital rather than applying a 1250% risk weight is a deviation from
+                                 the Basel standard. This is because a 1250% risk weight requires capital in excess of the
+                                 deduction approach when banks are subject to capital requirements (such as capital
+                                 buffers) beyond the minimum 8% ratio. Based on data provided by the HKMA, this
+                                 deviation is assessed as not material.
+     Materiality                 Not material
+     Basel paragraph number      CRE20.71: Definition of regulatory real estate exposures
+                                 (with impact on CRE20.34 by cross reference)
+     Reference in the domestic   s.65 of Banking (Capital) Rules 155L
+     regulation
+     Finding                     CRE20.71 sets out a detailed list of conditions that must be met for an exposure to be
+                                 considered a regulatory real estate exposure, including conditions related to the
+                                 property, the claim, the borrower and the documentation.
+                                 Under s.65 of the BCR, these requirements apply to newly originated exposures, but
+                                 there is an exemption provided for certain historic residential mortgage loans granted
+                                 to individuals or property-holding shell companies guaranteed by individuals. The
+                                 exemption permits residential mortgage loans originated prior to 1 January 2025 that
+                                 were eligible for a 35% risk weight, the terms and conditions of which have not been
+                                 materially changed, to be treated as regulatory real estate without confirming that the
+                                 relevant criteria listed in CRE20.71 are met.
+                                 The HKMA explains that the conditions for the 35% risk weight under the previous rules
+                                 are similar to those that must be met for an exposure to be considered regulatory real
+                                 estate. As a result, loans that have met the conditions for the 35% risk weight will also
+                                 meet the conditions for being treated as regulatory real estate exposures.
+                                 The Assessment Team has compared the conditions for the 35% risk weight against the
+                                 conditions set out in CRE20.71. The Assessment Team considers that in all but one case,
+                                 the conditions set out in CRE20.71 are sufficiently covered by the conditions for the 35%
+                                 risk weight. The exception is that CRE20.71(1) requires that the exposure must be
+                                 secured by a finished property. This condition is not stated for applying 35% risk weight
+                                 under the prior Hong Kong regulations. Under these regulations, however, a 35% risk
+                                 weight can only be applied where the exposure is secured by first legal charge. The
+                                 HKMA has explained that for the properties located in Hong Kong, no legal charge can
+                                 be created for an unfinished property, and the intention of the Hong Kong regulations
+                                 is that, even for properties outside Hong Kong, the 35% risk weight should only apply
+                                 to exposures secured by a finished property.
+                                 The Assessment Team, however, considers that without a regulation preventing banks
+                                 from applying the 35% risk weight to an exposure secured by an unfinished property
+                                 outside Hong Kong, this constitutes a deviation and as such a historic exposure may be
+                                 incorrectly treated as regulatory real estate. All of the sample banks confirmed that they
+                                 have not assigned a 35% risk weight to outstanding residential mortgage loans granted
+                                 prior to 1 January 2025 that were secured by unfinished residential properties located
+                                 outside Hong Kong. As such, this finding is not considered material.
+     Materiality                 Not material
+     Basel paragraph number      CRE20.74: Valuation of property for the purpose of loa-to-value (LTV) calculation
+                                 (with impact on CRE20.34 by cross reference)
+     Reference in the domestic   s.65A of Banking (Capital) Rules 155L
+     regulation
+     Finding                     The Basel credit risk standardised approach requires value at origination to be used in
+                                 general for the purposes of assigning risk weights based on an LTV calculation, with a
+                                 small number of exemptions. One exemption is where national supervisors elect to
+                                 require banks to revise the property value downwards, and in this case the bank may
+
+
+
+
+10                                                           Regulatory Consistency Assessment Programme – Hong Kong SAR
+                                     make a subsequent upward adjustment but not to a value higher than the value at
+                                     origination. There are two findings relating to this paragraph.
+
+                                     1.   Under the Hong Kong regulations, s.65A(5) of the BCR permits banks to use a later
+                                          valuation for exposures originated prior to 1 January 2025. This exemption is not
+                                          envisaged in the Basel standard. This would mean that where property prices have
+                                          risen, LTV may be lower than it would be under the Basel standard, which could
+                                          result in lower risk weights.
+                                          However, the HKMA considers that prudential measures implemented in Hong
+                                          Kong in the years before 2025 were more restrictive and the LTV allowed at
+                                          origination was between 30% and 70%, depending on the type of exposure.
+                                          Consequently, the HKMA expects most exposures originated prior to 1 January
+                                          2025 to be eligible for the two lower risk weight buckets based on value at
+                                          origination and the impact of using a more recent valuation instead of the value
+                                          at origination is likely to be insignificant.
+                                          This is considered a deviation as it could result in exposures being assigned to the
+                                          lowest risk weight bucket in cases where they should be assigned to the second
+                                          lowest (or higher) risk weight bucket. The data provided by the HKMA showed that
+                                          the impact of this deviation is negligible for sample banks on a weighted average
+                                          basis and increased post-output floor RWA by 0.1% for the most affected bank.
+                                          Based on the review of the data and other information presented by the HKMA,
+                                          the Assessment Team concludes that this deviation is not material.
+                                     2.   In cases of a downward adjustment of the valuation on request by the HKMA,
+                                          s.65A(7)(c) of the BCR do not restrict a subsequent upward adjustment being
+                                          capped at the value at origination.
+                                          As a restriction on the upwards adjustment is not set out in the Hong Kong
+                                          regulations, this is assessed as a deviation.
+                                          The HKMA explained that it will rarely ask a bank to make a downward adjustment
+                                          in the property’s value at origination and only when there are specific risks
+                                          associated with a particular property. Further, when considering an application for
+                                          upward adjustment under s.65A(7)(c) of the BCR, the HKMA will take into account
+                                          the prevailing market situation for the type of property concerned and whether
+                                          the factors that led to the downward adjustment still exist. The HKMA assured the
+                                          Assessment Team that, in practice, it will not approve any application for an
+                                          upward adjustment that exceeds the value at origination.
+                                     Based on the explanation provided by the HKMA, the Assessment Team concludes that
+                                     this deviation is not material.
+  Materiality                        Not material
+  Basel paragraph number             CRE20.79: Classification of exposures as materially dependent on cash flows generated
+                                     by the property
+  Reference in the domestic          s.65(4) of Banking (Capital) Rules 155L
+  regulation
+  Finding                            CRE20.79 provides a definition of when an exposure is considered to be materially
+                                     dependent on cash flows generated by the property. Such exposures are assigned a
+                                     more conservative risk weight than exposures without such dependence.
+                                     Section 65(4)(d) of the BCR permits banks to assume that exposures originated prior to
+                                     1 January 2025 are not materially dependent on cash flows generated by the property,
+                                     where the information to make the assessment is not sufficient or not readily available.
+                                     The HKMA notes that for legacy mortgage loans, the information necessary for the
+                                     assessment may not be sufficient or readily available. It has not been common practice
+                                     in Hong Kong to require customers of mortgage loans to provide updated income
+                                     information if the loans have been serviced punctually and other irregularities have not
+                                     occurred. Having regard to the fact that the outstanding amount of the mortgage loans
+                                     will decrease as the loan amortises, the HKMA considers that there is a need to strike a
+                                     balance between the operational burden at the initial stage of implementation and risk
+                                     sensitivity. The effect of this treatment of legacy exposures specified in s.65(4)(d) on
+                                     capital position will gradually reduce to zero over time.
+                                     The Assessment Team considers this as a deviation. It could result in exposures being
+                                     incorrectly considered to be not materially dependent on cash flows generated by the
+
+
+
+Regulatory Consistency Assessment Programme – Hong Kong SAR                                                                11
+                                 property, which could result in lower risk weights. For example, for residential exposures
+                                 with a low LTV (≤ 50%) this would result in a risk weight of 20% instead of 30%. The
+                                 data provided by the HKMA showed that the impact of this deviation on sample banks
+                                 is not material.
+     Materiality                 Not material
+     Basel paragraph number      CRE20.85: Risk-weighting of regulatory commercial real estate exposures that are not
+                                 materially dependent on cash flows generated by the property
+     Reference in the domestic   s.65C(2) and s.51(1) "attributed risk-weight" paragraph (e) of Banking (Capital) Rules
+     regulation                  155L
+     Finding                     CRE20.85 sets out the treatment of regulatory commercial real estate exposures that
+                                 are not materially dependent on cash flows generated by the property. In cases where
+                                 the LTV of such exposures is 60% or more, it requires banks to apply the relevant risk
+                                 weight of the counterparty. CRE20.89 sets the counterparty risk weight at 85% for
+                                 exposures to small and medium-sized enterprises (SMEs).
+                                 Section 65C(2) of the BCR depends on the ‘attributed risk-weight’ for regulatory
+                                 commercial real estate exposures, which is calculated according to the rules for
+                                 unsecured exposures. This means that SMEs with a credit rating could receive a risk
+                                 weight of 20%, 50% or 75% depending on the applicable rating. These risk weights are
+                                 below the counterparty risk weight of 85% prescribed in the Basel standard.
+                                 The HKMA notes that its experience indicates that SMEs in Hong Kong are highly
+                                 unlikely to have external credit ratings granted by the ECAIs currently recognised by the
+                                 HKMA. Hence, in practice, it is remote that a risk weight lower than 85% will be assigned
+                                 to SMEs. The HKMA proposes to amend Hong Kong regulations to align them with the
+                                 Basel standards. Please refer to Annex 4 for details.
+                                 As per data provided by the HKMA, the impact of this deviation on sample banks is
+                                 negligible and the Assessment Team therefore considers that this deviation is not
+                                 material.
+     Materiality                 Not material
+     Basel paragraph number      CRE20.92 and CRE20.93: Application of the currency mismatch multiplier
+     Reference in the domestic   s.51A(1) of Banking (Capital) Rules 155L
+     regulation
+     Finding                     CRE20.92 applies a currency mismatch multiplier to unhedged retail and residential real
+                                 estate exposures to individuals where the lending currency differs from the currency of
+                                 the borrower’s source of income. Where the currency mismatch multiplier is applied,
+                                 the risk weight that would otherwise be applied is multiplied by 1.5 (subject to a risk
+                                 weight cap of 150%).
+                                 Section 51A(4) of the BCR permits banks to assume that there is no currency mismatch
+                                 for exposures originated prior to 1 January 2025, where the information to make the
+                                 assessment is not sufficient or not readily available.
+                                 Noting general industry practice regarding data availability, the HKMA considers that
+                                 there is a need to strike a balance between the operational burden at the initial stage
+                                 of implementation and risk sensitivity. In addition, it expects the effect of this approach
+                                 on the capital position to gradually decline to zero over time.
+                                 The Assessment Team considers this exemption to be a deviation as it permits banks to
+                                 apply a lower risk-weight in certain cases where information about the currency of the
+                                 borrower’s source of income is unavailable. Based on the data provided by the HKMA,
+                                 the impact of this deviation was assessed to be negligible on sample banks and is
+                                 therefore assessed as not material.
+     Materiality                 Not material
+     Basel paragraph number      CRE21.12: Application of ratings to different exposures
+     Reference in the domestic   s.54E of Banking (Capital) Rules 155L
+     regulation
+     Finding                     CRE21.12 requires that where either the issuer or a single issue has a low-quality rating
+                                 (ie mapping into a risk weight equal to or higher than that which applies to unrated
+                                 exposures), an unrated exposure to the same counterparty that ranks pari passu or is
+                                 subordinated to either the rated senior unsecured exposure or the exposure with a low-
+
+
+
+12                                                            Regulatory Consistency Assessment Programme – Hong Kong SAR
+                                      quality rating, will be assigned the same risk weight as is applicable to the low-quality
+                                      rating.
+                                      In the situation described above, s.54E(3)(a) and s.54E(4)(a) of the BCR currently permit
+                                      but do not require the use of the low-quality rating. The HKMA has acknowledged that
+                                      this is an omission in its implementation and stated that it intends to correct the
+                                      treatment to align with the Basel standard. Please refer to Annex 4 for details.
+                                      The sample banks confirmed that, in practice, they use the low-quality rating and as
+                                      such the Assessment Team considers this deviation as not material.
+    Materiality                       Not material
+    Basel paragraph number            CRE22.19: Choice between comprehensive and simple approaches for recognising
+                                      financial collateral
+    Reference in the domestic         s.78(2) of Banking (Capital) Rules 155L
+    regulation
+    Finding                           CRE22.19 allows banks to apply either the comprehensive approach or the simple
+                                      approach to recognising financial collateral for all their banking book exposures.
+                                      The Hong Kong regulations set out in s.78(2) of the BCR are in line with the Basel
+                                      standard for exposures not in default. For defaulted exposures, however, the Hong Kong
+                                      regulations only permit the simple approach for recognising financial collateral. The
+                                      HKMA notes that in most cases the simple approach will be more conservative.
+                                      The Assessment Team considers this a deviation, as in some cases (if the collateral has
+                                      a long residual maturity and there is a currency mismatch) the simple approach will lead
+                                      to lower RWAs than the comprehensive approach.
+                                      In terms of materiality, the HKMA states that only one of the sample banks applies the
+                                      standardised approach for all exposures and that bank uses the simple approach for
+                                      both defaulted and non-defaulted exposures, which is in line with the Basel Framework.
+                                      The Assessment Team observes that this deviation will also be relevant for IRB
+                                      exposures, through the application of the output floor. 5
+                                      The data provided by the HKMA showed that the impact of this deviation is negligible
+                                      for the sample banks and the Assessment Team therefore concludes that this deviation
+                                      is not material.
+    Materiality                       Not material
+    Basel paragraph number            CRE22.68: Conditions for on balance sheet netting
+    Reference in the domestic         s.2(1) - definitions of: "valid bilateral netting agreement"; and "recognized netting" and
+    regulation                        s.94(1) of Banking (Capital) Rules 155L
+    Finding                           CRE22.68 permits a bank to use the net exposure of loans and deposits where certain
+                                      conditions are met.
+                                      The Hong Kong regulations permit netting of assets and liabilities as set out in s.94(1)
+                                      of the BCR while not restricting such netting of liabilities to deposits or assets to loans.
+                                      This could result in RWAs being calculated based on exposure values that have been
+                                      reduced by liabilities that are not deposits.
+                                      The HKMA has noted that it does not expect that the current approach will result in the
+                                      large-scale use of liabilities, other than deposits, for on-balance sheet netting.
+                                      One sample bank confirmed that it has not included assets other than loans and
+                                      liabilities other than deposits in the calculation of net credit exposure to counterparties.
+                                      The other four sample banks informed that they do not use on-balance sheet netting
+                                      for RWA calculation. Therefore, the deviation is assessed as not material.
+    Materiality                       Not material
+    Basel paragraph number            CRE22.71(4): Conditions for recognising guarantees and derivatives as credit risk
+                                      mitigation
+    Reference in the domestic
+                                      s.98 and s.99 of Banking (Capital) Rules 155L
+    regulation
+
+
+
+5
+      As the Hong Kong regulations do not allow the use of the simple approach under the IRB approach, no deviation is observed
+      in relation to CRE32.9.
+
+
+
+Regulatory Consistency Assessment Programme – Hong Kong SAR                                                                    13
+     Finding                       CRE22.71(4) only recognises guarantees and credit derivatives as eligible credit risk
+                                   mitigation where there is no clause in the contract that would allow the protection
+                                   provider to unilaterally change the agreed maturity ex post.
+                                   The Hong Kong regulations in s.98 and s.99 of the BCR do not include a condition that
+                                   prevents recognition of guarantees and credit derivatives that permit unilateral changes
+                                   to the maturity. However, the rules about maturity mismatch adjustments in s.103 of
+                                   the BCR require banks to make a conservative judgment of residual maturity, which has
+                                   the effect that credit protection cannot be recognised beyond the minimum maturity
+                                   in which the credit protection provider is able to unilaterally change the maturity ex
+                                   post. Having considered that the policy intent is not conveyed through the BCR in a
+                                   comprehensible way, the HKMA proposes to amend s.98 and s.99 of the BCR to align
+                                   them with the Basel standard. Please see Annex 4 for further details.
+                                   The Assessment Team considers this a deviation as the approach in the Hong Kong
+                                   regulations may result in guarantees and credit derivatives being recognised more
+                                   widely for credit risk calculations than is envisaged by the Basel standard, leading to
+                                   reductions in RWAs.
+                                   The sample banks, however, confirmed that guarantees containing such a clause are
+                                   not recognised as credit risk mitigation (CRM) in practice. As such, this deviation is not
+                                   considered material.
+     Materiality                   Not material
+     Basel paragraph number        CRE22.82: Treatment of currency mismatches for credit protection
+     Reference in the domestic     s.2(1) definition of “currency mismatch” of Banking (Capital) Rules 155L
+     regulation
+     Finding                       CRE22.82 applies a currency mismatch haircut to the value of the credit protection in
+                                   any case where there is a mismatch between the currency of the exposures and the
+                                   currency of the protection.
+                                   The Hong Kong regulations provide an exemption to the currency mismatch treatment
+                                   within the definition of “currency mismatch” in s.2(1) of the BCR. Under the exemption,
+                                   no currency mismatch haircut is applied in cases where the bank has entered into a
+                                   hedging agreement and, under that agreement, the risk of foreign exchange loss to the
+                                   institution arising from the fact that the exposure and the credit protection are
+                                   denominated in different currencies is eliminated. This treatment may result in a
+                                   reduction of RWA that is larger than that calculated under the Basel standard.
+                                   The HKMA has noted that where a bank has used an effective hedging arrangement to
+                                   hedge the foreign exchange risk arising from the currency mismatch between credit
+                                   protection and the exposure, such that the risk is eliminated, it considers that there is
+                                   no need to apply the adjustment set out in CRE22.82. Having considered that banks
+                                   rarely have such hedging arrangements in practice, the HKMA proposes to amend the
+                                   definition to align it with the Basel standards. Please see Annex 4 for further details.
+                                   The Assessment Team considers that this exemption from the currency mismatch
+                                   haircut is a deviation from the Basel standard.
+                                   The HKMA informed the Assessment Team that no bank has used this exemption so far
+                                   in calculating RWA. Therefore, this deviation is assessed as not material.
+     Materiality                   Not material
+
+
+
+2.2.2          Revised internal ratings-based approach for credit risk
+     Section grade                 Compliant
+     Basel paragraph number        CRE30.20: Definition of retail exposures
+     Reference in the domestic     s.144(3)(b) of Banking (Capital) Rules 155L
+     regulation
+     Finding                       CRE30.20(3) states that loans extended to small businesses can be treated as retail
+                                   exposures “provided the total exposure of the banking group to a small business
+                                   borrower (on a consolidated basis where applicable) is less than €1 million”. Section
+                                   144(3)(b) of the BCR allows residential mortgages extended to property-holding shell
+
+
+
+
+14                                                             Regulatory Consistency Assessment Programme – Hong Kong SAR
+                                     companies to be classified as retail exposures, provided that certain eligibility criteria
+                                     are met, including a personal guarantee from the beneficial owner without any limit.
+                                     This does not meet the Basel requirement for loans to be treated as retail exposures.
+                                     The HKMA explained that the inclusion of mortgage loans to property-holding shell
+                                     companies within retail treatment in the BCR caters for the unique nature of the local
+                                     property market, where a significant number of individuals set up a shell companies
+                                     primarily due to tax considerations when purchasing a property. The current treatment
+                                     better reflects the risks associated with such loans compared with those associated with
+                                     residential mortgage loans to individuals. In particular, the eligibility criteria for retail
+                                     treatment set out in the BCR also ensure that only those residential mortgage loans to
+                                     property-holding shell companies that are, in substance, residential mortgage loans to
+                                     individuals can qualify for retail treatment.
+                                     The Assessment Team considers the extension of the retail exposure class to property-
+                                     holding shell companies to be a deviation from the Basel standard.
+                                     As the data submitted by the HKMA show that the impact of this deviation is limited,
+                                     the Assessment Team considers this not material.
+  Materiality                        Not material
+  Basel paragraph number             CRE30.4 and CRE20.110: risk weights for cash items in the process of collection
+  Reference in the domestic
+                                     s.65L(1) and s.195(1) of Banking (Capital) Rules 155L
+  regulation
+  Finding                            Under the Basel credit risk standardised approach, CRE20.110 applies a 0% risk weight
+                                     to cash in transit and a 20% risk weight to cash items in the process of collection. Under
+                                     the IRB approach, cash items in the process of collection attract the risk weight
+                                     applicable to the relevant counterparty.
+                                     Sections 65L(1) and 195(1) of the BCR apply a 0% risk weight to unsettled clearing items
+                                     that are being processed through any interbank clearing system in Hong Kong, under
+                                     both the standardised and IRB approach.
+                                     The HKMA notes that under the Hong Kong interbank clearing system, cheques are
+                                     settled on a next-day basis. Since the credit risk arising from return items or the default
+                                     of a payment is passed back to the presenting bank’s customers, the HKMA considers
+                                     that the presenting bank is not exposed to any credit risk and therefore assigns a 0%
+                                     risk weight.
+                                     The Assessment Team assesses this treatment as a deviation and considers that the
+                                     unsettled clearing items that are being processed through an interbank clearing system
+                                     in Hong Kong should be treated as cash items in the process of collection, and
+                                     therefore, should be assigned the risk weight as applicable under the SA or IRB
+                                     approach, as detailed above.
+                                     The data submitted by the HKMA showed that the impact of this deviation is not
+                                     significant and therefore, this deviation is assessed as not material.
+  Materiality                        Not material
+  Basel paragraph number             CRE30.47, CRE20.40, CRE20.42, CRE20.43 and CRE20.68: Risk weights for certain
+                                     exposures arising from IPO financing
+  Reference in the domestic          s.64A and s.202B of Banking (Capital) Rules 155L
+  regulation
+  Finding                            The Hong Kong regulations provide for a preferential treatment of exposures arising
+                                     from IPO financing, ie a credit facility granted by a bank solely for the purpose of
+                                     financing the borrower’s subscription of securities to be listed on the stock exchange of
+                                     Hong Kong through an IPO. In s.64A of the BCR, a risk weight of 0% is assigned (under
+                                     both standardised and IRB approaches) to IPO financing exposures to qualifying non-
+                                     bank financial institutions, corporates and individuals, where certain conditions are met.
+                                     Neither the Basel credit risk standardised approach nor the internal ratings-based
+                                     approach provides for a preferential treatment of IPO financing and the risk weight for
+                                     such exposure would depend on the borrower classification.
+                                     The HKMA explains that any amounts drawn under the facilities (“loan proceeds”) must
+                                     be transferred to a designated account maintained by the lending bank for the IPO
+                                     concerned. The preferential 0% risk weight treatment only applies to the loan proceeds
+                                     that are held by the lending bank in such designated accounts. According to the HKMA,
+
+
+Regulatory Consistency Assessment Programme – Hong Kong SAR                                                                    15
+                                 neither the borrowers nor the issuer of the securities concerned can withdraw funds
+                                 from the designated account prior to the IPO. After the IPO, the loan to the borrower
+                                 no longer receives the 0% preferential risk weight and funds from the designated
+                                 account are transferred to the account of the issuer. Any amount that remains in the
+                                 designated account after the IPO must be used to offset the outstanding loan, ie the
+                                 borrower cannot withdraw these funds.
+                                 Given the credit risk mitigation measures mentioned above, the HKMA considers that
+                                 the risk weight under the Basel Framework would significantly overstate the credit risk
+                                 involved for the period prior to the IPO. The HKMA further explained that for 2025, the
+                                 amounts drawn were less than 0.5% of the sanctioned amount and the margins posted
+                                 by the borrowers were usually sufficient to cover the entire cost of the allocated shares.
+                                 The HKMA, therefore, considers that a 0% risk weight for that period is appropriate for
+                                 the loan.
+                                 As noted above, the Basel Framework does not provide for a preferential treatment of
+                                 IPO financing. Moreover, although the HKMA has explained how the risks of such
+                                 exposures are low, the Assessment Team does not consider them to be riskless for the
+                                 lending bank. As such, the 0% risk weight in Hong Kong is considered a deviation, which
+                                 provides Hong Kong banks with a competitive advantage over banks incorporated
+                                 elsewhere.
+                                 As there were no outstanding IPO financing exposures as of 30 June 2025 for the sample
+                                 banks, the impact of the deviation was zero as of 30 June 2025. Also, the average size
+                                 of the IPO exposures in 2025 was small and although the IPO market has shown an
+                                 increasing trend in recent years, on balance, the Assessment Team concludes that this
+                                 deviation is not material.
+     Materiality                 Not material
+
+
+
+2.2.3       Revised standardised approach for operational risk
+No findings were identified for this component.
+
+2.2.4       Disclosure
+No findings were identified for this component.
+
+
+2.3          Observations
+
+The following observations highlight certain special features of the regulatory implementation of the Basel
+III credit and operational risk standards in Hong Kong. These are presented to provide additional context
+and information. Observations are considered compliant with the Basel standards and do not have a
+bearing on the assessment outcome.
+
+2.3.1       Revised standardised approach for credit risk
+     Basel paragraph number      CRE20.92 and CRE20.93: Scope of the currency mismatch multiplier
+     Reference in the domestic   s.51A(1) of Banking (Capital) Rules 155L
+     regulation
+     Observation                 CRE20.92 applies a currency mismatch multiplier to unhedged retail and residential real
+                                 estate exposures to individuals where the lending currency differs from the currency of
+                                 the borrower’s source of income. Where the currency mismatch multiplier is applied,
+                                 the risk weight that would otherwise be applied is multiplied by 1.5 (subject to a risk
+                                 weight cap of 150%).
+                                 The scope of the currency mismatch multiplier in Hong Kong is set in s.51A of the BCR
+                                 and at present excludes revolving loans. An FAQ to CRE20.93 was published by the Basel
+                                 Committee in June 2025 clarifying the calculation of the instalment value for revolving
+                                 facilities. HKMA notes that it is in the process of implementing the Basel Committee
+                                 FAQ in their rules.
+
+
+
+16                                                           Regulatory Consistency Assessment Programme – Hong Kong SAR
+  Basel paragraph number             CRE21.15, footnote 2: Application of domestic currency rating to foreign currency
+                                     exposures
+  Reference in the domestic          s.54E(8)(b) of Banking (Capital) Rules 155L
+  regulation
+  Observation                        Footnote 2 to CRE21.15 permits the application of a domestic currency rating to a
+                                     foreign currency exposure in the specific case of exposures arising through participation
+                                     in a loan that has been extended or guaranteed against convertibility and transfer risk
+                                     by certain multilateral development banks (MDBs). This is subject to the conditions that
+                                     the MDB must have “preferred creditor status recognised in the market” and must be
+                                     included in the list of MDBs in the Basel Framework that are eligible for a 0% risk weight
+                                     (see footnote 8 to CRE20.14).
+                                     The Hong Kong regulations apply the treatment as set out in the Basel Framework,
+                                     except that they do not include an explicit requirement that the MDB must have
+                                     preferred creditor status recognised in the market.
+                                     The HKMA argues that there is no reliable way to ascertain whether an MDB has
+                                     preferred creditor status recognised in the market.
+                                     The Assessment Team acknowledges that it is unclear how to ascertain that there is
+                                     preferred creditor status recognised in the market for MDBs. The Hong Kong treatment
+                                     is, therefore, noted as an observation. The Basel Committee may wish to clarify how this
+                                     text should be applied in practice.
+  Basel paragraph number             CRE20.19, 21.16, 21.17 and 21.18: Application of short-term ratings
+  Reference in the domestic
+                                     s.59A of Banking (Capital) Rules 155L
+  regulation
+  Observation                        CRE20.19 sets out a "general preferential treatment" for short term exposures to banks
+                                     based on the external counterparty rating. This treatment is applicable to all rated short-
+                                     term exposures with original maturity of up to three months, as well as certain
+                                     exposures that arise from the movement of goods across national borders with original
+                                     maturity up to six months. CRE21.16 to CRE21.18 modify this treatment in cases where
+                                     short-term exposure ratings are also available for the counterparty. CRE21.17 sets out
+                                     risk-weight floors that apply to unrated short-term exposures where there is a short-
+                                     term rating available for another exposure to the same obligor. CRE21.18 sets out the
+                                     interaction between the CRE20.19 general preferential treatment and the treatment for
+                                     exposures with short-term ratings, but the scope defined in CRE21.18(1) does not
+                                     mention exposures that arise from the movement of goods across national borders with
+                                     original maturity up to six months.
+                                     The HKMA argues that as CRE21.18(1) does not include within its scope trade exposures
+                                     with an original maturity of between three and six months, it should also not apply to
+                                     trade exposures with an original maturity up to three months as otherwise this would
+                                     lead to a stricter treatment of trade exposures with a shorter maturity than those with
+                                     a longer maturity. It also argues that to be consistent with the policy intent of the
+                                     general preferential treatment, the risk weight floors set out in CRE21.17 should not
+                                     apply to trade-related exposures.
+                                     The Assessment Team acknowledges that there is an ambiguity about the coverage of
+                                     exposures between CRE21.18(1) and CRE20.19 leading to a possibility of different
+                                     interpretations. It notes that the framework text may benefit from a review by the Basel
+                                     Committee and clarification regarding the scope of the general preferential treatment
+                                     set out in CRE20.19. The Assessment Team also considers that it may be beneficial to
+                                     clarify the application of CRE21.17 to the exposures covered in CRE21.18.
+  Basel paragraph number             CRE22.34: Eligible types of collateral under the standardised approach
+  Reference in the domestic
+                                     s.79 of Banking (Capital) Rules 155L
+  regulation
+  Observation                        CRE22.34 sets out a list of instruments that are eligible for recognition as collateral
+                                     under the standardised approach. According to CRE22.34(3)(b), unrated debt securities
+                                     issued by banks are eligible if they meet certain conditions, including that the supervisor
+                                     is sufficiently confident that the market liquidity of the security is adequate.
+                                     Under s.79(1)(l) of the BCR, unrated debt securities issued by banks are eligible if they
+                                     meet the other conditions in the Basel standards, as long as the bank is of the
+
+
+
+Regulatory Consistency Assessment Programme – Hong Kong SAR                                                                  17
+                                 reasonable opinion that, having regard to current market conditions, there is sufficient
+                                 liquidity in the market to enable the institution to dispose of the debt securities at an
+                                 open market price.
+                                 Under the Basel standard, therefore, eligibility depends on the view of the supervisor,
+                                 whereas under the Hong Kong rules, eligibility depends on the view of the bank. The
+                                 HKMA argues that it considers it impractical for the HKMA to assess the liquidity of each
+                                 individual security on an ongoing basis and notes that it monitors compliance with its
+                                 rules by various means including supervisory processes, that would provide reassurance
+                                 about the judgments made by banks.
+                                 The Assessment Team acknowledges the arguments provided by the HKMA and
+                                 considers its approach to be a practical implementation of the requirement set out in
+                                 the Basel standard.
+     Basel paragraph number      CRE22.37: List of core market participants
+     Reference in the domestic   s.82(4)(a) of Banking (Capital) Rules 155L
+     regulation
+     Observation                 CRE22.37 sets out a list of core market participants and CRE22.38 applies a preferential
+                                 treatment for certain transactions with them. The list of core market participants
+                                 includes, amongst other entities, other financial companies (including insurance
+                                 companies) that are eligible for a 20% risk weight. It does not, however, include MDBs.
+                                 The Hong Kong regulations align with the Basel approach in their treatment of
+                                 transactions with core market participants, but the list of core market participants in
+                                 s.82(4)(a) of the BCR includes those MDBs eligible for a 0% risk weight.
+                                 The HKMA notes that its view is that if other financial companies (including insurance
+                                 companies) eligible for a 20% risk weight in the standardised approach can be included
+                                 as core market participants, MDBs with a 0% risk weight should also be eligible in terms
+                                 of credit risk.
+                                 The Assessment Team considers it to be likely that MDBs assigned a 0% risk weight may
+                                 have been omitted unintentionally from the list of core market participants. It notes that
+                                 the Basel Committee may wish to clarify this issue in the Basel Framework.
+
+
+
+2.3.2       Revised internal ratings-based approach for credit risk
+     Basel paragraph number      CRE32.8, SCO60.30: Cryptoassets eligible as collateral under the F-IRB approach
+     Reference in the domestic   s.139 (‘recognized IRB collateral’) of Banking (Capital) Rules 155L
+     regulation
+     Observation                 SCO60.30 allows the recognition of Group 1a cryptoassets that are tokenised versions
+                                 of the instruments included on the list of eligible financial collateral set out in CRE22.
+                                 Section139 of the BCR (‘recognized IRB collateral’) expands the scope of eligible
+                                 collateral to all Group 1a cryptoassets that are tokenised versions of a traditional
+                                 recognised eligible collateral (ie not only financial collateral). As SCO60 is not within the
+                                 scope of this assessment, this issue is noted as an observation.
+     Basel paragraph number      CRE32.27 and CRE32.28: Use of the substitution approach under the A-IRB approach
+     Reference in the domestic   s.216(3) of Banking (Capital) Rules 155L
+     regulation
+     Observation                 CRE32.27 allows banks using the advanced approach for estimating loss given default
+                                 (LGD) to reflect the risk-mitigating effect of guarantees and credit derivatives through
+                                 either adjusting PD or LGD estimates. CRE32.28 opens the possibility for a bank relying
+                                 on own-estimates of LGD to either (i) adopt the treatment outlined
+                                 in CRE32.23 to CRE32.26 (ie for banks under the foundation internal-ratings based (F-
+                                 IRB) approach, under which the LGD of the underlying transaction is substituted by the
+                                 regulatory prescribed LGD applicable to the guarantee, and the PD as well as the risk
+                                 weight function of the guarantor are applied); or (ii) make an adjustment to its LGD
+                                 estimate of the exposure to reflect the presence of the guarantee or credit derivative.
+                                 The substitution approach is directly linked to the F-IRB approach implying that only
+                                 regulatory prescribed LGDs can be used.
+
+
+
+
+18                                                            Regulatory Consistency Assessment Programme – Hong Kong SAR
+                                     The Hong Kong regulations in s.216(3) of the BCR allow for a substitution of both the
+                                     PD and the LGD of the guarantor, including when LGD of the guarantor is an own
+                                     estimate of the bank.
+                                     The Assessment Team considers that the Basel standard is not clear on this issue.
+                                     Specifically, it is unclear whether, when the AIRB approach is applied to both exposures,
+                                     the estimated LGD of the guaranteed exposure to the obligor may be substituted by
+                                     the bank’s own estimate of the LGD of the exposure to the guarantor arising from the
+                                     guarantee. The Basel Committee may wish to clarify this issue in the Basel Framework.
+  Basel paragraph number             CRE32.28: Application of the partial recognition of credit derivatives that do not cover
+                                     the credit event of restructuring
+  Reference in the domestic          s.211 of Banking (Capital) Rules 155L
+  regulation
+  Observation                        CRE22.75 sets out the treatment of credit derivatives that do not cover the restructuring
+                                     of the underlying obligation. It restricts the amount of hedge recognition to 60% in
+                                     cases where the amount of credit derivative is less than or equal to the amount of the
+                                     underlying obligation. Footnote 1 to CRE32.28, extends this treatment to the exposures
+                                     under the IRB approach.
+                                     The Hong Kong regulations in s.211 of the BCR reference the eligibility conditions in
+                                     s.99 under the standardised approach. The regulations include the partial recognition
+                                     provisions, without being explicit about the restriction to the amount of the hedge that
+                                     can be recognised if the credit derivative does not cover the restructuring of the
+                                     underlying obligation.
+                                     The HKMA explained that the reference to s.99 in s.211 of the BCR means that banks
+                                     are also required to apply the provisions related to the partial recognition of CRM of
+                                     the standardised approach when credit derivatives do not cover the restructuring of the
+                                     underlying obligation. The HKMA plans to enhance clarity of the treatment of such
+                                     credit derivatives in the next update of the Banking (Capital) Rules (expected to be
+                                     published in the Gazette by end-December 2026).
+  Basel paragraph number             CRE32.53: One-year maturity floor
+  Reference in the domestic          s.168(5)(b)(iii) of Banking (Capital) Rules 155L
+  regulation
+  Observation                        CRE32.53 allows national supervisors, in addition to the transactions considered in
+                                     CRE32.51, to exempt from the one-year maturity floor other short-term exposures with
+                                     an original maturity of less than one year that are not part of a bank’s ongoing financing
+                                     of an obligor. However, this exemption requires national supervisors to conduct “a
+                                     careful review of the particular circumstances in their jurisdictions” and to define the
+                                     types of short-term exposures that might be considered eligible for this treatment. The
+                                     Hong Kong regulation, ie s.168(5)(b)(iii) of the BCR does not restrict the type of
+                                     transactions that are exempt from the one-year maturity floor and instead puts in place
+                                     restrictions to ensure the exposure would not be rolled over.
+                                     The HKMA considers that having only a restriction on rollover is in line with the Basel
+                                     standard, as it is seen as an appropriate defining characteristic for any other short-term
+                                     exposure that justifies the exemption of the one-year floor. Additionally, s.168(5)(iii) of
+                                     the BCR requires that recognition of “relevant short-term exposures” under this
+                                     paragraph is subject to the HKMA’s satisfaction in order to safeguard the integrity of
+                                     the classification of such exposures.
+  Basel paragraph number             CRE35.9: Supervisory assessment of the adequacy of the EL before including the excess
+                                     amount in Tier 2 capital
+  Reference in the domestic          s.220 of Banking (Capital) Rules 155L
+  regulation
+  Observation                        CRE35.9 requires that, where the calculated EL amount is lower than the total eligible
+                                     provisions of the bank, supervisors must consider whether the EL fully reflects the
+                                     conditions in the market in which the institution operates before allowing the difference
+                                     to be included in Tier 2 capital.
+                                     While this requirement is not explicitly embedded in the Hong Kong regulation, the
+                                     HKMA reviews the performance of banks’ rating systems (eg backtesting and internal
+                                     validation results) and banks’ credit risk component estimates (ie PD, LGD, EAD etc) are
+
+
+
+Regulatory Consistency Assessment Programme – Hong Kong SAR                                                                  19
+                                 continuously monitored through trend and benchmarking analyses, as well as
+                                 investigation of significant movements of these estimates. The Assessment Team
+                                 considers that this approach ensures robustness of EL estimates in general.
+     Basel paragraph number      CRE36.85: Method for estimating LGD
+     Reference in the domestic   s.161(1)(c), s.178(1)(e) of Banking (Capital) Rules 155L and paragraph 8.2.1 of the
+     regulation                  supervisory policy manual (SPM) module CA-G-4
+     Observation                 CRE36.85 requires that LGD estimates should be grounded in historical recovery rates
+                                 and not solely based on the estimated market value of collateral, where applicable. The
+                                 Hong Kong regulations implement these requirements while permitting the use of an
+                                 implied market LGD for estimating LGD, based on market values of non-defaulted risky
+                                 bonds. The LGD estimates are derived from a decomposition of credit risk spreads into
+                                 PD and LGD. No bank using the IRB approach in Hong Kong has used the method of
+                                 implied market LGD.
+     Basel paragraph number      CRE36.144(5): Recognition of physical collateral - physical inspection
+     Reference in the domestic   s.207(c) to (i) of Banking (Capital) Rules 155L and A61 of Chapter IV of Supplementary
+     regulation                  Guidance
+     Observation                 CRE36.144(5) prescribes that in cases of inventories (eg raw materials, work-in-process,
+                                 finished goods, dealers’ inventories of autos) and equipment, the periodic revaluation
+                                 process must include physical inspection of the collateral.
+                                 The Hong Kong regulations allow exceptions in the physical inspection of collateral
+                                 under specific circumstances where it is not practical for the bank to conduct a physical
+                                 inspection. The HKMA explained that the banks must be prepared to explain, and
+                                 substantiate with objective and reliable evidence, why a physical inspection was not
+                                 feasible. The HKMA will assess the institution's justification on a case-by-case basis.
+                                 Such 'hindering' circumstances would usually include situations that are outside the
+                                 control or influence of the bank concerned eg where the bank is subject to a severe
+                                 crisis or natural disaster and is not able to allocate resources for routine tasks such as
+                                 scheduled inspections of inventory.
+
+
+
+
+20                                                           Regulatory Consistency Assessment Programme – Hong Kong SAR
+Annexes
+
+
+Annex 1: RCAP Assessment Team and Review Team
+
+Assessment Team leader
+Mr Steven Maijoor                            De Nederlandsche Bank
+
+Assessment Team members
+Mr Gaëtan Doucet                             National Bank of Belgium
+Mr Takahiro Ebisawa                          Bank of Japan
+Mr Woon Jung                                 Financial Supervisory Service of Korea
+Mr Guillaume Olivier                         European Banking Authority
+Ms Jennifer Owladi                           Bank of England
+Mr Roney Sarkar                              Reserve Bank of India
+
+Supporting members
+Mr Thomas Zaaijer                            De Nederlandsche Bank
+Ms Anne-Laure Has                            De Nederlandsche Bank
+Ms Mathilde Lalaude-Labayle                  Basel Committee Secretariat
+Mr Carsten Folkertsma                        Basel Committee Secretariat
+Mr Pradeep Kumar                             Basel Committee Secretariat
+Mr Noel Reynolds                             Basel Committee Secretariat
+
+Review Team members
+Mr Derek Nesbitt                             Prudential Regulation Authority
+Ms Stephanie Hecker                          European Central Bank
+Mr Mohammed Alghorayyeb                      Saudi Arabian Monetary Authority
+Ms Joanne Marsden                            Basel Committee Secretariat
+
+
+
+
+Regulatory Consistency Assessment Programme – Hong Kong SAR                           21
+Annex 2: List of Basel standards and implementing regulations issued by
+the Hong Kong’s authorities
+
+The RCAP for credit and operational RWA assesses member jurisdictions’ compliance with the Basel III
+revisions to RWA for credit and operational risk published by the Basel Committee in 2017 and certain
+related disclosure requirements published by the Basel Committee in 2018. In accordance with this scope,
+the following chapters of the consolidated Basel Framework were used as the basis of this RCAP
+assessment.
+
+     Chapters of the Basel Framework                                                                                   Table A.1
+
+                                                                                          Chapter
+     Revised standardised approach for credit risk          CRE20-22 Standardised approach
+                                                            CRE90 Transition
+     Revised IRB approach for credit risk                   CRE30-36 IRB approach
+     Revised operational risk framework                     OPE10 Definitions and application
+                                                            OPE25 Standardised approach
+     Disclosure requirements (key metrics related to RWA    DIS20 (Template KM1, rows 4-12 and OV1) and DIS21
+     and the risk-based capital ratio, disclosure
+     requirements for modelled and standardised RWA)
+
+
+           Table A.2 lists the regulations issued by the Hong Kong authorities to implement the above Basel
+III revisions to risk weighted assets in Hong Kong. A previous RCAP assessment of Hong Kong’s
+implementation of the Basel standards considered the binding nature of its regulatory documents. 6 This
+RCAP Assessment Team did not repeat that assessment but instead relied on its findings. That assessment
+concluded that the types of instruments described in Table A.2 could be considered binding on banks and
+supervisors for the purposes of an RCAP assessment.
+
+
+
+     Overview of relevant Basel III regulations in Hong Kong SAR                                                       Table A.2
+
+                         Domestic regulations                                          Type, version and date
+     Banking (Capital) Rules                                          Subsidiary legislation effective from 1 January 2025 (and
+                                                                      the revised version effective from 1 January 2026)
+     Banking (Disclosure) Rules                                       Subsidiary legislation effective from 1 January 2025 (and
+                                                                      the revised version effective from 1 January 2026)
+     Standard disclosure templates and tables specified under the     Disclosure templates and tables specified under the
+     Banking (Disclosure) Rules                                       subsidiary legislation, revised in November 2025
+     Banking (Capital) (Operational Risk) Code                        Code of practices, effective from 1 January 2025
+     Supervisory Policy Manual CA-D-1 “Guideline on the               Non-statutory guideline, revised in November 2025
+     Application of the Banking (Disclosure) Rules”
+
+     Supervisory Policy Manual CA-G-4 “Validating Risk Rating         Statutory guideline, revised in July 2025
+     Systems under the IRB Approach”
+     Supervisory Policy Manual CA-G-5 “Supervisory Review             Statutory guideline, revised in December 2025
+     Process”
+     Supervisory Policy Manual CR-G-7 “Collateral and                 Non-statutory guideline, revised in April 2025
+     Guarantees”
+
+
+
+
+6
+       See Annex 7 of Basel Committee on Banking Supervision, Regulatory Consistency Assessment Programme (RCAP) Assessment
+       of Basel III risk-based capital regulations – Hong Kong SAR, 2015; www.bis.org/bcbs/publ/d313.pdf
+
+
+
+22                                                                  Regulatory Consistency Assessment Programme – Hong Kong SAR
+  Supervisory Policy Manual CR-G-12 “Credit Risk Transfer     Non-statutory guideline, effective since 30 June 2016
+  Activities”
+  Supervisory Policy Manual OR-1 “Operational Risk            Non-statutory guideline, revised in July 2022
+  Management”
+  Completion instructions for return MA(BS)3 Part IIIb        Reporting requirements, revised in March 2026
+  Completion instructions for return MA(BS)3 Part V           Reporting requirements, revised in March 2025
+  Supplementary Guidance on the Revised Credit Risk           Chapters II, III and V – effective from 13 December 2024
+  Framework                                                   Chapter IV – effective from 13 December 2024 (and
+                                                              revised in July 2025)
+  ECAI rating mapping tables                                  Effective from 1 January 2025
+  Source: HKMA.
+
+
+
+
+Regulatory Consistency Assessment Programme – Hong Kong SAR                                                           23
+Annex 3: Materiality assessment
+
+The outcome of the RCAP assessment is based on the materiality of the findings described in Section 2.2
+and summarised in Table A.3. Assessment Teams evaluate the materiality of findings quantitatively where
+possible or using expert judgment when the impact cannot be quantified.
+          The materiality assessment for quantifiable gaps is based on the cumulative impact of the
+identified deviations on the reported risk-weighted assets of banks in the RCAP sample. These banks are
+listed in Table A.4.
+
+ Number of deviations by component                                                                                            Table A.3
+
+                         Component                                    Not material         Potentially material           Material
+ Revised standardised approach for credit risk                              12                         0                        1
+ Revised internal ratings-based approach for credit risk                      3                        0                        0
+ Revised standardised approach for operational risk                           0                        0                        0
+ Disclosure                                                                   0                        0                        0
+
+
+
+
+ RCAP sample banks                                                                                                            Table A.4
+
+ Banking group                                                     Share of banks’ assets in the total assets of the internationally
+                                                                     active banks in Hong Kong SAR’s banking system as of 30
+                                                                                      June 2025 (in per cent)
+ Bank A                                                                                             42.1%
+ Bank B                                                                                             16.2%
+ Bank C                                                                                             11.6%
+ Bank D                                                                                              4.5%
+ Bank E                                                                                              2.2%
+ For this purpose, banking assets are based on the measure of total exposures used in the leverage ratio, which includes both on- and off-
+ balance sheet exposures. Out of the above sample banks, for one bank, the leverage ratio was the binding requirement. The RWA of this
+ bank could increase by 1.2% until the risk-based Tier 1 capital requirement would become binding.
+
+ Source: HKMA.
+
+
+
+
+24                                                                      Regulatory Consistency Assessment Programme – Hong Kong SAR
+Annex 4: Rectifications issued or proposed by the Hong Kong’s authorities
+
+  List of rectifications issued or proposed by the Hong Kong authorities                                                  Table A.5
+
+                   Reference in
+      Basel       regulations of
+                                                           Description of the rectification                              Timeline
+    paragraph      Hong Kong
+                       SAR
+  CRE20.85        s.65C of BCR     Section 65C (Risk-weights of regulatory commercial real estate exposures)           December
+                                   will be amended as follows:                                                         2026
+                                   (1) To amend Column 3 of Table 8 by replacing “attributed risk-weight”
+                                   (wherever appearing) with “applicable risk-weight”.
+                                   (2) To add a new subsection to provide that in section 65C, “applicable
+                                   risk-weight”, in relation to an obligor, means—
+                                   (a)   75% if the obligor is an individual;
+                                   (b)   85% if the obligor is a small business; and
+                                   (c)   in any other case, the attributed risk-weight of the obligor.
+  CRE21.12        s.54E of BCR     Section 54E (Application of ECAI ratings) will be amended as follows:               December
+                                   (1) To amend subsections (3)(a) and (4)(a) by replacing “may” with “must”.          2026
+
+  CRE22.71        s.98 and s.99    Sections 98(e) and 99(1)(h)(i) will be amended as follows:                          December
+                  of BCR           (a)   In section 98(e), to replace “to cancel the guarantee unilaterally” with      2026
+                                         “to cancel the guarantee, or to amend the maturity of the guarantee,
+                                         unilaterally”.
+                                   (b) In section 99(1)(h)(i), to replace “to cancel the subject contract
+                                   unilaterally” with “to cancel the subject contract, or to amend the maturity
+                                   of the subject contract, unilaterally”.
+  CRE22.73        s.98 of BCR      A Q&A along the following lines has been issued to AIs:                             August 2026
+                                   “If an authorized institution’s exposure to a borrower (“guaranteed
+                                   exposure”) is covered by a guarantee, and the terms and conditions of the
+                                   guarantee provide that the guarantor may settle the guarantee by making
+                                   a payment based on estimated loss, rather than by making one lump sum
+                                   payment of all monies due under the documentation governing the
+                                   guaranteed exposure or by assuming the future payment obligations of the
+                                   borrower covered by the guarantee, the institution should determine the
+                                   nature of the credit protection based on its economic substance. In other
+                                   words, if the economic substance of the guarantee is akin to a credit
+                                   derivative contract, the AI should assess the eligibility of the guarantee
+                                   against the criteria set out in s.99 instead of s.98 of the BCR. More
+                                   specifically, if the guarantor’s payment under the guarantee is based on the
+                                   loss estimated by reference to the default of an entity other than the
+                                   borrower or the default of an obligation other than the guaranteed
+                                   exposure, the HKMA will consider such a guarantee as failing to meet
+                                   s.98(c), which requires the guarantee to relate specifically to the guaranteed
+                                   exposure”.
+  CRE22.82        s.2(1) of BCR    The following definition in section 2(1) (Interpretation) will be amended as        December
+                                   follows:                                                                            2026
+                                   (1) To amend the definition of currency mismatch as follows:
+                                   (a)   In paragraph (a) of the definition, repeal “subject to paragraph (b)”;
+                                   (b)   Repeal paragraph (b) of the definition.
+  CRE32.28        s.211 of BCR     A new definition of “covered portion" will be inserted into section 139(1).         December
+                                   Specifically, paragraph (b) clarifies that where a credit derivative falls within   2026
+                                   section 99(3) or (4) due to the exclusion of restructuring as a credit event
+                                   but constitutes a recognized credit derivative contract under section 211,
+                                   partial recognition must be applied.
+
+
+
+
+Regulatory Consistency Assessment Programme – Hong Kong SAR                                                                   25
+                                        “Covered portion, in relation to an exposure of an authorized institution that
+                                        is covered by a recognized guarantee or a recognized credit derivative
+                                        contract, means the portion of the exposure (which may be all of the
+                                        exposure) that is covered by—
+                                        …
+                                        (b) in the case of a credit derivative contract which falls within section
+                                        99(3) or (4) and constitutes a recognized credit derivative contract under
+                                        section 211 —the maximum liability of the credit protection provider to the
+                                        institution under the recognized credit derivative contract, up to the
+                                        maximum amount of the contract that may be recognized under section 99;
+                                        …”
+     CRE35.9         s.42(3)(c) of      Section 42(3)(c) will be amended and a new subsection (3A) will be added           December
+                     BCR                to empower the HKMA, subject to certain conditions, to prohibit an AI from         2026
+                                        including excess provisions:
+                                        (3)   Where an authorized institution uses the IRB approach—
+                                        …
+                                        (c) if, subject to subsection (3A), the total EL amount referred to in
+                                        paragraph (a) is less than the total eligible provisions referred to in that
+                                        paragraph, the institution may include the amount of the excess of the total
+                                        eligible provisions over the total EL amount in its Tier 2 capital up to 0.6%
+                                        of its risk-weighted amount for credit risk calculated by using the IRB
+                                        approach.
+                                        (3A) If the Monetary Authority is satisfied that the inclusion of the excess
+                                        amount under subsection (3)(c) will result in distortion in the calculation of
+                                        the institution’s capital adequacy ratio, the Monetary Authority may, by
+                                        written notice given to the institution, require the institution—
+                                        (a)   not to include the excess amount referred to in that subsection; or
+                                        (b) to include the relevant amount up to a specific percentage less than
+                                        0.6% of its risk-weighted amount for credit risk calculated by using the IRB
+                                        approach.”.
+     CRE36.131       s.206 of BCR       Existing Q&A58 has been refined by adding new requirements to closely              August 2026
+                                        align with the intended effect of CRE36.131(3):
+                                        “Regarding paragraph (j) of §206, AIs should conduct more frequent
+                                        monitoring of the property collateral when the relevant property markets
+                                        experience significant changes in conditions such as heightened volatility.
+                                        Statistical methods of evaluation (e.g., reference to property price indices
+                                        and sampling) may be used to update estimates or to identify collateral that
+                                        may have declined in value and that may need re-appraisal. A qualified
+                                        professional must evaluate the property when information indicates that
+                                        the value of the collateral may have declined materially relative to general
+                                        market prices or when a credit event, such as default, occurs.
+                                        These procedures should be detailed in AIs’ management policies and
+                                        procedures of credit risk mitigant, including triggers for more frequent
+                                        monitoring and evaluation by qualified professionals. Furthermore, AIs are
+                                        reminded to comply with the requirements in section 5 “Valuation of
+                                        collateral” in the SPM module CR-G-7 “Collateral and Guarantees”.”
+     The proposed changes which are expected to be implemented beyond the cut-off date (30 September 2026) have not been taken into account
+     for assessment of materiality of specific findings or in deciding component or overall grade.
+
+     Source: HKMA.
+
+
+
+
+26                                                                     Regulatory Consistency Assessment Programme – Hong Kong SAR
+Annex 5: Areas for further guidance from the Basel Committee
+
+(1)       CRE21.15: Determining preferred creditor status recognised in the market
+          Footnote 2 to CRE21.15 permits the application of a domestic currency rating to a foreign
+          currency exposure in the specific case of exposures arising through participation in a loan that
+          has been extended or guaranteed against convertibility and transfer risk by certain multilateral
+          development banks (MDBs). This is subject to the conditions that the MDB must have “preferred
+          creditor status recognised in the market” and must be included in the list of MDBs in the Basel
+          Framework that are eligible for a 0% risk weight (footnote 8 to CRE20.14). The Basel standard is,
+          however, silent about how to ascertain that there is preferred creditor status recognised in the
+          market for MDBs. The Basel Committee may wish to clarify how this text should be applied in
+          practice.
+(2)       CRE20.19 and CRE21.16 to CRE21.19: Application of short-term ratings
+          CRE20.19 sets out a "general preferential treatment" for short term exposures to banks based on
+          the external counterparty rating. This treatment is applicable to all rated short-term exposures
+          with original maturity of up to three months, as well as certain exposures that arise from the
+          movement of goods across national borders with original maturity up to six months. CRE21.16 to
+          CRE21.18 modify this treatment in cases where short-term exposure ratings are also available for
+          the counterparty. CRE21.18 sets out the interaction between the CRE20.19 general preferential
+          treatment and the treatment for exposures with short-term ratings, but the scope defined in
+          CRE21.18(1) does not mention exposures that arise from the movement of goods across national
+          borders with original maturity up to six months, leading to the possibility of different
+          interpretations.
+(3)       CRE22.37: List of core market participants
+          CRE22.37 sets out a list of core market participants and CRE22.38 applies preferential treatment
+          to certain transactions with them. The list of core market participants includes, amongst other
+          entities, other financial companies (including insurance companies) that are eligible for a 20%
+          risk weight. It does not, however, include MDBs with a 0% risk weight.
+(4)       CRE32.27: Use of the substitution approach under the A-IRB approach
+          CRE32.27 allows banks using the advanced approach for estimating LGDs to reflect the risk-
+          mitigating effect of guarantees and credit derivatives through either adjusting PD or LGD
+          estimates. CRE32.28 sets out the treatment for a bank relying on own estimates of LGD to reflect
+          the presence of the guarantee or credit derivative. The Basel standard, however, is not clear
+          whether the estimated LGD of the guaranteed exposure to the obligor may be substituted by a
+          bank’s own estimate of LGD of the exposure to the guarantor arising from the guarantee when
+          the AIRB approach is applied to both the guaranteed exposure to the obligor and to the exposure
+          to the guarantor.
+
+
+
+
+Regulatory Consistency Assessment Programme – Hong Kong SAR                                              27
+Annex 6: Areas where Hong Kong’s rules are stricter than the Basel
+standards
+
+In several areas, the Hong Kong authorities have adopted a stricter approach than the minimum standards
+prescribed by the Basel Committee. These are listed below for information. The stricter rules have not been
+taken into account as mitigants for the overall or component-level assessment of compliance.
+(1)      CRE20.91 permits a risk weight of 100% (rather than 150%) to apply to residential ADC
+         (acquisition, development and construction) exposures where (amongst other conditions) either
+         pre-sale or pre-lease contracts amount to a significant portion of total contracts, or the obligor
+         has substantial equity at risk. The HKMA requires the obligor to have substantial equity at risk in
+         all cases, as it considers the condition relating to pre-sale or pre-lease contracts is not relevant in
+         the Hong Kong market. The effect of this is that the Hong Kong treatment is stricter for ADC
+         exposures to residential real estate outside of Hong Kong.
+(2)      CRE20.92 applies a currency mismatch multiplier (whereby the risk weight is multiplied by 1.5) to
+         certain exposures to individuals. The Hong Kong rules additionally apply this multiplier to
+         exposures to property-holding shell companies with an individual acting as a guarantor.
+(3)      CRE20.106 permits a risk weight of 100% (rather than 150%) to be applied to defaulted exposures
+         where specific provisions are at least 20% of the amount outstanding. The HKMA applies a 150%
+         risk weight regardless of the amount of specific provisions (except to certain residential real estate
+         exposures where the treatment is in line with the Basel standard).
+(4)      CRE32.58 requires that the LGD for each exposure that is used as input into the risk weight
+         formula and the calculation of expected loss of residential mortgages must not be less than the
+         parameter floor of 5%. Hong Kong has imposed an LGD floor of 10% for residential mortgages
+         since Basel II in recognition of their significance to the Hong Kong banking sector.
+(5)      CRE34.4 allows a bank to employ the top-down approach for calculating IRB risk weights for the
+         default risk of eligible purchased corporate receivables, subject to supervisory permission. Hong
+         Kong rules prohibit this option, requiring banks to use the bottom-up approach.
+
+
+
+
+28                                                        Regulatory Consistency Assessment Programme – Hong Kong SAR
+Annex 7: Overview of risk-based capital and RWA of banks in Hong Kong
+
+ Overview of Capital                                                                                     Table A.6
+                                                                                      30 June 2025
+ Risk-based capital amounts (HKD, millions)
+ 1 Common Equity Tier 1 (CET 1)                                                            1,795,428
+ 2 Tier 1                                                                                  2,010,708
+ 3 Tier 2 (after regulatory adjustments)                                                     193,817
+ 4 Total capital                                                                           2,204,524
+  Risk-based capital ratios (%)
+ 5 CET 1 ratio                                                                                19.9%
+ 6 Tier 1 ratio                                                                               22.3%
+ 7 Total capital ratio                                                                        24.4%
+ Basel III leverage ratio
+ 8 Total Basel III leverage ratio exposure measure (amount)                               25,328,555
+     Basel III leverage ratio (%) (including the impact of any applicable temporary
+ 9                                                                                            7.9%
+     exemption of central bank reserves)
+ Source: HKMA
+
+
+
+
+ Overview of RWA
+ HKD, millions                                                                                       Table A.7
+
+                                                                                      30 June 2025
+    1      Credit risk                                                                     7,524,313
+    2            Of which: standardised approach (SA)                                      3,639,243
+    3            Of which: internal ratings-based (IRB) approach                           3,805,694
+    4      Counterparty credit risk                                                         202,894
+    5      Credit valuation adjustment (CVA)                                                118,698
+    6      Market risk                                                                      519,388
+    7            Of which: standardised approach (SA)                                       518,909
+    8            Of which: internal model approach (IMA)                                             0
+    9            Of which: simplified standardised approach (simplified SA)                     479
+   10      Operational risk                                                                 720,586
+   11      Others (not included above)                                                       -69,124
+   12      RWA before application of output floor                                          9,016,755
+   13      RWA after application of output floor                                           9,016,755
+   14      Total RWA                                                                       9,016,755
+ Source: HKMA
+
+
+
+
+Regulatory Consistency Assessment Programme – Hong Kong SAR                                                   29
+Annex 8: National discretions implemented by the authorities of Hong
+Kong SAR
+
+     Implementation of national discretions by the authorities of Hong Kong SAR                                        Table A.8
+
+        Basel
+                                        Description                                      National implementation
+      paragraph
+     Standardised approach for credit risk
+     CRE20.1        General provision - authorisation to use external     Fully implemented
+                    ratings for regulatory purposes                       (Section 5, Parts 4 and 6 of the BCR)
+     CRE20.8        Treatment of sovereign exposures – application        Fully implemented.
+                    of lower risk weights                                 (1) AIs' exposures denominated and funded in HKD to
+                                                                          the Government of HKSAR (including the Exchange
+                                                                          Fund) are risk-weighted at 0%. See section 56(1) of the
+                                                                          BCR and the definition of "domestic currency
+                                                                          exposure" in section 2(1) of the BCR.
+                                                                          (2) If the discretion is exercised by the national
+                                                                          supervisor in a jurisdiction outside Hong Kong, AIs are
+                                                                          permitted to apply the same lower risk weight to their
+                                                                          domestic currency exposures to the sovereign of that
+                                                                          jurisdiction. (section 56(2) of the BCR).
+     CRE20.9        Treatment of sovereign exposures – recognition        Not implemented.
+                    of the country risk scores assigned by export
+                    credit agencies (ECAs)
+     CRE20.10       Treatment of sovereign exposures – application        Fully implemented.
+                    of 0% risk weight to select international             (section 2(1) of the BCR - definition of "relevant
+                    organisations                                         international organization", Part 10 of Schedule 1 and
+                                                                          section 56(3) of the BCR)
+     CRE20.11       Treatment of sovereign exposures – exposure to        Option 1 is implemented. (See sections 54D(8) and 57
+                    domestic PSEs                                         of the BCR).
+     CRE20.12       Treatment of sovereign exposures – treatment          Fully implemented.
+                    of exposure to certain domestic PSEs as               (section 51(1) of the BCR - definition of "sovereign
+                    exposures to the sovereigns                           foreign public sector entity" and section 57(3) of the
+                                                                          BCR.) Hong Kong has not designated any domestic
+                                                                          public sector entity the exposures to which could be
+                                                                          treated as exposures to the Government of Hong Kong
+                                                                          SAR.
+     CRE20.17       Bank exposures - treatment of intra-group             Not implemented.
+                    exposures within institutional protection
+                    scheme (IPSs)
+     CRE20.18       Bank exposures - grandfathering period for            Fully implemented.
+                    incorporation of implicit government support in       (section 54F(2) and (3) of the BCR).
+                    external ratings
+     CRE20.40       Equivalence of the framework governing                Fully implemented.
+                    securities firms / other financial institutions for   (See section 2(1) - definition of "qualifying non-bank
+                    rating purposes                                       financial institution" and section 60 of BCR).
+     CRE20.59       Treatment of equity holdings in national              Not implemented.
+                    legislated programmes
+     CRE20.71       Real estate exposures - exemptions to the             Fully implemented.
+                    criteria of "finished property"                       (section 65(2) of the BCR.)
+
+
+
+
+30                                                                    Regulatory Consistency Assessment Programme – Hong Kong SAR
+                                                                     CRE20.71(1)(i) regarding one-to-four family residential
+                                                                     housing unit has not been implemented because there
+                                                                     is no such type of housing unit in Hong Kong.
+  CRE20.71        Real estate exposures - assimilation of certain    Not implemented.
+                  types of secured residential loans to mortgages
+  CRE20.80        Real estate exposures - materiality criteria for   Fully implemented.
+                  residential and commercial real estate             (Chapter III of Supplementary Guidance (A97(b))).
+                  exposures materially dependent on cash flows
+                  generated by the property
+  CRE20.83        Residential real estate exposures - application    Not implemented.
+                  of the “loan splitting” approach
+  CRE20.86        Commercial real estate exposures - application     Not implemented
+                  of the “loan splitting” approach
+  CRE20.87        CRE exposures - treatment of commercial real       Not implemented.
+                  estate exposures that are materially dependent
+                  on cash flows generated by the property - CRE
+                  hard test
+  CRE20.87        CRE exposures - treatment of commercial real       Fully implemented.
+                  estate exposures that are materially dependent     (section 65C(3) of the BCR).
+                  on cash flows generated by the property            Section 65 of the BCR does not prohibit classification
+                                                                     of an exposure secured by a portfolio of properties
+                                                                     from being treated as "regulatory real estate
+                                                                     exposure". Section 65A(1) of the BCR covers LTV
+                                                                     calculation involving more than one property.
+  CRE20.94        Credit conversion factor - exemptions of certain   Fully implemented.
+                  contractual arrangements from commitments          (definition of "exempt commitment" in section 2 of
+                                                                     Schedule 6 to the BCR and Item 10 of the Table in that
+                                                                     Schedule).
+  CRE20.106       Defaulted exposures - preferential treatment       Not implemented.
+  CRE21.21        External ratings - use of unsolicited credit       Fully implemented.
+                  assessments                                        (paragraph 3(b) of Chapter II of Supplementary
+                                                                     Guidance)
+  CRE22.60        CRM - haircut of zero for certain repo-style       Fully implemented.
+                  transactions                                       (sections 92(2) and 226MK(4)(b) of the BCR).
+  CRE22.84        Treatment of sovereign exposures – application     Fully implemented.
+                  of lower risk weight for exposures denominated     (section 100(5) and (6) of the BCR).
+                  and funded in domestic currency
+  Internal ratings-based approach for credit risk
+  CRE30.20        Definition of retail residential exposures         Not implemented.
+  CRE30.40        Use of F-IRB for High-volatility commercial real   Fully implemented.
+                  estate (HVCRE) exposures instead of supervisory    (sections 147 and 158(1A) of the BCR).
+                  slotting criteria approach
+  CRE30.41        Use of A-IRB for High-volatility commercial real   Fully implemented.
+                  estate (HVCRE) exposures instead of supervisory    (sections 147 and 158(1A) of the BCR).
+                  slotting criteria approach
+  CRE31.9         Definition of SME exposures - possibility to use   Fully implemented:
+                  total assets as a proxy for total sales            (1) for calculating the SME threshold - see section
+                                                                     143(4) of the BCR.
+                                                                     (2) for calculating the firm-size adjustment - see
+                                                                     section 157(4) of the BCR.
+  CRE32.7         LGD under the F-IRB approach - application of a    Not implemented.
+                  wider definition of subordination
+
+
+
+
+Regulatory Consistency Assessment Programme – Hong Kong SAR                                                              31
+     CRE32.43        CRM – zero haircut for certain repo-style               Fully implemented.
+                     transactions                                            (section 160(3)(d)(iii)(C) of the BCR).
+     CRE32.44        Effective maturity - discretion to also require         Fully implemented.
+                     measuring maturity for exposures under the F-           (section 167(1)(c) of the BCR).
+                     IRB approach instead of fixed maturity                  Section 167(1)(c) of the BCR provides an optional
+                                                                             treatment for measuring maturity for exposures under
+                                                                             F-IRB approach.
+     CRE32.45        Effective maturity - discretion to allow                Not implemented.
+                     institutions to use the fixed maturity treatment
+                     for certain facilities under A-IRB approach
+     CRE33.4         Specialised lending (non HVCRE) - preferential          Fully implemented.
+                     risk weights                                            (section 158(3) of the BCR).
+     CRE33.7         Specialised lending (HVCRE) - preferential risk         Fully implemented.
+                     weights                                                 (section 158(4) of the BCR).
+     CRE33.10        Specialised lending (non HVCRE) - preferential          Fully implemented.
+                     risk weights                                            (section 220(5) of the BCR).
+     CRE33.12        Specialised lending (HVCRE) - preferential risk         Fully implemented.
+                     weights                                                 (sections 158(4) and 220(4) & (5)).
+     CRE34.12        Recognition of credit risk mitigants -                  Not implemented.
+                     recognition of internally rated guarantors
+     CRE35.7         Treatment of expected losses and provision -            Fully implemented.
+                     authorisation of internal method to allocate            (section 42(2)(b) of the BCR).
+                     general provisions between SA and IRB
+                     exposures
+     CRE36.129       Real estate - eligible collateral under FIRB -          Not implemented.
+                     recognition of mortgage on multifamily
+                     residential real estate
+     CRE36.130       Real estate - eligible collateral under F-IRB           Not implemented.
+                     approach - CRE hard test
+     Operational risk
+     OPE25.11        Internal loss multiplier (ILM) set to 1 for every       Not implemented.
+                     bank (including in buckets 2 and 3) or stricter
+                     treatment for bucket 1 banks (ILM≠1)
+     OPE25.18        Internal loss data collection - higher thresholds       Not implemented.
+                     for including a loss event for banks in buckets 2
+                     and 3
+     Source: HKMA.
+
+
+
+
+32                                                                       Regulatory Consistency Assessment Programme – Hong Kong SAR
+
