@@ -3,7 +3,7 @@
   <title type="text">Normativos</title>
   <subtitle type="text"></subtitle>
   <id>normativos</id>
-  <updated>2026-12-16T05:05:48-03:00</updated>
+  <updated>2026-12-16T15:59:02-03:00</updated>
   <category term="Normativos" />
   <category term="" />
   <link rel="alternate" href="https://www.bcb.gov.br/" />
@@ -26,50 +26,44 @@ Dispõe sobre a remessa ao Banco Central do Brasil das informações relativas a
   <entry>
     <id>normativos_53085</id>
     <title type="text">BC - Resolução BCB N° 628 de 15/12/2026</title>
-    <updated>2026-12-15T18:35:43-03:00</updated>
+    <updated>2026-12-16T15:37:05-03:00</updated>
     <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&amp;numero=628" />
-    <content type="html">
-Altera a Resolução BCB nº 520, de 10 de novembro de 2025, que disciplina a constituição e o funcionamento das sociedades prestadoras de serviços de ativos virtuais e a prestação de serviços de ativos virtuais por outras instituições autorizadas a funcionar pelo Banco Central do Brasil. </content>
-  </entry>
-  <entry>
-    <id>normativos_53084</id>
-    <title type="text">BC - Resolução BCB N° 627 de 15/12/2026</title>
-    <updated>2026-12-15T18:35:35-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&amp;numero=627" />
-    <content type="html">
-Altera a Resolução BCB nº 519, de 10 de novembro de 2025, que disciplina os processos de autorização relacionados ao funcionamento das sociedades corretoras de câmbio, das sociedades corretoras de títulos e valores mobiliários, das sociedades distribuidoras de títulos e valores mobiliários e das sociedades prestadoras de serviços de ativos virtuais.</content>
+    <content type="html">Altera a Resolução BCB nº 520, de 10 de novembro de 2025, que disciplina a constituição e o funcionamento das sociedades prestadoras de serviços de ativos virtuais e a prestação de serviços de ativos virtuais por outras instituições autorizadas a funcionar pelo Banco Central do Brasil. </content>
   </entry>
   <entry>
     <id>normativos_53083</id>
     <title type="text">BC - Resolução BCB N° 626 de 15/12/2026</title>
-    <updated>2026-12-15T18:35:26-03:00</updated>
+    <updated>2026-12-16T15:37:04-03:00</updated>
     <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&amp;numero=626" />
-    <content type="html">
- Altera a Resolução BCB nº 234, de 27 de julho de 2022, que dispõe sobre a constituição e o funcionamento das administradoras de consórcio.  </content>
+    <content type="html"> Altera a Resolução BCB nº 234, de 27 de julho de 2022, que dispõe sobre a constituição e o funcionamento das administradoras de consórcio.  </content>
+  </entry>
+  <entry>
+    <id>normativos_53084</id>
+    <title type="text">BC - Resolução BCB N° 627 de 15/12/2026</title>
+    <updated>2026-12-16T15:37:05-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&amp;numero=627" />
+    <content type="html">Altera a Resolução BCB nº 519, de 10 de novembro de 2025, que disciplina os processos de autorização relacionados ao funcionamento das sociedades corretoras de câmbio, das sociedades corretoras de títulos e valores mobiliários, das sociedades distribuidoras de títulos e valores mobiliários e das sociedades prestadoras de serviços de ativos virtuais.</content>
   </entry>
   <entry>
     <id>normativos_53082</id>
     <title type="text">BC - Resolução BCB N° 625 de 15/12/2026</title>
-    <updated>2026-12-15T18:35:18-03:00</updated>
+    <updated>2026-12-16T15:37:04-03:00</updated>
     <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&amp;numero=625" />
-    <content type="html">
-Altera a Resolução BCB nº 233, de 27 de julho de 2022, que disciplina os processos de autorização relacionados ao funcionamento das administradoras de consórcio.</content>
+    <content type="html">Altera a Resolução BCB nº 233, de 27 de julho de 2022, que disciplina os processos de autorização relacionados ao funcionamento das administradoras de consórcio.</content>
   </entry>
   <entry>
     <id>normativos_53081</id>
     <title type="text">BC - Resolução BCB N° 624 de 15/12/2026</title>
-    <updated>2026-12-15T18:35:10-03:00</updated>
+    <updated>2026-12-16T15:37:04-03:00</updated>
     <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&amp;numero=624" />
-    <content type="html">
-Altera a Resolução BCB nº 81, de 25 de março de 2021, que disciplina os processos de autorização relacionados ao funcionamento das instituições de pagamento e à prestação de serviços de pagamento por parte de outras instituições autorizadas a funcionar pelo Banco Central do Brasil.  </content>
+    <content type="html">Altera a Resolução BCB nº 81, de 25 de março de 2021, que disciplina os processos de autorização relacionados ao funcionamento das instituições de pagamento e à prestação de serviços de pagamento por parte de outras instituições autorizadas a funcionar pelo Banco Central do Brasil.  </content>
   </entry>
   <entry>
     <id>normativos_53080</id>
     <title type="text">BC - Resolução BCB N° 623 de 15/12/2026</title>
-    <updated>2026-12-15T18:34:59-03:00</updated>
+    <updated>2026-12-16T15:37:01-03:00</updated>
     <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&amp;numero=623" />
-    <content type="html">
- Altera a Resolução BCB nº 80, de 25 de março de 2021, que disciplina a constituição e o funcionamento das instituições de pagamento, estabelece os parâmetros para ingressar com pedidos de autorização de funcionamento por parte dessas instituições e dispõe sobre a prestação de serviços de pagamento por outras instituições autorizadas a funcionar pelo Banco Central do Brasil. </content>
+    <content type="html"> Altera a Resolução BCB nº 80, de 25 de março de 2021, que disciplina a constituição e o funcionamento das instituições de pagamento, estabelece os parâmetros para ingressar com pedidos de autorização de funcionamento por parte dessas instituições e dispõe sobre a prestação de serviços de pagamento por outras instituições autorizadas a funcionar pelo Banco Central do Brasil. </content>
   </entry>
   <entry>
     <id>normativos_53079</id>

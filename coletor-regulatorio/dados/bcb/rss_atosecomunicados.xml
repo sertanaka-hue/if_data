@@ -3,10 +3,32 @@
   <title type="text">Atos e Comunicados</title>
   <subtitle type="text"></subtitle>
   <id>demaisnormativos</id>
-  <updated>2026-12-16T05:05:49-03:00</updated>
+  <updated>2026-12-16T15:59:02-03:00</updated>
   <category term="Atos e Comunicados" />
   <category term="" />
   <link rel="alternate" href="https://www.bcb.gov.br/" />
+  <entry>
+    <id>demaisnormativos_136902</id>
+    <title type="text">BC - Comunicado N° 46.493 de 16/12/2026</title>
+    <updated>2026-12-16T09:32:18-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46493" />
+    <content type="html">&lt;div class="ExternalClassB243842B409C4CBBAAD704C862611F1B"&gt;Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar
+&lt;/div&gt;</content>
+  </entry>
+  <entry>
+    <id>demaisnormativos_136901</id>
+    <title type="text">BC - Comunicado N° 46.492 de 16/12/2026</title>
+    <updated>2026-12-16T09:30:48-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46492" />
+    <content type="html">&lt;div class="ExternalClass6733ABF028F64871A3CA4C33D32EEBDB"&gt;Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil.&lt;/div&gt;</content>
+  </entry>
+  <entry>
+    <id>demaisnormativos_136900</id>
+    <title type="text">BC - Comunicado N° 46.491 de 16/12/2026</title>
+    <updated>2026-12-16T09:12:54-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46491" />
+    <content type="html">&lt;div class="ExternalClassA4454AF8041B482691BAA1ED936DAFC6"&gt;Divulga a Taxa Básica Financeira (TBF), o Redutor &amp;quot;R&amp;quot; e a Taxa Referencial (TR) relativos a 15 de dezembro de 2026.&lt;/div&gt;</content>
+  </entry>
   <entry>
     <id>demaisnormativos_136899</id>
     <title type="text">BC - Comunicado N° 46.490 de 15/12/2026</title>
@@ -63,29 +85,5 @@ Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas elei
     <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46484" />
     <content type="html">&lt;div class="ExternalClassA658971BD3024677B2597D6911DDFC37"&gt;
  Divulga as condições de oferta pública para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub). &lt;/div&gt;</content>
-  </entry>
-  <entry>
-    <id>demaisnormativos_136892</id>
-    <title type="text">BC - Comunicado N° 46.483 de 14/12/2026</title>
-    <updated>2026-12-14T09:42:48-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46483" />
-    <content type="html">&lt;div class="ExternalClass2B5C575C80F4477DA5C6F6E0D7770BB7"&gt;
-Divulga pedido de cancelamento da autorização para funcionamento da Apec Administradora de Consórcios S/A.
-&lt;/div&gt;</content>
-  </entry>
-  <entry>
-    <id>demaisnormativos_136891</id>
-    <title type="text">BC - Comunicado N° 46.482 de 14/12/2026</title>
-    <updated>2026-12-14T09:39:46-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46482" />
-    <content type="html">&lt;div class="ExternalClass8C2C83BD202C4ED8A4653B7C57B1DBCD"&gt;Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar
-&lt;/div&gt;</content>
-  </entry>
-  <entry>
-    <id>demaisnormativos_136890</id>
-    <title type="text">BC - Comunicado N° 46.481 de 14/12/2026</title>
-    <updated>2026-12-14T09:38:36-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46481" />
-    <content type="html">&lt;div class="ExternalClassF7F8DDBC732D453B824D152019EC8050"&gt;Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil.&lt;/div&gt;</content>
   </entry>
 </feed>
