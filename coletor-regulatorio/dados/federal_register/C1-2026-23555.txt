@@ -1,0 +1,90 @@
+<html>
+<head>
+<title>Federal Register, Volume 91 Issue 241 (Thursday, December 17, 2026)</title>
+</head>
+<body><pre>
+[Federal Register Volume 91, Number 241 (Thursday, December 17, 2026)]
+[Proposed Rules]
+[Pages 83201-83202]
+From the Federal Register Online via the Government Publishing Office [<a href="http://www.gpo.gov">www.gpo.gov</a>]
+[FR Doc No: C1-2026-23555]
+
+
+=======================================================================
+-----------------------------------------------------------------------
+
+SECURITIES AND EXCHANGE COMMISSION
+
+17 CFR Parts 229, 232, 239, 240, 249, and 274
+
+[Release Nos. 33-11455; 34-106873; IC-36385; File No. S7-2026-39]
+RIN 3235-AN60
+
+
+Executive Compensation Disclosure Reform
+
+Correction
+
+    In proposed rule document 2026-23555, appearing on page 75002 in 
+the issue of Thursday, November 19, 2026, make the following 
+corrections:
+    1. On page 75002, in the second and third columns, the ADDRESSES 
+section is corrected to read as follows:
+
+ADDRESSES: Comments may be submitted by any of the following methods:
+
+Electronic Comments
+
+    <bullet> Use the Commission's internet comment form (<a href="https://www.sec.gov/comments/s7-2026-39/executive-compensation-disclosure-reform">https://www.sec.gov/comments/s7-2026-39/executive-compensation-disclosure-reform</a>); or
+    <bullet> Send an email to <a href="/cdn-cgi/l/email-protection#6311160f064e000c0e0e060d1710231006004d040c15"><span class="__cf_email__" data-cfemail="d1a3a4bdb4fcb2bebcbcb4bfa5a291a2b4b2ffb6bea7">[email&#160;protected]</span></a>. Please include 
+File Number S7-2026-39 on the subject line.
+
+Paper Comments
+
+    <bullet> Send paper comments to Vanessa A. Countryman, Secretary, 
+Securities and Exchange Commission, 100 F Street NE, Washington, DC 
+20549-1090.
+
+All submissions should refer to File Number S7-2026-39. This file 
+number should be included on the subject line if email is used. To help 
+the Commission process and review your comments more efficiently, 
+please use only one method of submission. The Commission will post all 
+comments on the Commission's website (<a href="https://www.sec.gov/rules-regulations/public-comments/s7-2026-39">https://www.sec.gov/rules-regulations/public-comments/s7-2026-39</a>). Do not include personally 
+identifiable information in submissions; you should submit only 
+information that you wish to make available publicly. The Commission 
+may redact in part or withhold entirely from publication submitted 
+material that is obscene or subject to copyright protection.
+    Studies, memoranda, or other substantive items may be added by the 
+Commission or staff to the comment file during this rulemaking. A 
+notification of the inclusion in the comment file of any such materials 
+will be made available on the Commission's website. To ensure direct 
+electronic receipt of such notifications, sign up through the ``Stay 
+Connected'' option at <a href="http://www.sec.gov">www.sec.gov</a> to receive notifications by email.
+    A summary of the proposal of not more than 100 words is posted on 
+the Commission's website (<a href="https://www.sec.gov/rules-regulations/2026/11/s7-2026-39">https://www.sec.gov/rules-regulations/2026/11/s7-2026-39</a>).
+    2. On page 75004, footnotes 1-5 were inadvertently omitted and are 
+printed as follows:
+
+
+[[Page 83202]]
+
+
+    1 17 CFR 229.10 through 229.1610.
+    2 17 CFR 232.10 through 232.903.
+    3 15 U.S.C. 77a et seq.
+    4 15 U.S.C. 78a et seq.
+    5 15 U.S.C. 80a-1 et seq.
+
+    3. On Page 75004, in the second column of the ``Table of 
+Contents'', the final two lines are incorrectly merged. The final two 
+lines are corrected to read as follows:
+
+VII. Congressional Review Act
+Statutory Authority
+
+[FR Doc. C1-2026-23555 Filed 12-16-26; 8:45 am]
+BILLING CODE 0099-10-P
+
+
+</pre><script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></body>
+</html>

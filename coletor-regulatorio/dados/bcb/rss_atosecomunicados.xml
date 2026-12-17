@@ -3,10 +3,48 @@
   <title type="text">Atos e Comunicados</title>
   <subtitle type="text"></subtitle>
   <id>demaisnormativos</id>
-  <updated>2026-12-17T04:22:07-03:00</updated>
+  <updated>2026-12-17T12:09:52-03:00</updated>
   <category term="Atos e Comunicados" />
   <category term="" />
   <link rel="alternate" href="https://www.bcb.gov.br/" />
+  <entry>
+    <id>demaisnormativos_136908</id>
+    <title type="text">BC - Comunicado N° 46.498 de 17/12/2026</title>
+    <updated>2026-12-17T10:27:36-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46498" />
+    <content type="html">&lt;div class="ExternalClass33B247B59FD049D0AC41A73CAE7DCF63"&gt;Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil.&lt;/div&gt;</content>
+  </entry>
+  <entry>
+    <id>demaisnormativos_136907</id>
+    <title type="text">BC - Comunicado N° 46.497 de 17/12/2026</title>
+    <updated>2026-12-17T09:57:30-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46497" />
+    <content type="html">&lt;div class="ExternalClass2928EC7FDB6F4DF686416518C082BE63"&gt;Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar
+&lt;/div&gt;</content>
+  </entry>
+  <entry>
+    <id>demaisnormativos_136906</id>
+    <title type="text">BC - Comunicado N° 46.496 de 17/12/2026</title>
+    <updated>2026-12-17T09:06:21-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46496" />
+    <content type="html">&lt;div class="ExternalClass4272CA542C7E4951A1397AB91564D3E2"&gt;Divulga a Taxa Básica Financeira (TBF), o Redutor &amp;quot;R&amp;quot; e a Taxa Referencial (TR) relativos a 16 de dezembro de 2026.&lt;/div&gt;</content>
+  </entry>
+  <entry>
+    <id>demaisnormativos_136905</id>
+    <title type="text">BC - Comunicado N° 46.495 de 17/12/2026</title>
+    <updated>2026-12-17T08:31:53-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46495" />
+    <content type="html">&lt;div class="ExternalClass393208D45A7A4AC79485BEF2A9918257"&gt;Comunica a decretação da liquidação extrajudicial da BK Instituição de Pagamento S.A., a nomeação da liquidante extrajudicial e a indisponibilidade dos bens dos controladores e dos ex-administradores da instituição.
+&lt;/div&gt;</content>
+  </entry>
+  <entry>
+    <id>demaisnormativos_136904</id>
+    <title type="text">BC - Ato do Presidente N° 1.398 de 17/12/2026</title>
+    <updated>2026-12-17T08:21:17-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Ato%20do%20Presidente&amp;numero=1398" />
+    <content type="html">&lt;div class="ExternalClass80499E74C74E4ABBB742FFD3C9BB9BC6"&gt;
+Decreta a liquidação extrajudicial da BK Instituição de Pagamento S.A. &lt;/div&gt;</content>
+  </entry>
   <entry>
     <id>demaisnormativos_136903</id>
     <title type="text">BC - Comunicado N° 46.494 de 16/12/2026</title>
@@ -44,46 +82,5 @@
     <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46490" />
     <content type="html">&lt;div class="ExternalClass3FA04A8207E444FC852F4FDCB1E621F4"&gt;
   Divulga as condições de oferta pública para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub). &lt;/div&gt;</content>
-  </entry>
-  <entry>
-    <id>demaisnormativos_136898</id>
-    <title type="text">BC - Comunicado N° 46.489 de 15/12/2026</title>
-    <updated>2026-12-15T12:46:22-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46489" />
-    <content type="html">&lt;div class="ExternalClassBC8FE8657F1D468590D7B58ED9D835C0"&gt;
-Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil.&lt;/div&gt;</content>
-  </entry>
-  <entry>
-    <id>demaisnormativos_136897</id>
-    <title type="text">BC - Comunicado N° 46.488 de 15/12/2026</title>
-    <updated>2026-12-15T12:44:42-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46488" />
-    <content type="html">&lt;div class="ExternalClassE573EFD438D34A5FA30F3717E392B650"&gt;
-
-Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar
-&lt;/div&gt;</content>
-  </entry>
-  <entry>
-    <id>demaisnormativos_136896</id>
-    <title type="text">BC - Comunicado N° 46.487 de 15/12/2026</title>
-    <updated>2026-12-15T11:53:32-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46487" />
-    <content type="html">&lt;div class="ExternalClassE6AA4A63C6F54D318018C86F7CEF8D90"&gt;Comunica a criação de novo campo no leiaute do arquivo ACCS001 do Cadastro de Clientes do Sistema Financeiro Nacional (CCS), para identificação da entidade tomadora de serviços de Banking as a Service (BaaS).
-&lt;/div&gt;</content>
-  </entry>
-  <entry>
-    <id>demaisnormativos_136895</id>
-    <title type="text">BC - Comunicado N° 46.486 de 15/12/2026</title>
-    <updated>2026-12-15T09:23:24-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46486" />
-    <content type="html">&lt;div class="ExternalClass9B024073D7D24A16A894E10930B1ABFF"&gt;Divulga as Taxas Básicas Financeiras (TBF), os Redutores &amp;quot;R&amp;quot; e as Taxas Referenciais (TR) relativos a 12, 13 e 14 de dezembro de 2026.&lt;/div&gt;</content>
-  </entry>
-  <entry>
-    <id>demaisnormativos_136894</id>
-    <title type="text">BC - Comunicado N° 46.485 de 15/12/2026</title>
-    <updated>2026-12-15T09:20:30-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46485" />
-    <content type="html">&lt;div class="ExternalClass0A7E5E43B2A248C5AB26176898572BD9"&gt;Divulga pedido de cancelamento da autorização para funcionamento da Cooperativa de Economia e Crédito Mútuo dos Servidores Públicos Ativos, Inativos e Pensionistas da Administração Direta, Indireta e Assembleia Legislativa do Estado do Rio Grande do Sul – COOPSERGS.
-&lt;/div&gt;</content>
   </entry>
 </feed>
