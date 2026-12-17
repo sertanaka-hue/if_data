@@ -3,10 +3,18 @@
   <title type="text">Atos e Comunicados</title>
   <subtitle type="text"></subtitle>
   <id>demaisnormativos</id>
-  <updated>2026-12-16T15:59:02-03:00</updated>
+  <updated>2026-12-16T21:58:10-03:00</updated>
   <category term="Atos e Comunicados" />
   <category term="" />
   <link rel="alternate" href="https://www.bcb.gov.br/" />
+  <entry>
+    <id>demaisnormativos_136903</id>
+    <title type="text">BC - Comunicado N° 46.494 de 16/12/2026</title>
+    <updated>2026-12-16T18:30:56-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46494" />
+    <content type="html">&lt;div class="ExternalClass658AA08795CC4E77B863E99F129E2430"&gt;
+   Divulga as condições de oferta pública para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub). &lt;/div&gt;</content>
+  </entry>
   <entry>
     <id>demaisnormativos_136902</id>
     <title type="text">BC - Comunicado N° 46.493 de 16/12/2026</title>
@@ -77,13 +85,5 @@ Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas elei
     <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46485" />
     <content type="html">&lt;div class="ExternalClass0A7E5E43B2A248C5AB26176898572BD9"&gt;Divulga pedido de cancelamento da autorização para funcionamento da Cooperativa de Economia e Crédito Mútuo dos Servidores Públicos Ativos, Inativos e Pensionistas da Administração Direta, Indireta e Assembleia Legislativa do Estado do Rio Grande do Sul – COOPSERGS.
 &lt;/div&gt;</content>
-  </entry>
-  <entry>
-    <id>demaisnormativos_136893</id>
-    <title type="text">BC - Comunicado N° 46.484 de 14/12/2026</title>
-    <updated>2026-12-14T18:31:15-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46484" />
-    <content type="html">&lt;div class="ExternalClassA658971BD3024677B2597D6911DDFC37"&gt;
- Divulga as condições de oferta pública para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub). &lt;/div&gt;</content>
   </entry>
 </feed>
