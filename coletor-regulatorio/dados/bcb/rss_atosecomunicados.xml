@@ -3,10 +3,27 @@
   <title type="text">Atos e Comunicados</title>
   <subtitle type="text"></subtitle>
   <id>demaisnormativos</id>
-  <updated>2026-12-18T15:10:54-03:00</updated>
+  <updated>2026-12-18T19:06:24-03:00</updated>
   <category term="Atos e Comunicados" />
   <category term="" />
   <link rel="alternate" href="https://www.bcb.gov.br/" />
+  <entry>
+    <id>demaisnormativos_136917</id>
+    <title type="text">BC - Comunicado N° 46.505 de 18/12/2026</title>
+    <updated>2026-12-18T18:30:06-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46505" />
+    <content type="html">&lt;div class="ExternalClassC168C41F80A24C66A5E6548280F131D3"&gt;
+ Divulga as condições de oferta pública para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub). &lt;/div&gt;</content>
+  </entry>
+  <entry>
+    <id>demaisnormativos_136916</id>
+    <title type="text">BC - Comunicado N° 46.504 de 18/12/2026</title>
+    <updated>2026-12-18T15:19:16-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46504" />
+    <content type="html">&lt;div class="ExternalClass7B64E060EDF34C7699B30F7B5B223BE8"&gt;
+
+Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Serviços do SFN.&lt;/div&gt;</content>
+  </entry>
   <entry>
     <id>demaisnormativos_136915</id>
     <title type="text">BC - Comunicado N° 46.503 de 18/12/2026</title>
@@ -70,20 +87,5 @@ Divulga as condições de oferta pública para a realização de operações com
     <updated>2026-12-17T10:27:36-03:00</updated>
     <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46498" />
     <content type="html">&lt;div class="ExternalClass33B247B59FD049D0AC41A73CAE7DCF63"&gt;Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil.&lt;/div&gt;</content>
-  </entry>
-  <entry>
-    <id>demaisnormativos_136907</id>
-    <title type="text">BC - Comunicado N° 46.497 de 17/12/2026</title>
-    <updated>2026-12-17T09:57:30-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46497" />
-    <content type="html">&lt;div class="ExternalClass2928EC7FDB6F4DF686416518C082BE63"&gt;Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar
-&lt;/div&gt;</content>
-  </entry>
-  <entry>
-    <id>demaisnormativos_136906</id>
-    <title type="text">BC - Comunicado N° 46.496 de 17/12/2026</title>
-    <updated>2026-12-17T09:06:21-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46496" />
-    <content type="html">&lt;div class="ExternalClass4272CA542C7E4951A1397AB91564D3E2"&gt;Divulga a Taxa Básica Financeira (TBF), o Redutor &amp;quot;R&amp;quot; e a Taxa Referencial (TR) relativos a 16 de dezembro de 2026.&lt;/div&gt;</content>
   </entry>
 </feed>

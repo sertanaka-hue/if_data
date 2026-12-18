@@ -3,10 +3,26 @@
   <title type="text">Normativos</title>
   <subtitle type="text"></subtitle>
   <id>normativos</id>
-  <updated>2026-12-18T15:10:53-03:00</updated>
+  <updated>2026-12-18T19:06:24-03:00</updated>
   <category term="Normativos" />
   <category term="" />
   <link rel="alternate" href="https://www.bcb.gov.br/" />
+  <entry>
+    <id>normativos_53106</id>
+    <title type="text">BC - Resolução BCB N° 639 de 18/12/2026</title>
+    <updated>2026-12-18T18:01:28-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&amp;numero=639" />
+    <content type="html">
+Altera a Resolução BCB nº 142, de 23 de setembro de 2021, que dispõe sobre procedimentos e controles para prevenção de fraudes na prestação de serviços de pagamento a serem adotados pelas instituições financeiras, demais instituições autorizadas a funcionar pelo Banco Central do Brasil e instituições de pagamento integrantes do Sistema de Pagamentos Brasileiro – SPB.</content>
+  </entry>
+  <entry>
+    <id>normativos_53105</id>
+    <title type="text">BC - Instrução Normativa BCB N° 798 de 18/12/2026</title>
+    <updated>2026-12-18T15:38:17-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&amp;numero=798" />
+    <content type="html">Divulga a versão 2.11.0 do Manual de Padrões para Iniciação do Pix, que compõe o Regulamento do Pix.
+</content>
+  </entry>
   <entry>
     <id>normativos_53104</id>
     <title type="text">BC - Resolução BCB N° 638 de 17/12/2026</title>
@@ -70,21 +86,5 @@
     <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&amp;numero=631" />
     <content type="html">
  Altera a Resolução BCB nº 51, de 16 de dezembro de 2020, que estabelece procedimentos para autorização e cancelamento de autorização de débitos em conta. </content>
-  </entry>
-  <entry>
-    <id>normativos_53096</id>
-    <title type="text">BC - Resolução CMN N° 5.360 de 17/12/2026</title>
-    <updated>2026-12-17T18:15:02-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&amp;numero=5360" />
-    <content type="html">
- Altera a Resolução CMN nº 5.330, de 23 de julho de 2026, que dispõe sobre a contratação, pelas instituições financeiras, de linha de crédito rural para composição de dívidas rurais para liquidação ou amortização de operações de crédito rural e sobre a prorrogação do vencimento de operações de crédito rural, e a Resolução CMN nº 5.340, de 4 de setembro de 2026, que autoriza a composição de dívidas não enquadradas na Resolução CMN nº 5.330, de 23 de julho de 2026, nos termos da Lei nº 15.577, de 7 de dezembro de 2026. </content>
-  </entry>
-  <entry>
-    <id>normativos_53095</id>
-    <title type="text">BC - Resolução CMN N° 5.359 de 17/12/2026</title>
-    <updated>2026-12-17T18:13:51-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&amp;numero=5359" />
-    <content type="html">
-Altera a Resolução CMN nº 4.970, de 25 de novembro de 2021, que disciplina os processos de autorização relacionados ao funcionamento das instituições que especifica.</content>
   </entry>
 </feed>
