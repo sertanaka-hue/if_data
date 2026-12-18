@@ -3,10 +3,37 @@
   <title type="text">Atos e Comunicados</title>
   <subtitle type="text"></subtitle>
   <id>demaisnormativos</id>
-  <updated>2026-12-18T09:55:14-03:00</updated>
+  <updated>2026-12-18T15:10:54-03:00</updated>
   <category term="Atos e Comunicados" />
   <category term="" />
   <link rel="alternate" href="https://www.bcb.gov.br/" />
+  <entry>
+    <id>demaisnormativos_136915</id>
+    <title type="text">BC - Comunicado N° 46.503 de 18/12/2026</title>
+    <updated>2026-12-18T11:31:24-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46503" />
+    <content type="html">&lt;div class="ExternalClass31477537878E46E99B044CDB1701403A"&gt;
+Divulga pedido de cancelamento da autorização para funcionamento da Cooperativa de Economia e Crédito Mútuo dos Funcionários do Grupo Avibrás
+&lt;/div&gt;</content>
+  </entry>
+  <entry>
+    <id>demaisnormativos_136914</id>
+    <title type="text">BC - Ato de Diretor N° 710 de 18/12/2026</title>
+    <updated>2026-12-18T10:13:58-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Ato%20de%20Diretor&amp;numero=710" />
+    <content type="html">&lt;div class="ExternalClass38BEEFF4798F4C32A1B21D81FE2FB6A5"&gt;
+Dispensa e nomeia liquidante da Pleno Distribuidora de Títulos e Valores Mobiliários S.A. - em Liquidação Extrajudicial
+&lt;/div&gt;</content>
+  </entry>
+  <entry>
+    <id>demaisnormativos_136913</id>
+    <title type="text">BC - Ato de Diretor N° 709 de 18/12/2026</title>
+    <updated>2026-12-18T10:11:41-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Ato%20de%20Diretor&amp;numero=709" />
+    <content type="html">&lt;div class="ExternalClass23FED24C9B074CEBA780022743AE7D4C"&gt;
+Dispensa e nomeia liquidante do Banco Pleno S.A. - em Liquidação Extrajudicial.
+&lt;/div&gt;</content>
+  </entry>
   <entry>
     <id>demaisnormativos_136912</id>
     <title type="text">BC - Comunicado N° 46.502 de 18/12/2026</title>
@@ -58,29 +85,5 @@ Divulga as condições de oferta pública para a realização de operações com
     <updated>2026-12-17T09:06:21-03:00</updated>
     <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46496" />
     <content type="html">&lt;div class="ExternalClass4272CA542C7E4951A1397AB91564D3E2"&gt;Divulga a Taxa Básica Financeira (TBF), o Redutor &amp;quot;R&amp;quot; e a Taxa Referencial (TR) relativos a 16 de dezembro de 2026.&lt;/div&gt;</content>
-  </entry>
-  <entry>
-    <id>demaisnormativos_136905</id>
-    <title type="text">BC - Comunicado N° 46.495 de 17/12/2026</title>
-    <updated>2026-12-17T08:31:53-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46495" />
-    <content type="html">&lt;div class="ExternalClass393208D45A7A4AC79485BEF2A9918257"&gt;Comunica a decretação da liquidação extrajudicial da BK Instituição de Pagamento S.A., a nomeação da liquidante extrajudicial e a indisponibilidade dos bens dos controladores e dos ex-administradores da instituição.
-&lt;/div&gt;</content>
-  </entry>
-  <entry>
-    <id>demaisnormativos_136904</id>
-    <title type="text">BC - Ato do Presidente N° 1.398 de 17/12/2026</title>
-    <updated>2026-12-17T08:21:17-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Ato%20do%20Presidente&amp;numero=1398" />
-    <content type="html">&lt;div class="ExternalClass80499E74C74E4ABBB742FFD3C9BB9BC6"&gt;
-Decreta a liquidação extrajudicial da BK Instituição de Pagamento S.A. &lt;/div&gt;</content>
-  </entry>
-  <entry>
-    <id>demaisnormativos_136903</id>
-    <title type="text">BC - Comunicado N° 46.494 de 16/12/2026</title>
-    <updated>2026-12-16T18:30:56-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46494" />
-    <content type="html">&lt;div class="ExternalClass658AA08795CC4E77B863E99F129E2430"&gt;
-   Divulga as condições de oferta pública para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub). &lt;/div&gt;</content>
   </entry>
 </feed>
