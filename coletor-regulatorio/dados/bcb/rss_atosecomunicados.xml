@@ -1,113 +1,94 @@
-<?xml version="1.0" encoding="pt-br"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
-  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-br" xml:lang="pt-br">
-<head>
-<title>Requisição inválida!</title>
-<link rev="made" />
-<style>
-	a:link    {color:#0036D7; text-decoration: none;}		/* #4D749F */
-	a:hover   {color:#3366ff;}
-	a:active  {color:#0036D7;}
-	a:link	  {color:#0036D7;}
-	a:visited {color:#AF8C3A; text-decoration: none;}
-</style>
+﻿<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title type="text">Atos e Comunicados</title>
+  <subtitle type="text"></subtitle>
+  <id>demaisnormativos</id>
+  <updated>2026-12-21T16:07:07-03:00</updated>
+  <category term="Atos e Comunicados" />
+  <category term="" />
+  <link rel="alternate" href="https://www.bcb.gov.br/" />
+  <entry>
+    <id>demaisnormativos_136922</id>
+    <title type="text">BC - Comunicado N° 46.510 de 21/12/2026</title>
+    <updated>2026-12-21T09:46:39-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46510" />
+    <content type="html">&lt;div class="ExternalClass58CE6A94A84745B5A6D6EDD1F25BDB1C"&gt;Divulga nome de pessoas com interesse em assumir a condição de controladores
+de sociedade prestadora de serviços de ativos virtuais, conforme consta do pedido de autorização para funcionamento de 30 de junho de 2026
 
-</head>
+&lt;/div&gt;</content>
+  </entry>
+  <entry>
+    <id>demaisnormativos_136921</id>
+    <title type="text">BC - Comunicado N° 46.509 de 21/12/2026</title>
+    <updated>2026-12-21T09:33:24-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46509" />
+    <content type="html">&lt;div class="ExternalClass1A9F37747B15462E8D6C84F29D94C246"&gt;Divulga nome de pessoa com interesse em assumir a condição de controlador de sociedade prestadora de serviços de ativos virtuais, conforme consta do pedido de autorização para funcionamento de 5 de outubro de 2026.
+&lt;/div&gt;</content>
+  </entry>
+  <entry>
+    <id>demaisnormativos_136920</id>
+    <title type="text">BC - Comunicado N° 46.508 de 21/12/2026</title>
+    <updated>2026-12-21T09:32:04-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46508" />
+    <content type="html">&lt;div class="ExternalClass5C498DFF772144A3A47F749E02E57085"&gt;Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar
+&lt;/div&gt;</content>
+  </entry>
+  <entry>
+    <id>demaisnormativos_136919</id>
+    <title type="text">BC - Comunicado N° 46.507 de 21/12/2026</title>
+    <updated>2026-12-21T09:30:56-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46507" />
+    <content type="html">&lt;div class="ExternalClass71897CE1C2914A678E6A3F94AA3BE6AF"&gt;Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil.&lt;/div&gt;</content>
+  </entry>
+  <entry>
+    <id>demaisnormativos_136918</id>
+    <title type="text">BC - Comunicado N° 46.506 de 21/12/2026</title>
+    <updated>2026-12-21T09:01:59-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46506" />
+    <content type="html">&lt;div class="ExternalClassC1791991BE90490B9E6F324BA60D3CC0"&gt;Divulga a Taxa Básica Financeira (TBF), o Redutor &amp;quot;R&amp;quot; e a Taxa Referencial (TR) relativos a 18 de dezembro de 2026.&lt;/div&gt;</content>
+  </entry>
+  <entry>
+    <id>demaisnormativos_136917</id>
+    <title type="text">BC - Comunicado N° 46.505 de 18/12/2026</title>
+    <updated>2026-12-18T18:30:06-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46505" />
+    <content type="html">&lt;div class="ExternalClassC168C41F80A24C66A5E6548280F131D3"&gt;
+ Divulga as condições de oferta pública para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub). &lt;/div&gt;</content>
+  </entry>
+  <entry>
+    <id>demaisnormativos_136916</id>
+    <title type="text">BC - Comunicado N° 46.504 de 18/12/2026</title>
+    <updated>2026-12-18T15:19:16-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46504" />
+    <content type="html">&lt;div class="ExternalClass7B64E060EDF34C7699B30F7B5B223BE8"&gt;
 
-<body style="margin:0;" class="semTemplate">
-	<table border="0" width="100%"  cellpadding="0" cellspacing="0">
-		<tr bgcolor="#003d79">
-			<td height="40" colspan="7" align="left" valign="top" style="vertical-align:middle"><a href="http://www.bcb.gov.br" alt="Página inicial"><img src="/local_img/logobacen_transp.gif" border="0" width="165" height="35" alt="Página inicial"></a></td>
-		</tr>
-		<tr>
-			<td width="194" rowspan="4" align="left" valign="top" bgcolor="#E5E9ED">&nbsp;</td>
-			<td height="40" colspan="6" align="left" valign="top"><img src="/local_img/transparent.gif" width="1" height="40"></td>
-		</tr>
-		<tr>
-			<td width="20" rowspan="2" align="left" valign="top"><img src="/local_img/transparent.gif" width="20" height="20"></td>
-			<td width="301">&nbsp;</td>
-			<td width="50" rowspan="2" valign="top"><img src="/local_img/transparent.gif" width="50" height="1"></td>
-			<td width="301" valign="top">&nbsp;</td>
-			<td rowspan="2" align="left" valign="top">&nbsp;</td>
-		</tr>
-      <tr>
-			<td height="250" valign="top">
-					<!--INICIO TABELA PORTUGUÊS-->
-					<table  border="0" style="border:solid 2 #4a73a2" width="330" height="185" align="right" cellpadding="0" cellspacing="0">
-						<tr>
-							<td height="4" colspan="3" valign="top" bgcolor="#F2F4F6">&nbsp;</td>
-						</tr>
-						<tr>
-							<td height="4" width="6" align="right" valign="middle" bgcolor="#003d79"></td>
-							<td height="19" valign="top" bgcolor="#003d79"><font size="2" color="white" face="Verdana, Arial, Helvetica, sans-serif"><strong>Requisi&ccedil;&atilde;o Inv&aacute;lida!</strong></font></td>
-							<td height="4" valign="top" bgcolor="#003d79">&nbsp;</td>
-						</tr>
-						<tr bgcolor="#F2F4F6">
-							<td width="14" rowspan="3" valign="top"></td>
-							<td width="243" height="98" align="left" valign="middle" bgcolor="#F2F4F6">
-								<font size="2" face="Verdana, Arial, Helvetica, sans-serif">
-								      Seu "browser" (ou o servidor proxy) enviou uma
-    requisição inválida ao servidor.
-								</font>
-							</td>
-							<td width="20" rowspan="3" valign="top">&nbsp;</td>
-						</tr>
-						<tr>
-							<td colspan="3" align="left" height="22" valign="top" bgcolor="#F2F4F6" style="text-indent:20;">
-								<a href="javascript:history.back();"><img src="/local_img/fundoazul/a_anter.gif" border="0" alt="Volta à página anterior"><br><font size="2" face="Verdana, Arial, Helvetica, sans-serif">&nbsp;</font></a><a href="http://www.bcb.gov.br/"><img src="/local_img/home.gif" border="0" alt="Volta à página inicial da homepage"><font size="2" face="Verdana, Arial, Helvetica, sans-serif"></font></a>
-							</td>
-						</tr>
-						<tr>
-							<td colspan="3" align="left" height="22" valign="top" bgcolor="#F2F4F6">&nbsp;</td>
-						</tr>
-					</table>
-					<!--FIM TABELA PORTUGUÊS-->
-				</td>	
-				<td width="301" valign="top">
-					<!--INICIO TABELA INGLÊS-->
-					<table border="0" width="330" height="185" style="border:solid 2 #4a73a2" align="left" cellpadding="0" cellspacing="0">
-						
-						<tr>
-							<td height="19" colspan="3" valign="top" bgcolor="#F2F4F6"></td>
-						</tr>
-						<tr>
-							<td height="19" width="30" align="right" valign="middle" bgcolor="#003d79"></td>
-							<td height="19" valign="top" bgcolor="#003d79"><font size="2" color="white" face="Verdana, Arial, Helvetica, sans-serif"><strong>Bad request!</strong></font></td>
-							<td height="19" valign="top" bgcolor="#003d79"><img src="/local_img/transparent.gif" width="20" height="20"></td>
-						</tr>
-						<tr bgcolor="#F2F4F6">
-							<td width="14" rowspan="3" valign="top"></td>
-							<td width="243" height="99" align="left" valign="middle" bgcolor="#F2F4F6"><font size="2" face="Verdana, Arial, Helvetica, sans-serif">    Your browser (or proxy) sent a request that
-    this server could not understand.
-    </font></td>
-							<td width="20" rowspan="3" valign="top">&nbsp;</td>
-						</tr>
-						<tr>
-							<td colspan="3" align="left" height="22" valign="top" bgcolor="#F2F4F6" style="text-indent:50;">
-								<a href="javascript:history.back();"><img src="/local_img/fundoazul/a_anter.gif" border="0" alt="Back to last page visited"><font size="2" face="Verdana, Arial, Helvetica, sans-serif"></font></a><a href="http://www.bcb.gov.br/?english"><br><img src="/local_img/home.gif" border="0" alt="Back to Banco Central's main page"><font size="2" face="Verdana, Arial, Helvetica, sans-serif"></font></a>
-							</td>
-						<tr bgcolor="#F2F4F6">
-							<td height="18" colspan="3" valign="top"></td>
-						</tr>
-					</table>
-					<!--FIM TABELA INGLÊS-->
-			</td>
-		</tr>
-	<tr>
-	<td></td>
-	<td colspan="4" style="border-top-color:#003d79;border-top-width:1;border-top-style:solid;">
-		<font size="2" color="red" face="Verdana, Arial, Helvetica, sans-serif">
-			A sua requisição foi rejeitada. <br>O código de erro é: 9309768929998695792<br><br>Caso necessite de ajuda entre em contato com a Central de Atendimento do Banco Central: +55 61 3414-2156.<br><br><a href='javascript:history.back();'>[Go Back]
-         <address>
-         
-         <span><!--#config timefmt="%c" --><!--# echo var="date_local" default="-" --><br />
-         </span>
-         </address>		
-         </font>
-	</td>
-	</tr>
-	</table>
-
-</body>
-</html>
+Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Serviços do SFN.&lt;/div&gt;</content>
+  </entry>
+  <entry>
+    <id>demaisnormativos_136915</id>
+    <title type="text">BC - Comunicado N° 46.503 de 18/12/2026</title>
+    <updated>2026-12-18T11:31:24-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46503" />
+    <content type="html">&lt;div class="ExternalClass31477537878E46E99B044CDB1701403A"&gt;
+Divulga pedido de cancelamento da autorização para funcionamento da Cooperativa de Economia e Crédito Mútuo dos Funcionários do Grupo Avibrás
+&lt;/div&gt;</content>
+  </entry>
+  <entry>
+    <id>demaisnormativos_136914</id>
+    <title type="text">BC - Ato de Diretor N° 710 de 18/12/2026</title>
+    <updated>2026-12-18T10:13:58-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Ato%20de%20Diretor&amp;numero=710" />
+    <content type="html">&lt;div class="ExternalClass38BEEFF4798F4C32A1B21D81FE2FB6A5"&gt;
+Dispensa e nomeia liquidante da Pleno Distribuidora de Títulos e Valores Mobiliários S.A. - em Liquidação Extrajudicial
+&lt;/div&gt;</content>
+  </entry>
+  <entry>
+    <id>demaisnormativos_136913</id>
+    <title type="text">BC - Ato de Diretor N° 709 de 18/12/2026</title>
+    <updated>2026-12-18T10:11:41-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Ato%20de%20Diretor&amp;numero=709" />
+    <content type="html">&lt;div class="ExternalClass23FED24C9B074CEBA780022743AE7D4C"&gt;
+Dispensa e nomeia liquidante do Banco Pleno S.A. - em Liquidação Extrajudicial.
+&lt;/div&gt;</content>
+  </entry>
+</feed>
