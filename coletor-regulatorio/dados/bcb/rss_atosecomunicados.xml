@@ -3,10 +3,26 @@
   <title type="text">Atos e Comunicados</title>
   <subtitle type="text"></subtitle>
   <id>demaisnormativos</id>
-  <updated>2026-12-21T16:07:07-03:00</updated>
+  <updated>2026-12-21T22:32:02-03:00</updated>
   <category term="Atos e Comunicados" />
   <category term="" />
   <link rel="alternate" href="https://www.bcb.gov.br/" />
+  <entry>
+    <id>demaisnormativos_136924</id>
+    <title type="text">BC - Comunicado N° 46.512 de 21/12/2026</title>
+    <updated>2026-12-21T18:30:06-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46512" />
+    <content type="html">&lt;div class="ExternalClassF39E89AFBA704272B1637A4D0687D876"&gt;
+  Divulga as condições de oferta pública para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub). &lt;/div&gt;</content>
+  </entry>
+  <entry>
+    <id>demaisnormativos_136923</id>
+    <title type="text">BC - Comunicado N° 46.511 de 21/12/2026</title>
+    <updated>2026-12-21T17:33:32-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46511" />
+    <content type="html">&lt;div class="ExternalClassDC9CDB57483E4EA39F8FC5A1CC2905A2"&gt;Divulga nome de pessoas com interesse em assumir a condição de controladores de administradora de consórcios, conforme consta do pedido de autorização para funcionamento de 4 de dezembro de 2026. 
+&lt;/div&gt;</content>
+  </entry>
   <entry>
     <id>demaisnormativos_136922</id>
     <title type="text">BC - Comunicado N° 46.510 de 21/12/2026</title>
@@ -71,24 +87,6 @@ Comunica a alteração e a publicação do Dicionário de Domínios associado ao
     <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46503" />
     <content type="html">&lt;div class="ExternalClass31477537878E46E99B044CDB1701403A"&gt;
 Divulga pedido de cancelamento da autorização para funcionamento da Cooperativa de Economia e Crédito Mútuo dos Funcionários do Grupo Avibrás
-&lt;/div&gt;</content>
-  </entry>
-  <entry>
-    <id>demaisnormativos_136914</id>
-    <title type="text">BC - Ato de Diretor N° 710 de 18/12/2026</title>
-    <updated>2026-12-18T10:13:58-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Ato%20de%20Diretor&amp;numero=710" />
-    <content type="html">&lt;div class="ExternalClass38BEEFF4798F4C32A1B21D81FE2FB6A5"&gt;
-Dispensa e nomeia liquidante da Pleno Distribuidora de Títulos e Valores Mobiliários S.A. - em Liquidação Extrajudicial
-&lt;/div&gt;</content>
-  </entry>
-  <entry>
-    <id>demaisnormativos_136913</id>
-    <title type="text">BC - Ato de Diretor N° 709 de 18/12/2026</title>
-    <updated>2026-12-18T10:11:41-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Ato%20de%20Diretor&amp;numero=709" />
-    <content type="html">&lt;div class="ExternalClass23FED24C9B074CEBA780022743AE7D4C"&gt;
-Dispensa e nomeia liquidante do Banco Pleno S.A. - em Liquidação Extrajudicial.
 &lt;/div&gt;</content>
   </entry>
 </feed>
