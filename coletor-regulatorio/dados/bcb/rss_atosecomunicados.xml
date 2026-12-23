@@ -3,10 +3,18 @@
   <title type="text">Atos e Comunicados</title>
   <subtitle type="text"></subtitle>
   <id>demaisnormativos</id>
-  <updated>2026-12-23T14:27:42-03:00</updated>
+  <updated>2026-12-23T20:06:30-03:00</updated>
   <category term="Atos e Comunicados" />
   <category term="" />
   <link rel="alternate" href="https://www.bcb.gov.br/" />
+  <entry>
+    <id>demaisnormativos_136935</id>
+    <title type="text">BC - Comunicado N° 46.523 de 23/12/2026</title>
+    <updated>2026-12-23T18:30:13-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46523" />
+    <content type="html">&lt;div class="ExternalClass995F2F969F1D467FA82BD8A17122B362"&gt;
+    Divulga as condições de oferta pública para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub). &lt;/div&gt;</content>
+  </entry>
   <entry>
     <id>demaisnormativos_136934</id>
     <title type="text">BC - Comunicado N° 46.522 de 23/12/2026</title>
@@ -80,12 +88,5 @@ Divulga nome de pessoa com interesse em assumir a condição de controlador de b
     <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46514" />
     <content type="html">&lt;div class="ExternalClassEFD8808712674707B6F11F5409D4F7DD"&gt;Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar
 &lt;/div&gt;</content>
-  </entry>
-  <entry>
-    <id>demaisnormativos_136925</id>
-    <title type="text">BC - Comunicado N° 46.513 de 22/12/2026</title>
-    <updated>2026-12-22T09:05:42-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46513" />
-    <content type="html">&lt;div class="ExternalClassC776E4DAC6F04E528F374A22C3961B04"&gt;Divulga as Taxas Básicas Financeiras (TBF), os Redutores &amp;quot;R&amp;quot; e as Taxas Referenciais (TR) relativos a 19, 20 e 21 de dezembro de 2026.&lt;/div&gt;</content>
   </entry>
 </feed>

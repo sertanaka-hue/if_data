@@ -3,10 +3,34 @@
   <title type="text">Normativos</title>
   <subtitle type="text"></subtitle>
   <id>normativos</id>
-  <updated>2026-12-23T14:27:43-03:00</updated>
+  <updated>2026-12-23T20:06:30-03:00</updated>
   <category term="Normativos" />
   <category term="" />
   <link rel="alternate" href="https://www.bcb.gov.br/" />
+  <entry>
+    <id>normativos_53110</id>
+    <title type="text">BC - Resolução BCB N° 640 de 23/12/2026</title>
+    <updated>2026-12-23T18:02:54-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&amp;numero=640" />
+    <content type="html">
+ Altera a Resolução BCB nº 15, de 17 de setembro de 2020, que consolida os critérios gerais para mensuração e reconhecimento de ativos e passivos fiscais, correntes e diferidos, aplicáveis às instituições obrigadas a utilizar o Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil – Cosif por força da Resolução BCB nº 92, de 6 de maio de 2021, e os procedimentos a serem observados pelas instituições autorizadas a funcionar pelo Banco Central do Brasil na apresentação de pedido para dispensa de critério para constituição do ativo fiscal diferido ou para sua baixa e na divulgação de informações em notas explicativas. </content>
+  </entry>
+  <entry>
+    <id>normativos_53109</id>
+    <title type="text">BC - Resolução CMN N° 5.361 de 23/12/2026</title>
+    <updated>2026-12-23T18:02:18-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&amp;numero=5361" />
+    <content type="html">
+ Altera a Resolução CMN nº 4.842, de 30 de julho de 2020, que consolida os critérios gerais para mensuração e reconhecimento de ativos e passivos fiscais, correntes e diferidos, pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil. </content>
+  </entry>
+  <entry>
+    <id>normativos_53108</id>
+    <title type="text">BC - Instrução Normativa BCB N° 800 de 23/12/2026</title>
+    <updated>2026-12-23T16:46:50-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&amp;numero=800" />
+    <content type="html">
+Altera as instruções de preenchimento, o leiaute e as instruções de programas públicos do documento de código 3040 – Dados de Risco de Crédito, do Sistema de Informações de Créditos – SCR, de que trata a Carta Circular nº 3.869, de 19 de março de 2018.</content>
+  </entry>
   <entry>
     <id>normativos_53107</id>
     <title type="text">BC - Instrução Normativa BCB N° 799 de 23/12/2026</title>
@@ -58,27 +82,5 @@
     <updated>2026-12-21T10:29:43-03:00</updated>
     <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&amp;numero=635" />
     <content type="html">  Altera a Resolução BCB nº 233, de 27 de julho de 2022, que disciplina os processos de autorização relacionados ao funcionamento das administradoras de consórcio.</content>
-  </entry>
-  <entry>
-    <id>normativos_53100</id>
-    <title type="text">BC - Resolução BCB N° 634 de 17/12/2026</title>
-    <updated>2026-12-17T18:21:47-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&amp;numero=634" />
-    <content type="html">
-  Altera a Resolução BCB nº 81, de 25 de março de 2021, que disciplina os processos de autorização relacionados ao funcionamento das instituições de pagamento e à prestação de serviços de pagamento por parte de outras instituições autorizadas a funcionar pelo Banco Central do Brasil.  </content>
-  </entry>
-  <entry>
-    <id>normativos_53099</id>
-    <title type="text">BC - Resolução BCB N° 633 de 17/12/2026</title>
-    <updated>2026-12-21T18:10:08-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&amp;numero=633" />
-    <content type="html">   Altera a Resolução BCB nº 80, de 25 de março de 2021, que disciplina a constituição e o funcionamento das instituições de pagamento, estabelece os parâmetros para ingressar com pedidos de autorização de funcionamento por parte dessas instituições e dispõe sobre a prestação de serviços de pagamento por outras instituições autorizadas a funcionar pelo Banco Central do Brasil. </content>
-  </entry>
-  <entry>
-    <id>normativos_53098</id>
-    <title type="text">BC - Resolução BCB N° 632 de 17/12/2026</title>
-    <updated>2026-12-21T18:06:38-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&amp;numero=632" />
-    <content type="html">  Altera a Resolução BCB nº 2, de 12 de agosto de 2020, que dispõe sobre os critérios gerais para elaboração e divulgação de demonstrações financeiras individuais e consolidadas pelas instituições obrigadas a utilizar o Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil – Cosif por força da Resolução BCB nº 92, de 6 de maio de 2021, e sobre os procedimentos para elaboração, divulgação e remessa de demonstrações financeiras que devem ser observados pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil.</content>
   </entry>
 </feed>
