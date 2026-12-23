@@ -3,10 +3,18 @@
   <title type="text">Normativos</title>
   <subtitle type="text"></subtitle>
   <id>normativos</id>
-  <updated>2026-12-23T07:16:15-03:00</updated>
+  <updated>2026-12-23T14:27:43-03:00</updated>
   <category term="Normativos" />
   <category term="" />
   <link rel="alternate" href="https://www.bcb.gov.br/" />
+  <entry>
+    <id>normativos_53107</id>
+    <title type="text">BC - Instrução Normativa BCB N° 799 de 23/12/2026</title>
+    <updated>2026-12-23T12:22:29-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&amp;numero=799" />
+    <content type="html">Altera a Instrução Normativa BCB nº 734, de 5 de maio de 2026, que altera as Instruções Normativas BCB ns. 426, 428, 429, 430, 431, 432 e 433, todas de 1º de dezembro de 2023, que definem rubricas contábeis do elenco de contas do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif).
+</content>
+  </entry>
   <entry>
     <id>normativos_53106</id>
     <title type="text">BC - Resolução BCB N° 639 de 18/12/2026</title>
@@ -72,12 +80,5 @@
     <updated>2026-12-21T18:06:38-03:00</updated>
     <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&amp;numero=632" />
     <content type="html">  Altera a Resolução BCB nº 2, de 12 de agosto de 2020, que dispõe sobre os critérios gerais para elaboração e divulgação de demonstrações financeiras individuais e consolidadas pelas instituições obrigadas a utilizar o Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil – Cosif por força da Resolução BCB nº 92, de 6 de maio de 2021, e sobre os procedimentos para elaboração, divulgação e remessa de demonstrações financeiras que devem ser observados pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil.</content>
-  </entry>
-  <entry>
-    <id>normativos_53097</id>
-    <title type="text">BC - Resolução BCB N° 631 de 17/12/2026</title>
-    <updated>2026-12-21T11:15:05-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&amp;numero=631" />
-    <content type="html"> Altera a Resolução BCB nº 51, de 16 de dezembro de 2020, que estabelece procedimentos para autorização e cancelamento de autorização de débitos em conta. </content>
   </entry>
 </feed>
