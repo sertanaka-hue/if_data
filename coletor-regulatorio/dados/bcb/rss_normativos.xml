@@ -3,10 +3,19 @@
   <title type="text">Normativos</title>
   <subtitle type="text"></subtitle>
   <id>normativos</id>
-  <updated>2026-12-28T08:42:41-03:00</updated>
+  <updated>2026-12-28T19:35:57-03:00</updated>
   <category term="Normativos" />
   <category term="" />
   <link rel="alternate" href="https://www.bcb.gov.br/" />
+  <entry>
+    <id>normativos_53111</id>
+    <title type="text">BC - Instrução Normativa BCB N° 801 de 28/12/2026</title>
+    <updated>2026-12-28T14:55:28-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&amp;numero=801" />
+    <content type="html">
+
+Divulga a versão 8.0 do documento “Requisitos Mínimos para a Experiência do Usuário”, que compõe o Regulamento do Pix.</content>
+  </entry>
   <entry>
     <id>normativos_53109</id>
     <title type="text">BC - Resolução CMN N° 5.361 de 23/12/2026</title>
@@ -71,12 +80,5 @@
     <updated>2026-12-24T10:03:37-03:00</updated>
     <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&amp;numero=636" />
     <content type="html">  Altera a Resolução BCB nº 234, de 27 de julho de 2022, que dispõe sobre a constituição e o funcionamento das administradoras de consórcio.  </content>
-  </entry>
-  <entry>
-    <id>normativos_53101</id>
-    <title type="text">BC - Resolução BCB N° 635 de 17/12/2026</title>
-    <updated>2026-12-21T10:29:43-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&amp;numero=635" />
-    <content type="html">  Altera a Resolução BCB nº 233, de 27 de julho de 2022, que disciplina os processos de autorização relacionados ao funcionamento das administradoras de consórcio.</content>
   </entry>
 </feed>
