@@ -3,10 +3,26 @@
   <title type="text">Normativos</title>
   <subtitle type="text"></subtitle>
   <id>normativos</id>
-  <updated>2026-12-29T10:38:25-03:00</updated>
+  <updated>2026-12-29T18:15:50-03:00</updated>
   <category term="Normativos" />
   <category term="" />
   <link rel="alternate" href="https://www.bcb.gov.br/" />
+  <entry>
+    <id>normativos_53113</id>
+    <title type="text">BC - Instrução Normativa BCB N° 803 de 29/12/2026</title>
+    <updated>2026-12-29T16:49:03-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&amp;numero=803" />
+    <content type="html">
+Prorrogar, de forma excepcional, o prazo para que as instituições financeiras editem, validem e enviem o MCR - Documento 6 referente à posição do mês de novembro de 2026 ao Banco Central do Brasil – BCB.</content>
+  </entry>
+  <entry>
+    <id>normativos_53112</id>
+    <title type="text">BC - Instrução Normativa BCB N° 802 de 29/12/2026</title>
+    <updated>2026-12-29T14:19:42-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&amp;numero=802" />
+    <content type="html">Dispõe sobre os procedimentos para a remessa de informações referentes ao valor da parcela dos ativos ponderados pelo risco – RWA relativas ao cálculo do capital requerido para as exposições ao risco de crédito dos instrumentos financeiros classificados na carteira de negociação – RWADRC e às sensibilidades dos instrumentos sujeitos ao risco de mercado – RWASENS, de que trata a Resolução BCB nº 616, de 10 de dezembro de 2026.
+</content>
+  </entry>
   <entry>
     <id>normativos_53111</id>
     <title type="text">BC - Instrução Normativa BCB N° 801 de 28/12/2026</title>
@@ -66,19 +82,5 @@ Divulga a versão 8.0 do documento “Requisitos Mínimos para a Experiência do
     <updated>2026-12-21T18:23:10-03:00</updated>
     <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&amp;numero=638" />
     <content type="html">  Altera a Resolução BCB nº 520, de 10 de novembro de 2025, que disciplina a constituição e o funcionamento das sociedades prestadoras de serviços de ativos virtuais e a prestação de serviços de ativos virtuais por outras instituições autorizadas a funcionar pelo Banco Central do Brasil. </content>
-  </entry>
-  <entry>
-    <id>normativos_53103</id>
-    <title type="text">BC - Resolução BCB N° 637 de 17/12/2026</title>
-    <updated>2026-12-21T10:42:47-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&amp;numero=637" />
-    <content type="html">  Altera a Resolução BCB nº 519, de 10 de novembro de 2025, que disciplina os processos de autorização relacionados ao funcionamento das sociedades corretoras de câmbio, das sociedades corretoras de títulos e valores mobiliários, das sociedades distribuidoras de títulos e valores mobiliários e das sociedades prestadoras de serviços de ativos virtuais.</content>
-  </entry>
-  <entry>
-    <id>normativos_53102</id>
-    <title type="text">BC - Resolução BCB N° 636 de 17/12/2026</title>
-    <updated>2026-12-24T10:03:37-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&amp;numero=636" />
-    <content type="html">  Altera a Resolução BCB nº 234, de 27 de julho de 2022, que dispõe sobre a constituição e o funcionamento das administradoras de consórcio.  </content>
   </entry>
 </feed>
