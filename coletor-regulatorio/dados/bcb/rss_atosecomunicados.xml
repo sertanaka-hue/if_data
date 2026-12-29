@@ -3,10 +3,33 @@
   <title type="text">Atos e Comunicados</title>
   <subtitle type="text"></subtitle>
   <id>demaisnormativos</id>
-  <updated>2026-12-29T01:40:36-03:00</updated>
+  <updated>2026-12-29T10:38:26-03:00</updated>
   <category term="Atos e Comunicados" />
   <category term="" />
   <link rel="alternate" href="https://www.bcb.gov.br/" />
+  <entry>
+    <id>demaisnormativos_136948</id>
+    <title type="text">BC - Comunicado N° 46.536 de 29/12/2026</title>
+    <updated>2026-12-29T10:07:42-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46536" />
+    <content type="html">&lt;div class="ExternalClass9CECF0018D6B44E7AFC17A2FCAB57AB7"&gt;Divulga as Taxas Básicas Financeiras (TBF), os Redutores &amp;quot;R&amp;quot; e as Taxas Referenciais (TR) relativos a 25, 26, 27 e 28 de dezembro de 2026.&lt;/div&gt;</content>
+  </entry>
+  <entry>
+    <id>demaisnormativos_136947</id>
+    <title type="text">BC - Comunicado N° 46.535 de 29/12/2026</title>
+    <updated>2026-12-29T09:46:23-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46535" />
+    <content type="html">&lt;div class="ExternalClass38BE9639F747493BAC09C2C6DEBBADC4"&gt;Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil.&lt;/div&gt;</content>
+  </entry>
+  <entry>
+    <id>demaisnormativos_136946</id>
+    <title type="text">BC - Comunicado N° 46.534 de 29/12/2026</title>
+    <updated>2026-12-29T09:44:57-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46534" />
+    <content type="html">&lt;div class="ExternalClassE708093BDC98435CB26160DC737ACB27"&gt;
+Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar
+&lt;/div&gt;</content>
+  </entry>
   <entry>
     <id>demaisnormativos_136945</id>
     <title type="text">BC - Comunicado N° 46.533 de 28/12/2026</title>
@@ -62,30 +85,5 @@ Comunica descontinuação do webservice SENHAWS&lt;/div&gt;</content>
     <updated>2026-12-24T09:37:54-03:00</updated>
     <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46527" />
     <content type="html">&lt;div class="ExternalClass93AD131CADF440EC9E60057E1036B917"&gt;Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil.&lt;/div&gt;</content>
-  </entry>
-  <entry>
-    <id>demaisnormativos_136938</id>
-    <title type="text">BC - Comunicado N° 46.526 de 24/12/2026</title>
-    <updated>2026-12-24T09:03:52-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46526" />
-    <content type="html">&lt;div class="ExternalClass68A848CFA42241CE91A47C44E4B4D46A"&gt;Divulga a Taxa Básica Financeira (TBF), o Redutor &amp;quot;R&amp;quot; e a Taxa Referencial (TR) relativos a 23 de dezembro de 2026.&lt;/div&gt;</content>
-  </entry>
-  <entry>
-    <id>demaisnormativos_136937</id>
-    <title type="text">BC - Comunicado N° 46.525 de 24/12/2026</title>
-    <updated>2026-12-24T09:11:42-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46525" />
-    <content type="html">&lt;div class="ExternalClassE9EEFC9F3E3F4AEC8D23B8D20FA20A5B"&gt;
-
-Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Serviços do SFN.&lt;/div&gt;</content>
-  </entry>
-  <entry>
-    <id>demaisnormativos_136936</id>
-    <title type="text">BC - Comunicado N° 46.524 de 24/12/2026</title>
-    <updated>2026-12-24T08:52:22-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46524" />
-    <content type="html">&lt;div class="ExternalClass28ACAB34DE8145C69A83014F42D5B137"&gt;
-Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Serviços do SFN.
-&lt;/div&gt;</content>
   </entry>
 </feed>
