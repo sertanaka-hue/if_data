@@ -3,10 +3,24 @@
   <title type="text">Atos e Comunicados</title>
   <subtitle type="text"></subtitle>
   <id>demaisnormativos</id>
-  <updated>2026-12-30T14:43:08-03:00</updated>
+  <updated>2026-12-30T20:41:56-03:00</updated>
   <category term="Atos e Comunicados" />
   <category term="" />
   <link rel="alternate" href="https://www.bcb.gov.br/" />
+  <entry>
+    <id>demaisnormativos_136955</id>
+    <title type="text">BC - Comunicado N° 46.543 de 30/12/2026</title>
+    <updated>2026-12-30T18:30:12-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46543" />
+    <content type="html">&lt;div class="ExternalClass5DC99DB15FAE40E7BE3E0585F9CBB9EC"&gt;Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/02/2027&lt;/div&gt;</content>
+  </entry>
+  <entry>
+    <id>demaisnormativos_136954</id>
+    <title type="text">BC - Comunicado N° 46.542 de 30/12/2026</title>
+    <updated>2026-12-30T18:30:05-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46542" />
+    <content type="html">&lt;div class="ExternalClass4608D83195754BE199E49F9731E78781"&gt;Divulga as condições de oferta pública para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub). &lt;/div&gt;</content>
+  </entry>
   <entry>
     <id>demaisnormativos_136953</id>
     <title type="text">BC - Comunicado N° 46.541 de 30/12/2026</title>
@@ -67,22 +81,6 @@ Divulga as condições de oferta pública para a realização de operações com
     <updated>2026-12-29T09:44:57-03:00</updated>
     <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46534" />
     <content type="html">&lt;div class="ExternalClassE708093BDC98435CB26160DC737ACB27"&gt;
-Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar
-&lt;/div&gt;</content>
-  </entry>
-  <entry>
-    <id>demaisnormativos_136945</id>
-    <title type="text">BC - Comunicado N° 46.533 de 28/12/2026</title>
-    <updated>2026-12-28T18:30:07-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46533" />
-    <content type="html">&lt;div class="ExternalClassAA104DC360EB41A395F81C0E9A420B89"&gt;Divulga as condições de oferta pública para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub). &lt;/div&gt;</content>
-  </entry>
-  <entry>
-    <id>demaisnormativos_136944</id>
-    <title type="text">BC - Comunicado N° 46.532 de 28/12/2026</title>
-    <updated>2026-12-28T15:14:58-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46532" />
-    <content type="html">&lt;div class="ExternalClassC7EF6E3D972A40EDBC62EB7530F7B0F4"&gt;
 Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar
 &lt;/div&gt;</content>
   </entry>
