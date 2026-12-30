@@ -1,9 +1,75 @@
 {
  "description": "Documents published on or after 10/01/2026 and from Securities and Exchange Commission",
- "count": 704,
+ "count": 710,
  "total_pages": 4,
- "next_page_url": "https://www.federalregister.gov/api/v1/documents?conditions%5Bagencies%5D%5B%5D=securities-and-exchange-commission&conditions%5Bpublication_date%5D%5Bgte%5D=2026-10-01&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=publication_date&fields%5B%5D=html_url&fields%5B%5D=raw_text_url&fields%5B%5D=pdf_url&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&format=json&order=newest&page=2&per_page=200&search_after_cursor=WzE3OTY5NDcyMDAwMDAsIjIwMjYtMjUxNzAiXQ",
+ "next_page_url": "https://www.federalregister.gov/api/v1/documents?conditions%5Bagencies%5D%5B%5D=securities-and-exchange-commission&conditions%5Bpublication_date%5D%5Bgte%5D=2026-10-01&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=publication_date&fields%5B%5D=html_url&fields%5B%5D=raw_text_url&fields%5B%5D=pdf_url&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&format=json&order=newest&page=2&per_page=200&search_after_cursor=WzE3OTcyMDY0MDAwMDAsIjIwMjYtMjUyOTQiXQ",
  "results": [
+  {
+   "document_number": "2026-26554",
+   "title": "Deregistration Under Section 8(f) of the Investment Company Act of 1940",
+   "type": "Notice",
+   "publication_date": "2026-12-30",
+   "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26554/deregistration-under-section-8f-of-the-investment-company-act-of-1940",
+   "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/12/30/2026-26554.txt",
+   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-30/pdf/2026-26554.pdf",
+   "effective_on": null,
+   "comments_close_on": null
+  },
+  {
+   "document_number": "2026-26511",
+   "title": "Self-Regulatory Organizations; Cboe BZX Exchange, Inc.; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend the Annual Listing Fees Applicable to Defined Distribution Strategy ETPs Listed on the Exchange",
+   "type": "Notice",
+   "publication_date": "2026-12-30",
+   "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26511/self-regulatory-organizations-cboe-bzx-exchange-inc-notice-of-filing-and-immediate-effectiveness-of",
+   "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/12/30/2026-26511.txt",
+   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-30/pdf/2026-26511.pdf",
+   "effective_on": null,
+   "comments_close_on": null
+  },
+  {
+   "document_number": "2026-26510",
+   "title": "Self-Regulatory Organizations; New York Stock Exchange LLC; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend its Price List",
+   "type": "Notice",
+   "publication_date": "2026-12-30",
+   "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26510/self-regulatory-organizations-new-york-stock-exchange-llc-notice-of-filing-and-immediate",
+   "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/12/30/2026-26510.txt",
+   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-30/pdf/2026-26510.pdf",
+   "effective_on": null,
+   "comments_close_on": null
+  },
+  {
+   "document_number": "2026-26509",
+   "title": "Self-Regulatory Organizations; Nasdaq PHLX LLC; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Clarify Monthly Administrative Fees",
+   "type": "Notice",
+   "publication_date": "2026-12-30",
+   "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26509/self-regulatory-organizations-nasdaq-phlx-llc-notice-of-filing-and-immediate-effectiveness-of",
+   "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/12/30/2026-26509.txt",
+   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-30/pdf/2026-26509.pdf",
+   "effective_on": null,
+   "comments_close_on": null
+  },
+  {
+   "document_number": "2026-26508",
+   "title": "Self-Regulatory Organizations; The Nasdaq Stock Market LLC; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Clarify Monthly Administrative Fees",
+   "type": "Notice",
+   "publication_date": "2026-12-30",
+   "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26508/self-regulatory-organizations-the-nasdaq-stock-market-llc-notice-of-filing-and-immediate",
+   "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/12/30/2026-26508.txt",
+   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-30/pdf/2026-26508.pdf",
+   "effective_on": null,
+   "comments_close_on": null
+  },
+  {
+   "document_number": "2026-26507",
+   "title": "Self-Regulatory Organizations; Cboe EDGX Exchange, Inc.; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Establish Fees for Industry Members Related to Reasonably Budgeted CAT Costs of the National Market System Plan Governing the Consolidated Audit Trail for 2027",
+   "type": "Notice",
+   "publication_date": "2026-12-30",
+   "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26507/self-regulatory-organizations-cboe-edgx-exchange-inc-notice-of-filing-and-immediate-effectiveness-of",
+   "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/12/30/2026-26507.txt",
+   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-30/pdf/2026-26507.pdf",
+   "effective_on": null,
+   "comments_close_on": null
+  },
   {
    "document_number": "2026-26462",
    "title": "Agency Information Collection Activities; Submission for OMB Review; Comment Request; Extension: Rule 15c2-7",
@@ -2135,72 +2201,6 @@
    "html_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25294/self-regulatory-organizations-24x-national-exchange-llc-notice-of-filing-and-immediate-effectiveness",
    "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/12/14/2026-25294.txt",
    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25294.pdf",
-   "effective_on": null,
-   "comments_close_on": null
-  },
-  {
-   "document_number": "2026-25178",
-   "title": "Agency Information Collection Activities; Submission for OMB Review; Comment Request; Extension: Regulation SE",
-   "type": "Notice",
-   "publication_date": "2026-12-11",
-   "html_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25178/agency-information-collection-activities-submission-for-omb-review-comment-request-extension",
-   "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/12/11/2026-25178.txt",
-   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25178.pdf",
-   "effective_on": null,
-   "comments_close_on": null
-  },
-  {
-   "document_number": "2026-25177",
-   "title": "Agency Information Collection Activities; Submission for OMB Review; Comment Request; Extension: Rule 0-5",
-   "type": "Notice",
-   "publication_date": "2026-12-11",
-   "html_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25177/agency-information-collection-activities-submission-for-omb-review-comment-request-extension-rule",
-   "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/12/11/2026-25177.txt",
-   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25177.pdf",
-   "effective_on": null,
-   "comments_close_on": null
-  },
-  {
-   "document_number": "2026-25176",
-   "title": "Agency Information Collection Activities; Proposed Collection; Comment Request; Extension: Rule 11a-3",
-   "type": "Notice",
-   "publication_date": "2026-12-11",
-   "html_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25176/agency-information-collection-activities-proposed-collection-comment-request-extension-rule-11a-3",
-   "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/12/11/2026-25176.txt",
-   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25176.pdf",
-   "effective_on": null,
-   "comments_close_on": null
-  },
-  {
-   "document_number": "2026-25175",
-   "title": "Agency Information Collection Activities; Proposed Collection; Comment Request; Extension: Rule 18f-4",
-   "type": "Notice",
-   "publication_date": "2026-12-11",
-   "html_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25175/agency-information-collection-activities-proposed-collection-comment-request-extension-rule-18f-4",
-   "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/12/11/2026-25175.txt",
-   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25175.pdf",
-   "effective_on": null,
-   "comments_close_on": null
-  },
-  {
-   "document_number": "2026-25171",
-   "title": "Self-Regulatory Organizations; Miami International Securities Exchange LLC; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend Exchange Rule 1903, Continuing Education, To Adopt New Interpretation and Policy .03, Senior Leader Regulatory Element Interim Program",
-   "type": "Notice",
-   "publication_date": "2026-12-11",
-   "html_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25171/self-regulatory-organizations-miami-international-securities-exchange-llc-notice-of-filing-and",
-   "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/12/11/2026-25171.txt",
-   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25171.pdf",
-   "effective_on": null,
-   "comments_close_on": null
-  },
-  {
-   "document_number": "2026-25170",
-   "title": "Self-Regulatory Organizations; MIAX Emerald, LLC; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend Exchange Rule1903, Continuing Education, To Adopt New Interpretation and Policy .03, Senior Leader Regulatory Element Interim Program",
-   "type": "Notice",
-   "publication_date": "2026-12-11",
-   "html_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25170/self-regulatory-organizations-miax-emerald-llc-notice-of-filing-and-immediate-effectiveness-of-a",
-   "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/12/11/2026-25170.txt",
-   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25170.pdf",
    "effective_on": null,
    "comments_close_on": null
   }

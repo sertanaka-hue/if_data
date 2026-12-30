@@ -3,10 +3,42 @@
   <title type="text">Atos e Comunicados</title>
   <subtitle type="text"></subtitle>
   <id>demaisnormativos</id>
-  <updated>2026-12-30T06:26:18-03:00</updated>
+  <updated>2026-12-30T14:43:08-03:00</updated>
   <category term="Atos e Comunicados" />
   <category term="" />
   <link rel="alternate" href="https://www.bcb.gov.br/" />
+  <entry>
+    <id>demaisnormativos_136953</id>
+    <title type="text">BC - Comunicado N° 46.541 de 30/12/2026</title>
+    <updated>2026-12-30T11:01:35-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46541" />
+    <content type="html">&lt;div class="ExternalClass5F4FE2946BD94BE29349648508723B5A"&gt;Divulga nome de pessoas com interesse em participar do controle de Instituição de Pagamento.
+&lt;/div&gt;</content>
+  </entry>
+  <entry>
+    <id>demaisnormativos_136952</id>
+    <title type="text">BC - Comunicado N° 46.540 de 30/12/2026</title>
+    <updated>2026-12-30T09:52:56-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46540" />
+    <content type="html">&lt;div class="ExternalClass4E68B347ED474D949CF6E24188420231"&gt;
+Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil.&lt;/div&gt;</content>
+  </entry>
+  <entry>
+    <id>demaisnormativos_136951</id>
+    <title type="text">BC - Comunicado N° 46.539 de 30/12/2026</title>
+    <updated>2026-12-30T09:51:52-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46539" />
+    <content type="html">&lt;div class="ExternalClass984573377D3B4260B2641AF2EAEB8173"&gt;
+Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar
+&lt;/div&gt;</content>
+  </entry>
+  <entry>
+    <id>demaisnormativos_136950</id>
+    <title type="text">BC - Comunicado N° 46.538 de 30/12/2026</title>
+    <updated>2026-12-30T09:01:34-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46538" />
+    <content type="html">&lt;div class="ExternalClassC14CEE45BD1D4884B4A85245952EAE75"&gt;Divulga a Taxa Básica Financeira (TBF), o Redutor &amp;quot;R&amp;quot; e a Taxa Referencial (TR) relativos a 29 de dezembro de 2026.&lt;/div&gt;</content>
+  </entry>
   <entry>
     <id>demaisnormativos_136949</id>
     <title type="text">BC - Comunicado N° 46.537 de 29/12/2026</title>
@@ -52,39 +84,6 @@ Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas elei
     <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46532" />
     <content type="html">&lt;div class="ExternalClassC7EF6E3D972A40EDBC62EB7530F7B0F4"&gt;
 Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar
-&lt;/div&gt;</content>
-  </entry>
-  <entry>
-    <id>demaisnormativos_136943</id>
-    <title type="text">BC - Comunicado N° 46.531 de 28/12/2026</title>
-    <updated>2026-12-28T15:03:33-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46531" />
-    <content type="html">&lt;div class="ExternalClassE8A5A99C9A1E4AE6B930F57FC7C7B885"&gt;
-Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil.&lt;/div&gt;</content>
-  </entry>
-  <entry>
-    <id>demaisnormativos_136942</id>
-    <title type="text">BC - Comunicado N° 46.530 de 28/12/2026</title>
-    <updated>2026-12-28T10:23:11-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46530" />
-    <content type="html">&lt;div class="ExternalClass6F42D174162F4DEDA12873AB72F6AD2C"&gt;Divulga a Taxa Básica Financeira (TBF), o Redutor &amp;quot;R&amp;quot; e a Taxa Referencial (TR) relativos a 24 de dezembro de 2026.&lt;/div&gt;</content>
-  </entry>
-  <entry>
-    <id>demaisnormativos_136941</id>
-    <title type="text">BC - Comunicado N° 46.529 de 24/12/2026</title>
-    <updated>2026-12-24T10:59:41-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46529" />
-    <content type="html">&lt;div class="ExternalClass2D8138F52FF5486D955512E6ACE93C49"&gt;
-
-
-Comunica descontinuação do webservice SENHAWS&lt;/div&gt;</content>
-  </entry>
-  <entry>
-    <id>demaisnormativos_136940</id>
-    <title type="text">BC - Comunicado N° 46.528 de 24/12/2026</title>
-    <updated>2026-12-24T09:41:00-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46528" />
-    <content type="html">&lt;div class="ExternalClassE657BA4D2F854ADFB44521854EEDE2E1"&gt;Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar
 &lt;/div&gt;</content>
   </entry>
 </feed>
