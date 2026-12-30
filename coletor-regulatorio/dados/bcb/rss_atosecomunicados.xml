@@ -3,10 +3,18 @@
   <title type="text">Atos e Comunicados</title>
   <subtitle type="text"></subtitle>
   <id>demaisnormativos</id>
-  <updated>2026-12-29T18:15:50-03:00</updated>
+  <updated>2026-12-29T22:57:04-03:00</updated>
   <category term="Atos e Comunicados" />
   <category term="" />
   <link rel="alternate" href="https://www.bcb.gov.br/" />
+  <entry>
+    <id>demaisnormativos_136949</id>
+    <title type="text">BC - Comunicado N° 46.537 de 29/12/2026</title>
+    <updated>2026-12-29T18:32:24-03:00</updated>
+    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46537" />
+    <content type="html">&lt;div class="ExternalClass0E8A095751FD46DAB3D7547FBFF265D6"&gt;
+Divulga as condições de oferta pública para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub). &lt;/div&gt;</content>
+  </entry>
   <entry>
     <id>demaisnormativos_136948</id>
     <title type="text">BC - Comunicado N° 46.536 de 29/12/2026</title>
@@ -78,12 +86,5 @@ Comunica descontinuação do webservice SENHAWS&lt;/div&gt;</content>
     <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46528" />
     <content type="html">&lt;div class="ExternalClassE657BA4D2F854ADFB44521854EEDE2E1"&gt;Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar
 &lt;/div&gt;</content>
-  </entry>
-  <entry>
-    <id>demaisnormativos_136939</id>
-    <title type="text">BC - Comunicado N° 46.527 de 24/12/2026</title>
-    <updated>2026-12-24T09:37:54-03:00</updated>
-    <link rel="alternate" href="https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Comunicado&amp;numero=46527" />
-    <content type="html">&lt;div class="ExternalClass93AD131CADF440EC9E60057E1036B917"&gt;Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil.&lt;/div&gt;</content>
   </entry>
 </feed>
