@@ -1,9 +1,42 @@
 {
  "description": "Documents published on or after 10/02/2026 and from Securities and Exchange Commission",
- "count": 702,
+ "count": 705,
  "total_pages": 4,
- "next_page_url": "https://www.federalregister.gov/api/v1/documents?conditions%5Bagencies%5D%5B%5D=securities-and-exchange-commission&conditions%5Bpublication_date%5D%5Bgte%5D=2026-10-02&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=publication_date&fields%5B%5D=html_url&fields%5B%5D=raw_text_url&fields%5B%5D=pdf_url&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&format=json&order=newest&page=2&per_page=200&search_after_cursor=WzE3OTcyMDY0MDAwMDAsIjIwMjYtMjUyOTQiXQ",
+ "next_page_url": "https://www.federalregister.gov/api/v1/documents?conditions%5Bagencies%5D%5B%5D=securities-and-exchange-commission&conditions%5Bpublication_date%5D%5Bgte%5D=2026-10-02&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=publication_date&fields%5B%5D=html_url&fields%5B%5D=raw_text_url&fields%5B%5D=pdf_url&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&format=json&order=newest&page=2&per_page=200&search_after_cursor=WzE3OTcyMDY0MDAwMDAsIjIwMjYtMjUyOTciXQ",
  "results": [
+  {
+   "document_number": "2026-26647",
+   "title": "Unified Series Trust and OneAscent Investment Solutions, LLC",
+   "type": "Notice",
+   "publication_date": "2026-12-31",
+   "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26647/unified-series-trust-and-oneascent-investment-solutions-llc",
+   "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/12/31/2026-26647.txt",
+   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-31/pdf/2026-26647.pdf",
+   "effective_on": null,
+   "comments_close_on": null
+  },
+  {
+   "document_number": "2026-26645",
+   "title": "Segall Bryant & Hamill Trust and Segall Bryant & Hamill, LLC",
+   "type": "Notice",
+   "publication_date": "2026-12-31",
+   "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26645/segall-bryant-and-hamill-trust-and-segall-bryant-and-hamill-llc",
+   "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/12/31/2026-26645.txt",
+   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-31/pdf/2026-26645.pdf",
+   "effective_on": null,
+   "comments_close_on": null
+  },
+  {
+   "document_number": "2026-26593",
+   "title": "Self-Regulatory Organizations; NYSE Arca, Inc.; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend Rule 7.10-E (Clearly Erroneous Executions)",
+   "type": "Notice",
+   "publication_date": "2026-12-31",
+   "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26593/self-regulatory-organizations-nyse-arca-inc-notice-of-filing-and-immediate-effectiveness-of-proposed",
+   "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/12/31/2026-26593.txt",
+   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-31/pdf/2026-26593.pdf",
+   "effective_on": null,
+   "comments_close_on": null
+  },
   {
    "document_number": "2026-26554",
    "title": "Deregistration Under Section 8(f) of the Investment Company Act of 1940",
@@ -2168,39 +2201,6 @@
    "html_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25297/self-regulatory-organizations-cboe-edgx-exchange-inc-notice-of-filing-and-immediate-effectiveness-of",
    "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/12/14/2026-25297.txt",
    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25297.pdf",
-   "effective_on": null,
-   "comments_close_on": null
-  },
-  {
-   "document_number": "2026-25296",
-   "title": "Self-Regulatory Organizations; Financial Industry Regulatory Authority, Inc.; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend FINRA Rule 1240 (Continuing Education) To Revise FINRA's Regulatory Element Continuing Education Program",
-   "type": "Notice",
-   "publication_date": "2026-12-14",
-   "html_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25296/self-regulatory-organizations-financial-industry-regulatory-authority-inc-notice-of-filing-and",
-   "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/12/14/2026-25296.txt",
-   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25296.pdf",
-   "effective_on": null,
-   "comments_close_on": null
-  },
-  {
-   "document_number": "2026-25295",
-   "title": "Self-Regulatory Organizations; MEMX LLC; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend the Exchange's Fee Schedule",
-   "type": "Notice",
-   "publication_date": "2026-12-14",
-   "html_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25295/self-regulatory-organizations-memx-llc-notice-of-filing-and-immediate-effectiveness-of-a-proposed",
-   "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/12/14/2026-25295.txt",
-   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25295.pdf",
-   "effective_on": null,
-   "comments_close_on": null
-  },
-  {
-   "document_number": "2026-25294",
-   "title": "Self-Regulatory Organizations; 24X National Exchange LLC; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend 24X Rule 11.3 Regarding Sponsored Access",
-   "type": "Notice",
-   "publication_date": "2026-12-14",
-   "html_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25294/self-regulatory-organizations-24x-national-exchange-llc-notice-of-filing-and-immediate-effectiveness",
-   "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/12/14/2026-25294.txt",
-   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25294.pdf",
    "effective_on": null,
    "comments_close_on": null
   }
