@@ -1,9 +1,64 @@
 {
  "description": "Documents published on or after 10/03/2026 and from Securities and Exchange Commission",
- "count": 695,
+ "count": 700,
  "total_pages": 4,
- "next_page_url": "https://www.federalregister.gov/api/v1/documents?conditions%5Bagencies%5D%5B%5D=securities-and-exchange-commission&conditions%5Bpublication_date%5D%5Bgte%5D=2026-10-03&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=publication_date&fields%5B%5D=html_url&fields%5B%5D=raw_text_url&fields%5B%5D=pdf_url&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&format=json&order=newest&page=2&per_page=200&search_after_cursor=WzE3OTcyMDY0MDAwMDAsIjIwMjYtMjUyOTciXQ",
+ "next_page_url": "https://www.federalregister.gov/api/v1/documents?conditions%5Bagencies%5D%5B%5D=securities-and-exchange-commission&conditions%5Bpublication_date%5D%5Bgte%5D=2026-10-03&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=publication_date&fields%5B%5D=html_url&fields%5B%5D=raw_text_url&fields%5B%5D=pdf_url&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&format=json&order=newest&page=2&per_page=200&search_after_cursor=WzE3OTcyMDY0MDAwMDAsIjIwMjYtMjUzODAiXQ",
  "results": [
+  {
+   "document_number": "2026-26669",
+   "title": "Self-Regulatory Organizations; NYSE Texas, Inc.; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend Rule 7.10 (Clearly Erroneous Executions)",
+   "type": "Notice",
+   "publication_date": "2027-01-04",
+   "html_url": "https://www.federalregister.gov/documents/2027/01/04/2026-26669/self-regulatory-organizations-nyse-texas-inc-notice-of-filing-and-immediate-effectiveness-of",
+   "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2027/01/04/2026-26669.txt",
+   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2027-01-04/pdf/2026-26669.pdf",
+   "effective_on": null,
+   "comments_close_on": null
+  },
+  {
+   "document_number": "2026-26668",
+   "title": "Self-Regulatory Organizations; The Nasdaq Stock Market LLC; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Correct an Inadvertent Omission in Equity 4, Rule 4702(b)(4)(B)",
+   "type": "Notice",
+   "publication_date": "2027-01-04",
+   "html_url": "https://www.federalregister.gov/documents/2027/01/04/2026-26668/self-regulatory-organizations-the-nasdaq-stock-market-llc-notice-of-filing-and-immediate",
+   "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2027/01/04/2026-26668.txt",
+   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2027-01-04/pdf/2026-26668.pdf",
+   "effective_on": null,
+   "comments_close_on": null
+  },
+  {
+   "document_number": "2026-26664",
+   "title": "Self-Regulatory Organizations; NYSE National, Inc.; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend Rule 7.10 (Clearly Erroneous Executions)",
+   "type": "Notice",
+   "publication_date": "2027-01-04",
+   "html_url": "https://www.federalregister.gov/documents/2027/01/04/2026-26664/self-regulatory-organizations-nyse-national-inc-notice-of-filing-and-immediate-effectiveness-of",
+   "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2027/01/04/2026-26664.txt",
+   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2027-01-04/pdf/2026-26664.pdf",
+   "effective_on": null,
+   "comments_close_on": null
+  },
+  {
+   "document_number": "2026-26663",
+   "title": "Self-Regulatory Organizations; NYSE American LLC; Notice of Filing and Immediate Effectiveness of Proposed Change To Amend Rule 7.10E (Clearly Erroneous Executions)",
+   "type": "Notice",
+   "publication_date": "2027-01-04",
+   "html_url": "https://www.federalregister.gov/documents/2027/01/04/2026-26663/self-regulatory-organizations-nyse-american-llc-notice-of-filing-and-immediate-effectiveness-of",
+   "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2027/01/04/2026-26663.txt",
+   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2027-01-04/pdf/2026-26663.pdf",
+   "effective_on": null,
+   "comments_close_on": null
+  },
+  {
+   "document_number": "2026-26662",
+   "title": "Self-Regulatory Organizations; Cboe Exchange, Inc.; Notice of Filing of a Proposed Rule Change To Amend Rule 5.1(c) To Establish an Eligibility Criterion Permitting Newly Listed Options on Underlying Securities That Began Trading Through an Initial Public Offering To Trade During Extended Trading Hours Sessions",
+   "type": "Notice",
+   "publication_date": "2027-01-04",
+   "html_url": "https://www.federalregister.gov/documents/2027/01/04/2026-26662/self-regulatory-organizations-cboe-exchange-inc-notice-of-filing-of-a-proposed-rule-change-to-amend",
+   "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2027/01/04/2026-26662.txt",
+   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2027-01-04/pdf/2026-26662.pdf",
+   "effective_on": null,
+   "comments_close_on": null
+  },
   {
    "document_number": "2026-26647",
    "title": "Unified Series Trust and OneAscent Investment Solutions, LLC",
@@ -2146,61 +2201,6 @@
    "html_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25380/crescent-capital-bdc-inc-et-al",
    "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/12/14/2026-25380.txt",
    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25380.pdf",
-   "effective_on": null,
-   "comments_close_on": null
-  },
-  {
-   "document_number": "2026-25304",
-   "title": "Self-Regulatory Organizations; Investors Exchange LLC; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend the IEX Options Fee Schedule Pursuant to IEX Rule 15.110(a) and (c)",
-   "type": "Notice",
-   "publication_date": "2026-12-14",
-   "html_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25304/self-regulatory-organizations-investors-exchange-llc-notice-of-filing-and-immediate-effectiveness-of",
-   "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/12/14/2026-25304.txt",
-   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25304.pdf",
-   "effective_on": null,
-   "comments_close_on": null
-  },
-  {
-   "document_number": "2026-25303",
-   "title": "Self-Regulatory Organizations; CME Securities Clearing Inc.; Notice of Filing of and Immediate Effectiveness of Proposed Rule Change To Adopt a Fee Schedule",
-   "type": "Notice",
-   "publication_date": "2026-12-14",
-   "html_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25303/self-regulatory-organizations-cme-securities-clearing-inc-notice-of-filing-of-and-immediate",
-   "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/12/14/2026-25303.txt",
-   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25303.pdf",
-   "effective_on": null,
-   "comments_close_on": null
-  },
-  {
-   "document_number": "2026-25302",
-   "title": "Self-Regulatory Organizations; MIAX PEARL, LLC; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend the MIAX Pearl Equities Exchange Fee Schedule",
-   "type": "Notice",
-   "publication_date": "2026-12-14",
-   "html_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25302/self-regulatory-organizations-miax-pearl-llc-notice-of-filing-and-immediate-effectiveness-of-a",
-   "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/12/14/2026-25302.txt",
-   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25302.pdf",
-   "effective_on": null,
-   "comments_close_on": null
-  },
-  {
-   "document_number": "2026-25301",
-   "title": "Self-Regulatory Organizations; National Securities Clearing Corporation; Notice of Filing of Proposed Rule Change Concerning Risk Management Enhancements To Support Extended Trading Hours for the U.S. Equity Markets",
-   "type": "Notice",
-   "publication_date": "2026-12-14",
-   "html_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25301/self-regulatory-organizations-national-securities-clearing-corporation-notice-of-filing-of-proposed",
-   "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/12/14/2026-25301.txt",
-   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25301.pdf",
-   "effective_on": null,
-   "comments_close_on": null
-  },
-  {
-   "document_number": "2026-25297",
-   "title": "Self-Regulatory Organizations; Cboe EDGX Exchange, Inc.; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend Its Fees Schedule To Make Clarifying, Non-Substantive Cleanup Changes to Footnote 6",
-   "type": "Notice",
-   "publication_date": "2026-12-14",
-   "html_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25297/self-regulatory-organizations-cboe-edgx-exchange-inc-notice-of-filing-and-immediate-effectiveness-of",
-   "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/12/14/2026-25297.txt",
-   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25297.pdf",
    "effective_on": null,
    "comments_close_on": null
   }
